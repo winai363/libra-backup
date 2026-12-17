@@ -23,6 +23,9 @@ BOOKS = {
 }
 FREE_PROMO = (date(2026, 7, 2), date(2026, 7, 6))
 PROMO_SOURCE = "KDP promotion-manager verified 2026-06-28"
+STATUS_NOTES = {
+    ("adhd-self-help-adults-es", "BLOCKED"): "ebook BLOCKED ตั้งแต่ 2 ส.ค. 2026 · ปกอ่อนแยกสถานะ",
+}
 
 
 def _env(k):
@@ -60,6 +63,18 @@ def latest_snap(slug):
         return {}
 
 
+def current_numbers(snap, today):
+    """Snapshots are month-to-date and only written on change, so an old one
+    must not count as this month's total or as today's movement."""
+    day = str(snap.get("date") or "")
+    month = snap if day[:7] == today.isoformat()[:7] else {}
+    moved = snap if day == today.isoformat() else {}
+    return (month.get("mtd_orders", 0) or 0, month.get("mtd_kenp", 0) or 0,
+            month.get("mtd_royalties", 0) or 0,
+            max(0, moved.get("delta_units", 0) or 0),
+            max(0, moved.get("delta_kenp", 0) or 0))
+
+
 def roster_status():
     if not ROSTER.exists():
         return {}
@@ -80,15 +95,13 @@ def main():
     lines = []
     for slug, name in BOOKS.items():
         s = latest_snap(slug)
-        kenp = s.get("mtd_kenp", 0) or 0
-        units = s.get("mtd_orders", 0) or 0
-        roy = s.get("mtd_royalties", 0) or 0
+        units, kenp, roy, du, dk = current_numbers(s, today)
         tot_kenp += kenp; tot_units += units; tot_roy += roy
-        d_kenp += s.get("delta_kenp", 0) or 0
-        d_units += s.get("delta_units", 0) or 0
+        d_kenp += dk
+        d_units += du
         st = rs.get(slug, "?")
         lines.append(f"• {name}: {int(units)} ขาย · {int(kenp)} KU หน้า · ${roy:.2f}" +
-                     ("" if st == "LIVE" else f" [{st}]"))
+                     ("" if st == "LIVE" else f" [{STATUS_NOTES.get((slug, st), st)}]"))
 
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     seen_kenp = state.get("seen_kenp", 0)
@@ -121,14 +134,12 @@ def main():
             promo = f"\n🎁 Free Promo กำลังรัน ({FREE_PROMO[0]}→{FREE_PROMO[1]}) — ช่วงปั๊มดาวน์โหลด/rank"
         elif today < FREE_PROMO[0]:
             promo = f"\n🎁 Free Promo: ตั้งไว้ {FREE_PROMO[0]}→{FREE_PROMO[1]}"
-        summary = (f"\nรวม: {int(tot_units)} ขาย · {int(tot_kenp)} KU หน้า · ${tot_roy:.2f}"
+        summary = (f"\nรวมเดือน {today:%Y-%m}: {int(tot_units)} ขาย · {int(tot_kenp)} KU หน้า · ${tot_roy:.2f}"
                    f"  (วันนี้ +{int(d_units)} ขาย / +{int(d_kenp)} KU)")
         body = "\n".join(lines)
         ms = ("\n\n" + "\n".join(milestones)) if milestones else ""
         st = ("\n\nสถานะเปลี่ยน:\n" + "\n".join(status_changes)) if status_changes else ""
-        tail = ("\n\n💡 ตอนนี้ยังไม่ยิงแอด: ใช้ Free Promo ก่อนเพื่อลดการเบิร์นงบ "
-                "แล้วค่อยประเมินหลังเห็น KU/ดาวน์โหลด/รีวิวจริง")
-        tg(f"{hdr}{promo}{summary}\n{body}{ms}{st}{tail}")
+        tg(f"{hdr}{promo}{summary}\n{body}{ms}{st}")
         state["last_sent_date"] = today.isoformat()
 
     state["seen_kenp"] = max(seen_kenp, tot_kenp)

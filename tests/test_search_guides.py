@@ -101,6 +101,39 @@ def test_guides_index_lists_only_approved_live_topics(client):
     assert "El contenido es educativo" in response.text
 
 
+def test_owned_domain_records_approved_article_and_amazon_click(client):
+    site = "https://books.keenpeak.net"
+    portfolio = libra_app.SEARCH_PORTFOLIO_FILE
+    config = json.loads(portfolio.read_text())
+    config.update(public_site_base=site, public_site_campaign="keenpeak-books")
+    portfolio.write_text(json.dumps(config))
+    campaign_file = libra_app.GROWTH_CAMPAIGNS_FILE
+    campaigns = json.loads(campaign_file.read_text())
+    campaigns["campaigns"].append("keenpeak-books")
+    campaign_file.write_text(json.dumps(campaigns))
+    for slug in ("book-a", "held-book"):
+        (libra_app.KDP_DIR / slug / "cover.jpg").write_bytes(b"cover")
+
+    headers = {"host": "books.keenpeak.net", "user-agent": READER_UA}
+    response = client.get("/growth/articles/a1?c=search-surface", headers=headers)
+    soup = BeautifulSoup(response.text, "html.parser")
+    assert soup.select_one('link[rel="canonical"]')["href"] == site + "/libra/growth/articles/a1"
+    assert soup.select_one('meta[property="og:image"]')["content"] == site + "/libra/guides/covers/book-a"
+    cta = soup.select_one('a[href^="/libra/growth/out/"]')["href"]
+    redirect = client.get(cta.removeprefix("/libra"), headers=headers, follow_redirects=False)
+    assert redirect.status_code == 307
+    assert redirect.headers["location"] == "https://www.amazon.com/dp/B0TESTASIN1"
+    assert client.get("/guides/covers/book-a", headers=headers).content == b"cover"
+    assert client.get("/guides/covers/held-book", headers=headers).status_code == 404
+    assert client.get("/growth/articles/held-a1", headers=headers).status_code == 404
+    assert site + "/libra/growth/articles/a1" in client.get("/sitemap.xml", headers=headers).text
+    with sqlite3.connect(libra_app.PROFIT_LEDGER_FILE) as ledger:
+        assert ledger.execute("SELECT event_kind, campaign FROM hub_events").fetchall() == [
+            ("qualified_view", "keenpeak-books"),
+            ("amazon_outbound", "keenpeak-books"),
+        ]
+
+
 def test_topic_page_links_to_articles_and_one_tracked_amazon_cta(client):
     response = client.get("/guides/rutinas-tdah-adultos")
 

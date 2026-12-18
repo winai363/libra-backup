@@ -17,6 +17,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from libra_search_console import collect_search_console, recommendation_for
+from organic_search import load_search_portfolio
 from scripts.search_organic_report import build_report
 
 SITE = "https://newton-winai-klinprasom.incomeinclick.in.th/libra/"
@@ -120,9 +121,10 @@ def collect_live(
     query_metrics: bool | None = None,
     ensure_sitemap: bool = True,
     inspect_url: str | None = None,
+    site: str = SITE,
 ) -> dict:
     if not credentials_path.exists():
-        return {"status": "UNKNOWN", "reason": "credentials_missing", "property": SITE}
+        return {"status": "UNKNOWN", "reason": "credentials_missing", "property": site}
     try:
         state = load_state(state_path)
         submission = state.setdefault("sitemap", {})
@@ -134,7 +136,7 @@ def collect_live(
 
         client = _client(credentials_path, read_only=not ensure_sitemap)
         result = collect_search_console(
-            client, SITE, SITEMAP,
+            client, site, f"{site}sitemap.xml",
             start=start,
             end=end,
             ensure_sitemap=ensure_sitemap,
@@ -145,7 +147,7 @@ def collect_live(
         if inspect_url and result.get("status") == "CONNECTED":
             try:
                 response = client.urlInspection().index().inspect(body={
-                    "inspectionUrl": inspect_url, "siteUrl": SITE, "languageCode": "en-US",
+                    "inspectionUrl": inspect_url, "siteUrl": site, "languageCode": "en-US",
                 }).execute()
                 index = response.get("inspectionResult", {}).get("indexStatusResult", {})
                 result["page_index"] = {
@@ -169,7 +171,7 @@ def collect_live(
             "status": "UNKNOWN",
             "reason": "provider_error",
             "error_class": error.__class__.__name__,
-            "property": SITE,
+            "property": site,
         }
 
 
@@ -294,18 +296,22 @@ def main(argv=None) -> int:
         metrics_done = (state.get("metrics") or {}).get("state") == "FINAL"
         rolling_mode = args.rolling_read_only or (sitemap_done and checkpoint_done and metrics_done)
         launch_url = None
+        collection_options = {}
         if args.rolling_read_only:
             launch_article = json.loads((ROOT / "data/kdp_goal.json").read_text())["launch_article"]
-            launch_url = f"{SITE}growth/articles/{launch_article}"
+            portfolio = load_search_portfolio(args.portfolio)
+            site = portfolio.get("search_console_site", SITE)
+            launch_base = portfolio["public_site_base"].rstrip("/") + "/libra/" if site != SITE else SITE
+            launch_url = f"{launch_base}growth/articles/{launch_article}"
+            collection_options = {"ensure_sitemap": False, "inspect_url": launch_url}
+            if site != SITE:
+                collection_options["site"] = site
         new_page = launch_url and launch_url != (state.get("rolling") or {}).get("launch_index_url")
         if rolling_mode and not new_page and not weekly_collection_due(state, args.as_of):
             print(json.dumps({"status": "NOOP", "reason": "weekly_not_due"}))
             return 0
 
         start, end = rolling_window(args.as_of) if rolling_mode else (RELEASE_DATE, MEASUREMENT_END)
-        collection_options = (
-            {"ensure_sitemap": False, "inspect_url": launch_url} if args.rolling_read_only else {}
-        )
         gsc = collect_live(
             args.credentials,
             today=args.as_of,

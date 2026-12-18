@@ -11,6 +11,7 @@ import subprocess
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlsplit
 from fastapi import FastAPI, HTTPException, Request, Response
 from fastapi.responses import HTMLResponse, FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
@@ -1447,6 +1448,20 @@ def _search_topics() -> tuple[dict, list[dict]]:
     return config, eligible_topics(config, KDP_DIR, GROWTH_ARTICLES_DIR)
 
 
+def _search_site_base(config: dict) -> str:
+    return config.get("public_site_base", GROWTH_SITE_BASE).rstrip("/")
+
+
+def _on_books_site(request: Request, config: dict) -> bool:
+    return request.url.hostname == urlsplit(config.get("public_site_base", "")).hostname
+
+
+def _guide_cover_url(request: Request, config: dict, slug: str) -> str:
+    if _on_books_site(request, config):
+        return f"{_search_site_base(config)}{_public_path(f'/guides/covers/{slug}')}"
+    return f"{GROWTH_SITE_BASE}{_public_path(f'/api/books/{slug}/cover')}"
+
+
 def _record_search_view(request: Request, slug: str, page_id: str, campaign: str) -> None:
     user_agent = request.headers.get("user-agent") or ""
     if (
@@ -1498,7 +1513,7 @@ def _index_copy(language: str) -> dict[str, str]:
     }
 
 
-def _topic_cards(topics: list[dict]) -> str:
+def _topic_cards(topics: list[dict], books_site_base: str | None = None) -> str:
     cards = []
     for topic in topics:
         href = escape_text(_public_path(f"/guides/{topic['topic']}"))
@@ -1512,7 +1527,8 @@ def _topic_cards(topics: list[dict]) -> str:
         slug = topic["slug"]
         title_id = escape_text(f"topic-{topic['topic']}-title")
         action_id = escape_text(f"topic-{topic['topic']}-action")
-        cover = escape_text(f"{GROWTH_SITE_BASE}{_public_path(f'/api/books/{slug}/cover')}")
+        cover_path = f"/guides/covers/{slug}" if books_site_base else f"/api/books/{slug}/cover"
+        cover = escape_text(f"{books_site_base or GROWTH_SITE_BASE}{_public_path(cover_path)}")
         cards.append(
             f'<article class="topic-card" lang="{language}">'
             f'<div class="topic-card__copy"><p class="language-pill">{language}</p>'
@@ -1580,11 +1596,23 @@ async def search_guides_index(request: Request):
         "META_TITLE": escape_text(copy["meta_title"]),
         "META_DESCRIPTION": escape_text(copy["meta_description"]),
         "TOPIC_LABEL": escape_text(copy["topic_label" if len(topics) == 1 else "topics_label"]),
-        "TOPICS": _topic_cards(topics),
-        "CANONICAL": escape_text(f"{GROWTH_SITE_BASE}{_public_path('/guides/')}")
+        "TOPICS": _topic_cards(topics, _search_site_base(config) if _on_books_site(request, config) else None),
+        "CANONICAL": escape_text(f"{_search_site_base(config)}{_public_path('/guides/')}")
     })
-    _record_search_view(request, "search-guides", "guides:index", SEARCH_CAMPAIGN)
+    campaign = _hub_campaign(config.get("public_site_campaign")) if _on_books_site(request, config) else SEARCH_CAMPAIGN
+    _record_search_view(request, "search-guides", "guides:index", campaign)
     return HTMLResponse(page)
+
+
+@app.get("/guides/covers/{slug}")
+async def search_guide_cover(slug: str):
+    _, topics = _search_topics()
+    if not any(topic["slug"] == slug for topic in topics):
+        raise HTTPException(status_code=404)
+    cover = get_book_dir(slug) / "cover.jpg"
+    if not cover.is_file():
+        raise HTTPException(status_code=404)
+    return FileResponse(cover, media_type="image/jpeg")
 
 
 @app.get("/guides/{topic_id}", response_class=HTMLResponse)
@@ -1595,14 +1623,15 @@ async def search_guide_topic(topic_id: str, request: Request):
         return HTMLResponse("<h1>Guide not found</h1>", status_code=404)
     listing = topic["listing"]
     destination = f"https://www.amazon.com/dp/{listing['asin']}"
-    campaign = _hub_campaign(config.get("campaign"))
+    on_books_site = _on_books_site(request, config)
+    campaign = _hub_campaign(config.get("public_site_campaign" if on_books_site else "campaign"))
     try:
         cta_path = _hub_cta_path(topic["slug"], campaign, destination)
     except TrackingConfigError:
         raise HTTPException(status_code=503, detail="Growth tracking is temporarily unavailable")
     articles = _article_cards(topic)
-    canonical = f"{GROWTH_SITE_BASE}{_public_path(f'/guides/{topic_id}')}"
-    cover = f"{GROWTH_SITE_BASE}{_public_path(f'/api/books/{topic["slug"]}/cover')}"
+    canonical = f"{_search_site_base(config)}{_public_path(f'/guides/{topic_id}')}"
+    cover = _guide_cover_url(request, config, topic["slug"])
     language = topic.get("language", "en")
     ui_language = "es" if language == "es" else "en"
     book_title = listing.get("title", topic["slug"])
@@ -1648,17 +1677,18 @@ async def search_guide_topic(topic_id: str, request: Request):
         "CTA_URL": escape_text(cta_path),
         "CTA_LABEL": escape_text(copy["amazon"]),
     })
-    _record_search_view(request, topic["slug"], f"guide:{topic_id}", SEARCH_CAMPAIGN)
+    _record_search_view(request, topic["slug"], f"guide:{topic_id}", campaign if on_books_site else SEARCH_CAMPAIGN)
     return HTMLResponse(page)
 
 
 @app.get("/sitemap.xml")
-async def search_sitemap():
+async def search_sitemap(request: Request):
     config, topics = _search_topics()
     if config.get("release", {}).get("state") != "ACTIVE":
         return Response("Not found", status_code=404, media_type="text/plain")
     root = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
-    for url in public_search_urls(topics, GROWTH_SITE_BASE, LIBRA_PUBLIC_MOUNT):
+    site_base = _search_site_base(config) if _on_books_site(request, config) else GROWTH_SITE_BASE
+    for url in public_search_urls(topics, site_base, LIBRA_PUBLIC_MOUNT):
         node = ET.SubElement(root, "url")
         ET.SubElement(node, "loc").text = url
     return Response(
@@ -1717,12 +1747,17 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         return HTMLResponse("<h1>Article not found</h1>", status_code=404)
     listing, asin = result
     destination = f"https://www.amazon.com/dp/{asin}"
-    _, search_topics = _search_topics()
+    config, search_topics = _search_topics()
     search_topic = topic_for_article(search_topics, article_id)
+    on_books_site = _on_books_site(request, config)
+    if on_books_site and not search_topic:
+        return HTMLResponse("<h1>Article not found</h1>", status_code=404)
     # Search eligibility describes the page, not its acquisition source. Only an
     # explicit internal guide tag enters the search-surface lane. Old Pins and
     # direct/search landings share this canonical URL and remain unattributed.
-    if search_topic:
+    if on_books_site:
+        campaign = _hub_campaign(config.get("public_site_campaign"))
+    elif search_topic:
         campaign = SEARCH_CAMPAIGN if c == SEARCH_CAMPAIGN else UNATTRIBUTED_CAMPAIGN
     else:
         campaign = _hub_campaign(article.get("campaign"))
@@ -1730,8 +1765,9 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         cta_path = _hub_cta_path(target_slug, campaign, destination)
     except TrackingConfigError:
         raise HTTPException(status_code=503, detail="Growth tracking is temporarily unavailable")
-    cover_url = f"{GROWTH_SITE_BASE}/libra/api/books/{target_slug}/cover"
-    canonical = f"{GROWTH_SITE_BASE}/libra/growth/articles/{article_id}"
+    cover_url = _guide_cover_url(request, config, target_slug)
+    canonical_base = _search_site_base(config) if search_topic else GROWTH_SITE_BASE
+    canonical = f"{canonical_base}{_public_path(f'/growth/articles/{article_id}')}"
     language = article.get("language") or "en"
     ui_language = "es" if search_topic and language == "es" else "en"
     copy = {

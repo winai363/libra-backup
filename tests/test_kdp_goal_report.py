@@ -18,6 +18,7 @@ def test_daily_report_uses_latest_kdp_totals_and_excludes_late_launch_events(tmp
     books = tmp_path / "kdp"
     config = json.loads((goals.ROOT / "data/kdp_goal.json").read_text())
     _write(data / "kdp_goal.json", config)
+    _write(data / "search_portfolio.json", {"public_site_campaign": "keenpeak-books"})
     _write(data / "growth_articles" / (config["launch_article"] + ".json"), {
         "qa_approved": True,
         "published_at": "2026-12-18T16:06:00+07:00",
@@ -52,8 +53,9 @@ def test_daily_report_uses_latest_kdp_totals_and_excludes_late_launch_events(tmp
             ("2026-12-25T09:07:00+00:00", "amazon_outbound", ""),
         ]):
             db.execute(
-                "INSERT INTO hub_events(event_key,occurred_at,slug,campaign,event_kind,payload_json) VALUES(?,?,?,'unattributed',?,?)",
-                (str(number), stamp, config["launch_slug"], kind, json.dumps({"page_id": page})),
+                "INSERT INTO hub_events(event_key,occurred_at,slug,campaign,event_kind,payload_json) VALUES(?,?,?,?,?,?)",
+                (str(number), stamp, config["launch_slug"], "keenpeak-books" if number < 4 else "unattributed",
+                 kind, json.dumps({"page_id": page})),
             )
     report = goals.build_report(data, books, as_of=datetime.fromisoformat("2026-12-26T09:50:00+07:00"))
     assert report["goal"]["mtd_gap"] == 992
@@ -62,6 +64,7 @@ def test_daily_report_uses_latest_kdp_totals_and_excludes_late_launch_events(tmp
     first, second = report["launch"]
     assert (first["state"], first["sample_requests"], first["title_amazon_clicks"]) == ("COMPLETE", 1, 1)
     assert (second["state"], second["sample_requests"], second["title_amazon_clicks"]) == ("COLLECTING", 1, 2)
+    assert first["owned_site"] == second["owned_site"] == {"sample_requests": 1, "title_amazon_clicks": 1}
 
 
 def test_two_recent_closed_months_at_target_are_required():

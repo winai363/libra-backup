@@ -1,6 +1,9 @@
 {
   "schema": "libra-search-portfolio/1",
   "campaign": "search-surface",
+  "public_site_base": "https://books.keenpeak.net",
+  "public_site_campaign": "keenpeak-books",
+  "search_console_site": "https://books.keenpeak.net/",
   "release": {
     "state": "ACTIVE",
     "released_at": "2026-10-30T06:34:04+07:00",

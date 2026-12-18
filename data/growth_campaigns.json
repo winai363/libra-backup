@@ -6,6 +6,7 @@
     "organic-owner-post",
     "synthetic-verification",
     "search-surface",
+    "keenpeak-books",
     "unattributed",
     "pin-adhd-es",
     "pin-bilingual-kids",
@@ -22,6 +23,7 @@
         "content-hub": "none",
         "synthetic-verification": "none",
         "search-surface": "organic-search",
+        "keenpeak-books": "owned-site",
         "unattributed": "none"
   },
   "channels_note": "campaign → channel. The Pinterest feed serves only campaigns mapped to pinterest-rss, so an approved LinkedIn article is never turned into a Pin. 'none' means the campaign is not a channel: content-hub is the default label and synthetic-verification is our own testing."

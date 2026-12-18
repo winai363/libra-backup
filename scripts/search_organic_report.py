@@ -20,6 +20,8 @@ def latest_search_console_snapshot(
     path: Path,
     as_of: date,
     stale_after_days: int = 9,
+    *,
+    site: str | None = None,
 ) -> dict:
     latest = None
     try:
@@ -36,9 +38,11 @@ def latest_search_console_snapshot(
             continue
         if observed > as_of or search_console.get("status") != "CONNECTED":
             continue
+        if site is not None and search_console.get("property") != site:
+            continue
         if not isinstance(metrics, dict) or not isinstance(metrics.get("impressions"), int):
             continue
-        if latest is None or observed > latest[0]:
+        if latest is None or observed >= latest[0]:
             latest = (observed, search_console)
     if latest is None:
         return {"status": "UNKNOWN", "reason": "final_snapshot_missing"}

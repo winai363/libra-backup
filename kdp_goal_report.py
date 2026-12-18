@@ -110,7 +110,7 @@ def _money(ledger: sqlite3.Connection, as_of: datetime, asins: dict[str, str]) -
     return data, titles
 
 
-def _launch_windows(ledger, config: dict, article: dict, as_of: datetime) -> list[dict]:
+def _launch_windows(ledger, config: dict, article: dict, as_of: datetime, site_campaign: str | None) -> list[dict]:
     launch = _local_time(article.get("published_at"))
     if not launch or not article.get("qa_approved") or launch > as_of:
         return []
@@ -119,9 +119,9 @@ def _launch_windows(ledger, config: dict, article: dict, as_of: datetime) -> lis
         due = launch + timedelta(days=days)
         counts = {}
         if ledger is not None:
-            counts = dict(ledger.execute(
+            counts = {kind: (total, site_total) for kind, total, site_total in ledger.execute(
                 """
-                SELECT event_kind, COUNT(*) FROM hub_events
+                SELECT event_kind, COUNT(*), SUM(campaign = ?) FROM hub_events
                 WHERE slug=? AND julianday(occurred_at) >= julianday(?)
                   AND julianday(occurred_at) < julianday(?)
                   AND (event_kind='amazon_outbound' OR
@@ -130,16 +130,24 @@ def _launch_windows(ledger, config: dict, article: dict, as_of: datetime) -> lis
                              THEN json_extract(payload_json, '$.page_id') END = ?))
                 GROUP BY event_kind
                 """,
-                (config["launch_slug"], launch.isoformat(), min(due, as_of).isoformat(),
+                (site_campaign, config["launch_slug"], launch.isoformat(), min(due, as_of).isoformat(),
                  "article:" + config["launch_article"]),
-            ).fetchall())
-        windows.append({
+            )}
+        views = counts.get("qualified_view", (0, 0))
+        clicks = counts.get("amazon_outbound", (0, 0))
+        window = {
             "days": days,
             "due": due.isoformat(),
             "state": "COMPLETE" if as_of >= due else "COLLECTING",
-            "sample_requests": counts.get("qualified_view", 0) if ledger is not None else None,
-            "title_amazon_clicks": counts.get("amazon_outbound", 0) if ledger is not None else None,
-        })
+            "sample_requests": views[0] if ledger is not None else None,
+            "title_amazon_clicks": clicks[0] if ledger is not None else None,
+        }
+        if site_campaign:
+            window["owned_site"] = {
+                "sample_requests": views[1] if ledger is not None else None,
+                "title_amazon_clicks": clicks[1] if ledger is not None else None,
+            }
+        windows.append(window)
     return windows
 
 
@@ -150,16 +158,18 @@ def build_report(
     config = json.loads((data_dir / "kdp_goal.json").read_text(encoding="utf-8"))
     roster = _read_json(kdp_dir / "bookshelf-roster.json")
     article = _read_json(data_dir / "growth_articles" / (config["launch_article"] + ".json"))
+    portfolio = _read_json(data_dir / "search_portfolio.json")
+    site_campaign = portfolio.get("public_site_campaign")
     ledger_path = data_dir / "libra-business.db"
     state = "AVAILABLE"
     try:
         with closing(sqlite3.connect(f"{ledger_path.resolve().as_uri()}?mode=ro", uri=True)) as ledger:
             rows, titles = _money(ledger, now, config["watch_asins"])
-            windows = _launch_windows(ledger, config, article, now)
+            windows = _launch_windows(ledger, config, article, now, site_campaign)
     except sqlite3.Error:
         state = "UNKNOWN"
         rows, titles = [], {}
-        windows = _launch_windows(None, config, article, now)
+        windows = _launch_windows(None, config, article, now, site_campaign)
     books = {}
     for slug, asin in config["watch_asins"].items():
         listing = _read_json(kdp_dir / slug / "listing.json")
@@ -175,7 +185,9 @@ def build_report(
         "books": books,
         "milestones": config["milestones_usd"],
         "launch": windows,
-        "search_console_site": latest_search_console_snapshot(data_dir / "search_console_snapshots.jsonl", now.date()),
+        "search_console_site": latest_search_console_snapshot(
+            data_dir / "search_console_snapshots.jsonl", now.date(), site=portfolio.get("search_console_site"),
+        ),
     }
 
 
@@ -227,6 +239,10 @@ def render_report(report: dict) -> str:
         lines.append(f"• Entregas {window['days']} วัน {window['due'][:10]} · {progress}"
                      f" · เปิดหน้าตัวอย่าง {count(window['sample_requests'])}"
                      f" · คลิกไป Amazon ของเล่มนี้ {count(window['title_amazon_clicks'])}")
+        if "owned_site" in window:
+            site = window["owned_site"]
+            lines.append(f"  KeenPeak · เปิดตัวอย่าง {count(site['sample_requests'])}"
+                         f" · คลิกไป Amazon {count(site['title_amazon_clicks'])}")
     search = report["search_console_site"]
     if search.get("status") == "AVAILABLE":
         metrics = search["metrics"]

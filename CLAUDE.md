@@ -94,30 +94,36 @@
 - ตรวจภาพที่ถูกใช้งานใน EPUB ด้วย ไม่ใช่แค่ไฟล์ใน images/; จำนวนภาพผ่านยังต้องตรวจความตรงกับบทเรียนและคำสัญญาหน้าขาย
 - ยอดรายเดือนใช้ค่าล่าสุดที่สังเกต ไม่ใช้ค่าสูงสุด; อันดับ LIVE ใช้รายได้เฉพาะ LIVE; ข้อมูล paid/free, กำไร และเหตุผลบล็อกที่ไม่ทราบต้องแสดง unknown
 
-## ⛔⛔ TOTAL KDP FREEZE (2 ส.ค. 2026 — บุ๋ยสั่ง "ห้ามเกิดปัญหานี้") — กฎนี้อยู่เหนือทุกกฎด้านล่าง
+## 18 ธ.ค. 2026 — เปิดรับหนังสือใหม่เข้าอนุมัติรายเล่ม
+
+เจ้าของสั่ง “ตอนนี้ปลดลอคให้กลับมาทำการขาย kdp ได้” จึงยกเลิกข้อห้ามถาวรสำหรับหนังสือใหม่ เปิดให้เตรียมและตรวจหนังสือใหม่เพื่อขออนุมัติส่ง KDP ทีละเล่ม หลังตรวจต้นฉบับ ภาษา สิทธิ์ ข้อมูลหน้าขาย และการแจ้งเนื้อหาที่สร้างด้วย AI ให้แสดงไฟล์ฉบับที่จะส่งกับความเสี่ยงต่อบัญชีแก่เจ้าของ แล้วรอเจ้าของยืนยันเล่มนั้นก่อนเพิ่มชื่อเฉพาะใน `APPROVED_UPLOADS` เมื่อส่งสำเร็จหรือ KDP ปฏิเสธให้ลบชื่อออกจากรายการอนุมัติ
+
+เล่มที่ขึ้นขายอยู่และเล่มที่ถูกบล็อกอยู่ภายใต้กฎเดิม คิวส่งหนังสืออัตโนมัติพักอยู่ กฎการผลิตอัตโนมัติยังอยู่ที่ `new_book_gate.py` และมีขอบเขตแยกจากการตรวจต้นฉบับที่เจ้าของสั่งทำโดยตรง คู่มือภาษาสเปน Entregas de trabajo sin hilos perdidos เป็นผู้สมัครเล่มแรก ยังรอตรวจภาษาและทดลองอ่าน จึงยังไม่มีชื่อในรายการอนุมัติ
+
+## กฎ KDP ที่เริ่มเมื่อ 2 ส.ค. 2026
 Amazon บล็อก ebook อีก 2 เล่มวันเดียว (TDAH ES เล่ม1 B0H6TZNC4K + ADHS DE B0H6H2D17K) → บล็อกสะสม 4 เล่ม. **22 ส.ค. 2026 บล็อกเล่มที่ 5**: `aquarelle-botanique-debutants-fr` (submission 67406856), ข้อความ "might result in a disappointing customer experience". เล่ม ES ถูกบล็อกหลังเปลี่ยนราคา; DE หลังแก้เนื้อหา; FR หลังผ่านคะแนนภายในและใส่ภาพ 12 รูป. เหตุการณ์เหล่านี้ไม่พิสูจน์สาเหตุเฉพาะว่าเป็น AI disclosure หรือประวัติบัญชี และไม่พิสูจน์ว่าเนื้อหาถูกต้องครบ. ยังมีความเสี่ยงต่อบัญชี จึงคง TOTAL KDP FREEZE ตามคำสั่งบุ๋ย
 1. ⛔ **ห้าม republish / เปลี่ยนราคา / แก้ metadata / อัปโหลดเนื้อหา** เล่มใดๆ บน KDP — ต่อให้บุ๋ยเคยอนุมัติหลักการไว้ ต้องเตือนความเสี่ยงบล็อก+ปิดบัญชีก่อนทุกครั้งและรอคำยืนยันใหม่
 2. ⛔ ห้าม appeal / reply อีเมลบล็อก / resubmit เล่มที่โดนบล็อก (ทั้ง 5 เล่ม)
-3. ⛔ ห้ามอัปโหลดหนังสือใหม่เข้า KDP บัญชีนี้ — เล่มใหม่ที่ผ่านด่านภายในถูกบล็อก 22 ส.ค.; ด่านภายในไม่ใช่การรับรองจาก Amazon ⇒ เลนเล่มใหม่บน KDP ปิดถาวร ห้ามเสนอเปิดใหม่
+3. หนังสือใหม่ส่งได้เฉพาะรายชื่อที่เจ้าของยืนยันตามขั้นตอน 18 ธ.ค. และใส่ใน `APPROVED_UPLOADS` ด่านตรวจภายในเป็นการเตรียมก่อนส่ง Amazon ตัดสินตามเกณฑ์ของตนเอง
 4. เลน "ปลอดภัย" ด้านล่าง (free promo / ราคา / A+) **ถูกระงับทั้งหมด** — ราคาก็พิสูจน์แล้วว่า trigger review ได้ (ES 2 ส.ค.)
-5. โหมดปัจจุบัน = **PASSIVE MODE ถาวร**: เล่มที่เหลือ ~38 ขายเอง, งบ/แรง = 0, ห้าม unpublish, cron ที่เหลือ = read-only เท่านั้น (sales sync / bookshelf roster / session ensure / รายงาน). ก่อนเปิด cron ใดๆ คืน เช็ค memory `libra-blocked-adhd-books-20260802` ก่อน
+5. โหมดของเล่มที่เผยแพร่แล้ว = **PASSIVE MODE**: เล่มที่เหลือ ~38 ขายเอง, งบ/แรง = 0, ห้าม unpublish, cron ที่เหลือ = read-only เท่านั้น (sales sync / bookshelf roster / session ensure / รายงาน). ก่อนเปิด cron ใดๆ คืน เช็ค memory `libra-blocked-adhd-books-20260802` ก่อน
 6. แผน expert review 2 ส.ค. (ส.ค. ammo month / Gate 31 ส.ค. / October Play) **ยกเลิกทั้งหมด** — ห้ามติดตั้ง gate_20260831.py หรือ cron ใหม่ใดๆ ของแผนนั้น; Ebrolis + LovelyBooks push ยกเลิก
 
-### 🔴 ผลการทดลองเล่มใหม่ 1 เล่ม (22 ส.ค. 2026) — **FAIL / บล็อกครั้งที่ 5 / ปิดเลนถาวร**
+### ผลการทดลองเล่มใหม่ 1 เล่ม (22 ส.ค. 2026) — บล็อกครั้งที่ 5
 บุ๋ยอนุมัติอัปโหลด `aquarelle-botanique-debutants-fr` (สีน้ำพฤกษศาสตร์ FR, 73 หน้า, ภาพสาธิต 12 รูป, editorial 8/8, อ้างอิง 13 รายการ) เป็นข้อยกเว้นเล่มเดียวผ่าน `APPROVED_UPLOADS`
 - อัปโหลดสำเร็จบ่าย 22 ส.ค. (kdp_book_id `A2HGRQ4KXYKLSA`, AI disclosure ครบ, 3 หมวด leaf ถูกต้อง) → **Amazon ตีตกเย็นวันเดียวกัน 19:52** (submission 67406856) ข้อความเดิม "disappointing customer experience"
 - ⇒ การมีภาพและคะแนนภายในผ่านไม่พอจะสรุปว่าเนื้อหาไม่มีปัญหา; ยังไม่ทราบสาเหตุที่ Amazon บล็อก จึงคงข้อห้ามส่งซ้ำ
 - สถานะปัจจุบัน: `APPROVED_UPLOADS = {}` (ว่าง), `queue.txt` ว่าง, cron `process_kdp_queue.sh` PAUSED ทั้ง 09:00/13:00 → freeze ปิดสนิท **ไม่มี auto-retry**
 - listing `/root/kdp/aquarelle-botanique-debutants-fr/listing.json` → `live_status=BLOCKED` + `blocked{}` แล้ว
-- ⛔ ห้าม appeal / ห้าม reply อีเมล / ห้าม resubmit / ห้ามลองนิชอื่น — และ **ห้ามเสนอทดลองเล่มใหม่บน KDP อีก** ต่อให้คุณภาพดีแค่ไหน
+- หนังสือที่ถูกบล็อกยังห้าม appeal, reply หรือ resubmit ขั้นตอน 18 ธ.ค. ใช้กับหนังสือใหม่
 - ✅ ทางออกของเล่มนี้: ขายตรงผ่าน Lemon Squeezy/Payhip ได้ (ไม่ได้ enroll KDP Select จึงไม่ผิด exclusivity) — งานที่ทำไปไม่เสียเปล่า
 
 ### ด่านบังคับใช้ในโค้ด + เลน staging ที่อนุญาต (22 ส.ค. 2026)
 
-`kdp_freeze.py` = **source of truth ที่รันได้จริง** ไม่ใช่แค่ข้อความเตือน. ทุกทางที่ยิง KDP ได้ถูกปิดหมด:
+`kdp_freeze.py` = **source of truth ที่รันได้จริง** ไม่ใช่แค่ข้อความเตือน. ทุกทางที่เปลี่ยนข้อมูล KDP ผ่านด่านเดิม โดยมีสิทธิ์ส่งหนังสือใหม่สำหรับรายชื่อที่อนุมัติ:
 - Python: `upload_to_kdp / update_cover / update_metadata / update_ebook_content / finish_publish` + ตัวมิวเทตอื่นทั้งหมด (`aplus_upload`, `set_price`, `free_promo_auto.schedule_one`, `kdp_unpublish`, `kdp_live_replace`, `kdp_fix_book/publish`, `kdp_paperback_upload`, `kdp_enroll_v2`, `author_photo/url`) → `KDPFrozenError` ก่อนแตะไฟล์/เปิดบราวเซอร์
 - HTTP: `approve-kdp`, `request-approval`, `status=ready` → **423** (`archived` ยังทำได้ เพราะเป็น local)
-- Shell: `scripts/process_kdp_queue.sh` → **exit 73** ก่อนอ่านคิว; `watchdog.sh` ไม่ตั้ง `ready` อีกแล้ว (ใช้ `staged_freeze` + `publish_blocked`)
+- Shell: `scripts/process_kdp_queue.sh` → **exit 73** ก่อนอ่านคิวเมื่อรายการอนุมัติว่าง; `watchdog.sh` ไม่ตั้ง `ready` อีกแล้ว (ใช้ `staged_freeze` + `publish_blocked`)
 - `scripts/kdp_action_executor.py::validate_action` ปฏิเสธทุก action ด้วยเหตุผล `total_kdp_freeze` (กฎรายชนิดย้ายไป `validate_action_rules` ที่เข้าถึงได้ผ่านด่านเท่านั้น)
 - ⛔ ห้ามเพิ่ม force flag / env override / วันหมดอายุ / approval token — ปลด freeze ต้องแก้ซอร์สและรีวิว
 

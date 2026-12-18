@@ -17,8 +17,8 @@ from dataclasses import dataclass
 
 FREEZE_CODE = "total_kdp_freeze"
 FREEZE_REASON = (
-    "TOTAL KDP FREEZE is active after five recorded account content blocks; "
-    "all KDP mutations are disabled."
+    "KDP writes require an explicitly approved new title. "
+    "Existing listings are protected after five recorded content blocks."
 )
 
 # slug -> why it was authorised. One book at a time; remove it once published.

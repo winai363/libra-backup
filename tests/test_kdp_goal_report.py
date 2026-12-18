@@ -1,0 +1,89 @@
+import json
+from datetime import datetime
+from pathlib import Path
+import sqlite3
+
+from business_ledger import init_ledger
+import kdp_goal_report as goals
+from scripts import libra_distribution_report
+
+
+def _write(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value), encoding="utf-8")
+
+
+def test_daily_report_uses_latest_kdp_totals_and_excludes_late_launch_events(tmp_path):
+    data = tmp_path / "data"
+    books = tmp_path / "kdp"
+    config = json.loads((goals.ROOT / "data/kdp_goal.json").read_text())
+    _write(data / "kdp_goal.json", config)
+    _write(data / "growth_articles" / (config["launch_article"] + ".json"), {
+        "qa_approved": True,
+        "published_at": "2026-12-18T16:06:00+07:00",
+    })
+    review = goals.REVIEW_SLUG
+    _write(books / review / "listing.json", {
+        "asin": config["watch_asins"][review],
+        "live_status": "LIVE_UPDATES_IN_REVIEW",
+        "live_status_checked_at": "2026-12-18T18:33:00+07:00",
+    })
+    _write(books / "bookshelf-roster.json", {
+        "fetched_at": "2026-12-18T16:06:00",
+        "entries": [{"slug": review, "asin": config["watch_asins"][review], "format": "ebook", "status": "LIVE"}],
+    })
+    ledger = data / "libra-business.db"
+    init_ledger(ledger)
+    with sqlite3.connect(ledger) as db:
+        db.executemany(
+            "INSERT INTO kdp_snapshots(id,observed_at,month,royalties_usd,orders_all_types,kenp,raw_json,source_key,content_hash) VALUES(?,?,?,?,?,?,'{}',?,?)",
+            [
+                (1, "2026-12-18T09:15:00+07:00", "2026-12", 6.46, 3, 198, "one", "one"),
+                (2, "2026-12-25T09:15:00+07:00", "2026-12", 8.00, 4, 200, "two", "two"),
+            ],
+        )
+        asin = config["watch_asins"][config["launch_slug"]]
+        db.execute("INSERT INTO kdp_title_attribution VALUES(?,?,?,?,?)", (2, asin, 2.08, 1, 0))
+        for number, (stamp, kind, page) in enumerate([
+            ("2026-12-18T09:05:59+00:00", "qualified_view", "article:plantilla-para-pedir-aprobacion"),
+            ("2026-12-19T09:00:00+00:00", "qualified_view", "article:plantilla-para-pedir-aprobacion"),
+            ("2026-12-19T09:03:00+00:00", "qualified_view", "guide:entregas-de-trabajo"),
+            ("2026-12-19T09:04:00+00:00", "amazon_outbound", ""),
+            ("2026-12-25T09:07:00+00:00", "amazon_outbound", ""),
+        ]):
+            db.execute(
+                "INSERT INTO hub_events(event_key,occurred_at,slug,campaign,event_kind,payload_json) VALUES(?,?,?,'unattributed',?,?)",
+                (str(number), stamp, config["launch_slug"], kind, json.dumps({"page_id": page})),
+            )
+    report = goals.build_report(data, books, as_of=datetime.fromisoformat("2026-12-26T09:50:00+07:00"))
+    assert report["goal"]["mtd_gap"] == 992
+    assert report["books"][config["launch_slug"]]["mtd"]["royalties_usd"] == 2.08
+    assert report["books"][review]["status"] == "LIVE_UPDATES_IN_REVIEW"
+    first, second = report["launch"]
+    assert (first["state"], first["sample_requests"], first["title_amazon_clicks"]) == ("COMPLETE", 1, 1)
+    assert (second["state"], second["sample_requests"], second["title_amazon_clicks"]) == ("COLLECTING", 1, 2)
+
+
+def test_two_recent_closed_months_at_target_are_required():
+    config = {"target_royalties_usd": 1000, "first_full_month": "2027-01", "consecutive_months": 2}
+    rows = [
+        {"month": "2027-01", "royalties_usd": 1000},
+        {"month": "2027-02", "royalties_usd": 1100},
+    ]
+    assert goals._goal(rows, config, datetime(2027, 2, 25))["consecutive_months"] == 1
+    assert goals._goal(rows, config, datetime(2027, 3, 1))["achieved"]
+    assert not goals._goal(rows, config, datetime(2027, 4, 1))["achieved"]
+
+
+def test_scheduled_wrapper_uses_existing_notification_and_keeps_legacy_outputs(monkeypatch):
+    sent = []
+    legacy = []
+    monkeypatch.setattr(goals, "build_report", lambda: {})
+    monkeypatch.setattr(goals, "write_report", lambda report: None)
+    monkeypatch.setattr(goals, "render_report", lambda report: "current goal")
+    monkeypatch.setattr(libra_distribution_report.distribution_report, "send_telegram",
+                        lambda message: sent.append(message) or True)
+    monkeypatch.setattr(libra_distribution_report.distribution_report, "main",
+                        lambda *, send: legacy.append(send))
+    assert libra_distribution_report.main(send=True) == 0
+    assert sent == ["current goal"] and legacy == [False]

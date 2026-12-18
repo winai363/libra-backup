@@ -57,6 +57,7 @@ def latest_search_console_snapshot(
         "age_days": age_days,
         "window": search_console.get("window"),
         "metrics": search_console["metrics"],
+        **({"page_index": search_console["page_index"]} if isinstance(search_console.get("page_index"), dict) else {}),
     }
 
 

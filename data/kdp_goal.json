@@ -1,0 +1,14 @@
+{
+  "target_royalties_usd": 1000,
+  "milestones_usd": [20, 50, 150, 300, 1000],
+  "first_full_month": "2027-01",
+  "consecutive_months": 2,
+  "launch_article": "plantilla-para-pedir-aprobacion",
+  "launch_slug": "entregas-de-trabajo-es",
+  "launch_checkpoints_days": [7, 30],
+  "watch_asins": {
+    "entregas-de-trabajo-es": "B0HWPCBVNN",
+    "adhd-adults-workbook-es": "B0H6VB1SDX",
+    "ai-augmented-productivity-toolkit": "B0H4KT12GV"
+  }
+}

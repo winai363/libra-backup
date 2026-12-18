@@ -177,3 +177,23 @@ def test_provider_error_preserves_last_final_rolling_state(tmp_path, monkeypatch
     ]) == 0
 
     assert checkpoint.load_state(state)["rolling"] == original["rolling"]
+
+
+def test_rolling_read_only_never_requests_sitemap_submission(tmp_path, monkeypatch):
+    state = tmp_path / "state.json"
+    calls = []
+
+    def collect(*args, **kwargs):
+        calls.append(kwargs)
+        return {"status": "CONNECTED", "metrics": {"impressions": 1, "clicks": 0}}
+
+    monkeypatch.setattr(checkpoint, "collect_live", collect)
+    monkeypatch.setattr(checkpoint, "build_report", lambda *a, **k: {
+        "traffic": {"qualified_views": 0, "amazon_outbound": 0}, "goal": {},
+    })
+    assert checkpoint.main([
+        "--rolling-read-only", "--as-of", "2027-02-01", "--state", str(state),
+        "--lock", str(tmp_path / "lock"), "--snapshots", str(tmp_path / "snapshots.jsonl"),
+    ]) == 0
+    assert calls[0]["ensure_sitemap"] is False
+    assert calls[0]["query_metrics"] is True

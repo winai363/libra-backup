@@ -99,12 +99,13 @@ def mark_delivery(state_path: Path, delivery_state: str) -> None:
     _write_state(state_path, state)
 
 
-def _client(credentials_path: Path):
+def _client(credentials_path: Path, *, read_only: bool = False):
     from google.oauth2 import service_account
     from googleapiclient.discovery import build
 
+    scope = "webmasters.readonly" if read_only else "webmasters"
     credentials = service_account.Credentials.from_service_account_file(
-        str(credentials_path), scopes=["https://www.googleapis.com/auth/webmasters"],
+        str(credentials_path), scopes=[f"https://www.googleapis.com/auth/{scope}"],
     )
     return build("searchconsole", "v1", credentials=credentials, cache_discovery=False)
 
@@ -117,6 +118,8 @@ def collect_live(
     start: date = RELEASE_DATE,
     end: date = MEASUREMENT_END,
     query_metrics: bool | None = None,
+    ensure_sitemap: bool = True,
+    inspect_url: str | None = None,
 ) -> dict:
     if not credentials_path.exists():
         return {"status": "UNKNOWN", "reason": "credentials_missing", "property": SITE}
@@ -129,15 +132,29 @@ def collect_live(
             submission["attempted_on"] = today.isoformat()
             _write_state(state_path, state)
 
+        client = _client(credentials_path, read_only=not ensure_sitemap)
         result = collect_search_console(
-            _client(credentials_path), SITE, SITEMAP,
+            client, SITE, SITEMAP,
             start=start,
             end=end,
-            ensure_sitemap=True,
+            ensure_sitemap=ensure_sitemap,
             submission_state=submission,
             before_submit=claim_submission,
             query_metrics=today >= CHECKPOINT_DATE if query_metrics is None else query_metrics,
         )
+        if inspect_url and result.get("status") == "CONNECTED":
+            try:
+                response = client.urlInspection().index().inspect(body={
+                    "inspectionUrl": inspect_url, "siteUrl": SITE, "languageCode": "en-US",
+                }).execute()
+                index = response.get("inspectionResult", {}).get("indexStatusResult", {})
+                result["page_index"] = {
+                    "url": inspect_url,
+                    "verdict": index.get("verdict", "UNKNOWN"),
+                    "coverage": index.get("coverageState"),
+                }
+            except Exception:
+                result["page_index"] = {"url": inspect_url, "verdict": "UNKNOWN"}
         if result.get("sitemap") == "SUBMITTED":
             submission["state"] = "SUBMITTED"
             submission["submitted_on"] = today.isoformat()
@@ -193,6 +210,7 @@ def _record_rolling_state(state_path: Path, gsc: dict, observed_on: date) -> boo
         "last_final_on": observed_on.isoformat(),
         "window": gsc.get("window"),
         "values": metrics,
+        "launch_index_url": (gsc.get("page_index") or {}).get("url"),
     }
     _write_state(state_path, state)
     return True
@@ -257,7 +275,11 @@ def main(argv=None) -> int:
     parser.add_argument("--state", type=Path, default=ROOT / "data/search_console_checkpoint_state.json")
     parser.add_argument("--lock", type=Path, default=ROOT / "data/.search-console-monitor.lock")
     parser.add_argument("--send", action="store_true")
+    parser.add_argument("--rolling-read-only", action="store_true",
+                        help="collect finalized weekly metrics without sitemap submission or messages")
     args = parser.parse_args(argv)
+    if args.rolling_read_only and args.send:
+        parser.error("--rolling-read-only cannot send the historical experiment notification")
 
     if args.as_of < RELEASE_DATE:
         print(json.dumps({"status": "NOOP", "as_of": args.as_of.isoformat()}))
@@ -270,12 +292,20 @@ def main(argv=None) -> int:
             "SENDING", "SENT", "DELIVERY_UNCERTAIN",
         }
         metrics_done = (state.get("metrics") or {}).get("state") == "FINAL"
-        rolling_mode = sitemap_done and checkpoint_done and metrics_done
-        if rolling_mode and not weekly_collection_due(state, args.as_of):
+        rolling_mode = args.rolling_read_only or (sitemap_done and checkpoint_done and metrics_done)
+        launch_url = None
+        if args.rolling_read_only:
+            launch_article = json.loads((ROOT / "data/kdp_goal.json").read_text())["launch_article"]
+            launch_url = f"{SITE}growth/articles/{launch_article}"
+        new_page = launch_url and launch_url != (state.get("rolling") or {}).get("launch_index_url")
+        if rolling_mode and not new_page and not weekly_collection_due(state, args.as_of):
             print(json.dumps({"status": "NOOP", "reason": "weekly_not_due"}))
             return 0
 
         start, end = rolling_window(args.as_of) if rolling_mode else (RELEASE_DATE, MEASUREMENT_END)
+        collection_options = (
+            {"ensure_sitemap": False, "inspect_url": launch_url} if args.rolling_read_only else {}
+        )
         gsc = collect_live(
             args.credentials,
             today=args.as_of,
@@ -283,6 +313,7 @@ def main(argv=None) -> int:
             start=start,
             end=end,
             query_metrics=True if rolling_mode else None,
+            **collection_options,
         )
         rolling_final = _record_rolling_state(args.state, gsc, args.as_of) if rolling_mode else False
         if not rolling_mode:

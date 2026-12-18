@@ -1,0 +1,271 @@
+"""Read-only KDP royalties and launch checkpoint reporting."""
+
+from __future__ import annotations
+
+from contextlib import closing
+from datetime import datetime, timedelta
+import json
+from pathlib import Path
+import sqlite3
+from tempfile import NamedTemporaryFile
+from zoneinfo import ZoneInfo
+
+from scripts.search_organic_report import latest_search_console_snapshot
+
+ROOT = Path(__file__).resolve().parent
+BANGKOK = ZoneInfo("Asia/Bangkok")
+REVIEW_SLUG = "ai-augmented-productivity-toolkit"
+DOWNLOADS = ROOT.parent / "downloads"
+REPORT_NAME = "libra-kdp-goal-latest"
+
+
+def _read_json(path: Path) -> dict:
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def _local_time(value) -> datetime | None:
+    try:
+        parsed = datetime.fromisoformat(value)
+    except (TypeError, ValueError):
+        return None
+    return parsed.astimezone(BANGKOK) if parsed.tzinfo else parsed.replace(tzinfo=BANGKOK)
+
+
+def _book_status(listing: dict, roster: dict, slug: str, asin: str) -> dict:
+    local = _local_time(listing.get("live_status_checked_at"))
+    remote = _local_time(roster.get("fetched_at"))
+    matches = [
+        row for row in roster.get("entries", [])
+        if row.get("slug") == slug and row.get("asin") == asin and row.get("format") == "ebook"
+    ]
+    if matches and remote and (not local or remote >= local):
+        return {"status": matches[0]["status"], "checked_at": remote.isoformat()}
+    if local and listing.get("asin") == asin:
+        return {"status": listing.get("live_status", "UNKNOWN"), "checked_at": local.isoformat()}
+    return {"status": "UNKNOWN", "checked_at": None}
+
+
+def _month_index(month: str) -> int:
+    year, number = map(int, month.split("-"))
+    return year * 12 + number
+
+
+def _goal(rows: list[dict], config: dict, as_of: datetime) -> dict:
+    month = as_of.strftime("%Y-%m")
+    current = next((row for row in rows if row["month"] == month), None)
+    closed = [row for row in rows if row["month"] < month]
+    target = config["target_royalties_usd"]
+    streak = 0
+    expected = _month_index(month) - 1
+    for row in reversed(closed):
+        if (row["month"] < config["first_full_month"]
+                or _month_index(row["month"]) != expected or row["royalties_usd"] < target):
+            break
+        streak += 1
+        expected -= 1
+    last_three = closed[-3:]
+    return {
+        "target": target,
+        "required_months": config["consecutive_months"],
+        "consecutive_months": streak,
+        "achieved": streak >= config["consecutive_months"],
+        "current_month": current,
+        "mtd_gap": round(max(0, target - current["royalties_usd"]), 2) if current else None,
+        "last_closed_month": closed[-1] if closed else None,
+        "last_three_average": round(sum(row["royalties_usd"] for row in last_three) / 3, 2)
+        if len(last_three) == 3 and _month_index(month) - _month_index(last_three[0]["month"]) == 3
+        else None,
+    }
+
+
+def _money(ledger: sqlite3.Connection, as_of: datetime, asins: dict[str, str]) -> tuple[list[dict], dict]:
+    ledger.row_factory = sqlite3.Row
+    rows = ledger.execute(
+        """
+        WITH latest AS (
+          SELECT id, month, observed_at, royalties_usd, orders_all_types, kenp,
+                 ROW_NUMBER() OVER (PARTITION BY month ORDER BY observed_at DESC, id DESC) AS n
+          FROM kdp_snapshots
+          WHERE julianday(observed_at) <= julianday(?)
+        )
+        SELECT id, month, observed_at, royalties_usd, orders_all_types, kenp
+        FROM latest WHERE n = 1 ORDER BY month
+        """, (as_of.isoformat(),),
+    ).fetchall()
+    data = [dict(row) for row in rows]
+    current = next((row for row in data if row["month"] == as_of.strftime("%Y-%m")), None)
+    titles = {slug: None for slug in asins}
+    if current:
+        for slug, asin in asins.items():
+            row = ledger.execute(
+                "SELECT royalties_usd, orders_count, kenp FROM kdp_title_attribution WHERE snapshot_id=? AND asin=?",
+                (current["id"], asin),
+            ).fetchone()
+            if row is not None:
+                titles[slug] = dict(row)
+    return data, titles
+
+
+def _launch_windows(ledger, config: dict, article: dict, as_of: datetime) -> list[dict]:
+    launch = _local_time(article.get("published_at"))
+    if not launch or not article.get("qa_approved") or launch > as_of:
+        return []
+    windows = []
+    for days in config["launch_checkpoints_days"]:
+        due = launch + timedelta(days=days)
+        counts = {}
+        if ledger is not None:
+            counts = dict(ledger.execute(
+                """
+                SELECT event_kind, COUNT(*) FROM hub_events
+                WHERE slug=? AND julianday(occurred_at) >= julianday(?)
+                  AND julianday(occurred_at) < julianday(?)
+                  AND (event_kind='amazon_outbound' OR
+                       (event_kind='qualified_view' AND
+                        CASE WHEN json_valid(payload_json)
+                             THEN json_extract(payload_json, '$.page_id') END = ?))
+                GROUP BY event_kind
+                """,
+                (config["launch_slug"], launch.isoformat(), min(due, as_of).isoformat(),
+                 "article:" + config["launch_article"]),
+            ).fetchall())
+        windows.append({
+            "days": days,
+            "due": due.isoformat(),
+            "state": "COMPLETE" if as_of >= due else "COLLECTING",
+            "sample_requests": counts.get("qualified_view", 0) if ledger is not None else None,
+            "title_amazon_clicks": counts.get("amazon_outbound", 0) if ledger is not None else None,
+        })
+    return windows
+
+
+def build_report(
+    data_dir: Path = ROOT / "data", kdp_dir: Path = ROOT.parent / "kdp", *, as_of: datetime | None = None,
+) -> dict:
+    now = _local_time((as_of or datetime.now(BANGKOK)).isoformat())
+    config = json.loads((data_dir / "kdp_goal.json").read_text(encoding="utf-8"))
+    roster = _read_json(kdp_dir / "bookshelf-roster.json")
+    article = _read_json(data_dir / "growth_articles" / (config["launch_article"] + ".json"))
+    ledger_path = data_dir / "libra-business.db"
+    state = "AVAILABLE"
+    try:
+        with closing(sqlite3.connect(f"{ledger_path.resolve().as_uri()}?mode=ro", uri=True)) as ledger:
+            rows, titles = _money(ledger, now, config["watch_asins"])
+            windows = _launch_windows(ledger, config, article, now)
+    except sqlite3.Error:
+        state = "UNKNOWN"
+        rows, titles = [], {}
+        windows = _launch_windows(None, config, article, now)
+    books = {}
+    for slug, asin in config["watch_asins"].items():
+        listing = _read_json(kdp_dir / slug / "listing.json")
+        books[slug] = {
+            "asin": asin,
+            **_book_status(listing, roster, slug, asin),
+            "mtd": titles.get(slug),
+        }
+    return {
+        "generated_at": now.isoformat(timespec="seconds"),
+        "ledger": state,
+        "goal": _goal(rows, config, now),
+        "books": books,
+        "milestones": config["milestones_usd"],
+        "launch": windows,
+        "search_console_site": latest_search_console_snapshot(data_dir / "search_console_snapshots.jsonl", now.date()),
+    }
+
+
+def render_report(report: dict) -> str:
+    def dollars(number):
+        return "ยังไม่มีข้อมูล" if number is None else f"${number:,.2f}"
+
+    def count(value):
+        return "ยังไม่มีข้อมูล" if value is None else str(value)
+
+    goal = report["goal"]
+    current = goal["current_month"]
+    closed = goal["last_closed_month"]
+    month_label = report["generated_at"][:7]
+    lines = [
+        f"📚 Libra KDP · เป้า ${goal['target']:,}/เดือน",
+        f"{month_label} ถึงวันที่รายงาน {dollars(current['royalties_usd'] if current else None)}"
+        f" · ขาด {dollars(goal['mtd_gap'])}"
+        + (f" · KDP อัปเดต {current['observed_at'][:16]}" if current else ""),
+        f"เดือนปิดล่าสุด {closed['month'] if closed else '—'} "
+        f"{dollars(closed['royalties_usd'] if closed else None)}"
+        f" · เฉลี่ย 3 เดือน {dollars(goal['last_three_average'])}"
+        f" · ถึงเป้าแล้ว {goal['consecutive_months']}/{goal['required_months']} เดือนติด",
+        "หมุดวัด " + " → ".join(f"${value:,}" for value in report["milestones"]),
+        "",
+    ]
+    labels = {
+        "entregas-de-trabajo-es": "Entregas",
+        "adhd-adults-workbook-es": "Cuaderno de Ejercicios",
+        REVIEW_SLUG: "Toolkit",
+    }
+    status_labels = {
+        "LIVE_UPDATES_IN_REVIEW": "ฉบับเดิมขายอยู่ · ฉบับแก้รอตรวจ",
+        "LIVE": "Live",
+        "BLOCKED": "ถูกบล็อก",
+    }
+    for slug, book in report["books"].items():
+        mtd = book["mtd"]
+        sales_text = (
+            f"{dollars(mtd['royalties_usd'])} · {mtd['orders_count']} ออเดอร์ที่รายงาน"
+            if mtd is not None else "ยังไม่มีข้อมูลราย ASIN ในรอบนี้"
+        )
+        status = status_labels.get(book["status"], book["status"])
+        if slug == REVIEW_SLUG and book["checked_at"]:
+            status += f" (เช็ก {book['checked_at'][:16]})"
+        lines.append(f"• {labels.get(slug, slug)} {book['asin']} · {status} · {sales_text}")
+    for window in report["launch"]:
+        progress = "ครบกำหนด" if window["state"] == "COMPLETE" else "กำลังเก็บข้อมูล"
+        lines.append(f"• Entregas {window['days']} วัน {window['due'][:10]} · {progress}"
+                     f" · เปิดหน้าตัวอย่าง {count(window['sample_requests'])}"
+                     f" · คลิกไป Amazon ของเล่มนี้ {count(window['title_amazon_clicks'])}")
+    search = report["search_console_site"]
+    if search.get("status") == "AVAILABLE":
+        metrics = search["metrics"]
+        window = search.get("window") or {}
+        lines.append(
+            f"• Google Search Console รวมหน้าในรายงาน {window.get('start', '—')}–{window.get('end', '—')}"
+            f" · แสดง {count(metrics.get('impressions'))} · คลิก {count(metrics.get('clicks'))}"
+        )
+    page_index = search.get("page_index") or {}
+    if page_index.get("coverage"):
+        lines.append(f"• ดัชนี Google หน้าตัวอย่าง Entregas · {page_index['coverage']}")
+    review_status = report["books"].get(REVIEW_SLUG, {}).get("status")
+    if review_status == "LIVE_UPDATES_IN_REVIEW":
+        lines.append("งานถัดไป · รอผลตรวจ Toolkit แล้วตรวจว่า Kindle ส่งฉบับแก้จริง")
+    elif review_status == "BLOCKED":
+        lines.append("งานถัดไป · เปิด Bookshelf เพื่ออ่านเหตุผลที่ Amazon ระบุ")
+    if report["launch"]:
+        first = report["launch"][0]
+        if first["state"] == "COLLECTING":
+            lines.append("งานถัดไป · เก็บผลหน้า Entregas จนถึงรอบ 7 วันและ 30 วัน")
+        elif first["sample_requests"] == 0:
+            lines.append("งานถัดไป · ตรวจการจัดทำดัชนีและช่องทางเข้าถึงแบบฟอร์ม")
+        elif first["title_amazon_clicks"] == 0:
+            lines.append("งานถัดไป · ตรวจตำแหน่งและข้อความลิงก์ไป Amazon บนหน้า Entregas")
+        else:
+            lines.append("งานถัดไป · เทียบแนวโน้มคลิกกับค่าลิขสิทธิ์ราย ASIN ก่อนเลือกเล่มถัดไป")
+    lines.append("คลิกจาก Libra และออเดอร์จาก Amazon เป็นข้อมูลคนละชุด ออเดอร์ที่รายงานอาจรวมโปรฟรี")
+    return "\n".join(lines)
+
+
+def write_report(report: dict, directory: Path = DOWNLOADS) -> None:
+    directory.mkdir(parents=True, exist_ok=True)
+    contents = {
+        ".md": "# เป้ารายได้ KDP ของ Libra\n\n" + render_report(report).replace("\n", "\n\n") + "\n",
+        ".json": json.dumps(report, ensure_ascii=False, indent=2) + "\n",
+    }
+    for suffix, payload in contents.items():
+        path = directory / (REPORT_NAME + suffix)
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=directory, delete=False) as tmp:
+            tmp.write(payload)
+        Path(tmp.name).chmod(0o644)
+        Path(tmp.name).replace(path)

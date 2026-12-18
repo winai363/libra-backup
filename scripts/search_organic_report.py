@@ -62,6 +62,8 @@ def latest_search_console_snapshot(
         "window": search_console.get("window"),
         "metrics": search_console["metrics"],
         **({"page_index": search_console["page_index"]} if isinstance(search_console.get("page_index"), dict) else {}),
+        **({"page_performance": search_console["page_performance"]}
+           if isinstance(search_console.get("page_performance"), dict) else {}),
     }
 
 

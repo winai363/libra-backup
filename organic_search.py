@@ -106,6 +106,17 @@ def related_articles(topic: dict | None, article_id: str, *, limit: int = 3) -> 
     ][:limit]
 
 
+def article_modified_at(article: dict) -> str | None:
+    try:
+        updated = datetime.fromisoformat(article["updated_at"])
+        published = datetime.fromisoformat(article["published_at"])
+        if published <= updated <= datetime.now(timezone.utc):
+            return updated.isoformat()
+    except (KeyError, TypeError, ValueError):
+        pass
+    return None
+
+
 def public_search_urls(topics: list[dict], site_base: str, public_mount: str) -> list[str]:
     base = site_base.rstrip("/")
     mount = "/" + public_mount.strip("/")

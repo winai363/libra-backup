@@ -1,6 +1,7 @@
 from datetime import date
 
 from libra_search_console import (
+    collect_page_performance,
     collect_search_console,
     property_status,
     recommendation_for,
@@ -67,6 +68,24 @@ class FakeClient:
 
     def searchanalytics(self):
         return self._analytics
+
+
+def test_page_performance_filters_totals_and_queries_to_the_same_url():
+    url = "https://books.keenpeak.net/libra/growth/articles/plantilla-para-pedir-aprobacion"
+    total = {"impressions": 14, "clicks": 3}
+    query = {"keys": ["correo para pedir aprobación"], "impressions": 4, "clicks": 1}
+    client = FakeClient("siteOwner", responses=[{"rows": [total]}, {"rows": [query]}])
+    result = collect_page_performance(client, "https://books.keenpeak.net/", url,
+                                      date(2026, 12, 18), date(2026, 12, 22))
+
+    assert result["metrics"]["impressions"] == 14
+    assert result["queries"][0]["query"] == "correo para pedir aprobación"
+    totals, queries = (call["body"] for call in client._analytics.queries)
+    assert "dimensions" not in totals
+    assert queries["dimensions"] == ["query"]
+    assert totals["dimensionFilterGroups"] == queries["dimensionFilterGroups"] == [
+        {"filters": [{"dimension": "page", "operator": "equals", "expression": url}]}
+    ]
 
 
 def test_unverified_property_never_submits_or_queries():

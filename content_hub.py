@@ -294,9 +294,14 @@ def escape_text(value) -> str:
 
 
 def paragraphs_html(text) -> str:
-    """Render plain text as escaped <p> paragraphs split on blank lines, so
-    stored article bodies can never inject raw unescaped HTML into a hub
-    page."""
-    text = str(text or "")
-    paragraphs = [escape_text(chunk.strip()) for chunk in text.split("\n\n") if chunk.strip()]
-    return "\n".join(f"<p>{p}</p>" for p in paragraphs) or "<p></p>"
+    """Render escaped paragraphs and standalone level-two headings."""
+    blocks = []
+    for chunk in str(text or "").split("\n\n"):
+        block = chunk.strip()
+        if not block:
+            continue
+        if block.startswith("## ") and "\n" not in block:
+            blocks.append(f"<h2>{escape_text(block[3:])}</h2>")
+        else:
+            blocks.append(f"<p>{escape_text(block)}</p>")
+    return "\n".join(blocks) or "<p></p>"

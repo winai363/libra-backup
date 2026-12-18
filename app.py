@@ -36,6 +36,7 @@ from content_hub import (
 from organic_search import (
     SEARCH_CAMPAIGN,
     UNATTRIBUTED_CAMPAIGN,
+    article_modified_at,
     build_view_event,
     eligible_topics,
     load_search_portfolio,
@@ -1545,14 +1546,15 @@ def _topic_cards(topics: list[dict], books_site_base: str | None = None) -> str:
     return "\n".join(cards)
 
 
-def _article_cards(topic: dict) -> str:
+def _article_cards(topic: dict, *, tracked: bool = True) -> str:
+    suffix = f"?c={SEARCH_CAMPAIGN}" if tracked else ""
     return "\n".join(
-        '<li><a class="note-card" lang="{}" href="{}?c={}"><span class="note-card__title">{}</span>'
+        '<li><a class="note-card" lang="{}" href="{}{}"><span class="note-card__title">{}</span>'
         '<span class="note-card__summary">{}</span><span class="note-card__arrow" '
         'aria-hidden="true">→</span></a></li>'.format(
             escape_text(article.get("language", topic.get("language", "en"))),
             escape_text(_public_path(f"/growth/articles/{article['id']}")),
-            SEARCH_CAMPAIGN,
+            suffix,
             escape_text(article.get("title", article["id"])),
             escape_text(article.get("description", "")),
         )
@@ -1629,7 +1631,7 @@ async def search_guide_topic(topic_id: str, request: Request):
         cta_path = _hub_cta_path(topic["slug"], campaign, destination)
     except TrackingConfigError:
         raise HTTPException(status_code=503, detail="Growth tracking is temporarily unavailable")
-    articles = _article_cards(topic)
+    articles = _article_cards(topic, tracked=not on_books_site)
     canonical = f"{_search_site_base(config)}{_public_path(f'/guides/{topic_id}')}"
     cover = _guide_cover_url(request, config, topic["slug"])
     language = topic.get("language", "en")
@@ -1688,9 +1690,16 @@ async def search_sitemap(request: Request):
         return Response("Not found", status_code=404, media_type="text/plain")
     root = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     site_base = _search_site_base(config) if _on_books_site(request, config) else GROWTH_SITE_BASE
+    modified = {
+        site_base + _public_path(f"/growth/articles/{article['id']}"): date
+        for topic in topics for article in topic["articles"]
+        if (date := article_modified_at(article))
+    }
     for url in public_search_urls(topics, site_base, LIBRA_PUBLIC_MOUNT):
         node = ET.SubElement(root, "url")
         ET.SubElement(node, "loc").text = url
+        if url in modified:
+            ET.SubElement(node, "lastmod").text = modified[url]
     return Response(
         ET.tostring(root, encoding="unicode", xml_declaration=True),
         media_type="application/xml",
@@ -1806,6 +1815,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
             f'<h2 id="related-title" lang="{ui_language}">{escape_text(copy["related"])}</h2>'
             f'<ul class="related-grid">{links}</ul></aside>'
         )
+    modified_at = article_modified_at(article)
     structured = json.dumps({
         "@context": "https://schema.org",
         "@type": "Article",
@@ -1813,6 +1823,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "description": article.get("description", ""),
         "inLanguage": article.get("language") or "en",
         "datePublished": article.get("published_at"),
+        **({"dateModified": modified_at} if modified_at else {}),
         "mainEntityOfPage": canonical,
     }, ensure_ascii=False, indent=2).replace("<", "\\u003c")
     disclosures = {

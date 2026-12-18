@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from libra_search_console import collect_search_console, recommendation_for
+from libra_search_console import collect_page_performance, collect_search_console, recommendation_for
 from organic_search import load_search_portfolio
 from scripts.search_organic_report import build_report
 
@@ -157,6 +157,12 @@ def collect_live(
                 }
             except Exception:
                 result["page_index"] = {"url": inspect_url, "verdict": "UNKNOWN"}
+            if site != SITE and isinstance((result.get("metrics") or {}).get("impressions"), int):
+                try:
+                    result["page_performance"] = collect_page_performance(client, site, inspect_url, start, end)
+                except Exception as error:
+                    result["page_performance"] = {"url": inspect_url, "status": "UNKNOWN",
+                                                  "error_class": error.__class__.__name__}
         if result.get("sitemap") == "SUBMITTED":
             submission["state"] = "SUBMITTED"
             submission["submitted_on"] = today.isoformat()

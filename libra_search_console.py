@@ -30,6 +30,26 @@ def _metrics(rows: list[dict]) -> dict:
     }
 
 
+def collect_page_performance(client, site: str, url: str, start: date, end: date) -> dict:
+    body = {
+        "startDate": start.isoformat(),
+        "endDate": end.isoformat(),
+        "dataState": "final",
+        "dimensionFilterGroups": [{"filters": [{"dimension": "page", "operator": "equals", "expression": url}]}],
+    }
+    endpoint = client.searchanalytics()
+    rows = endpoint.query(siteUrl=site, body=body).execute().get("rows", [])
+    metrics = _metrics(rows)
+    queries = []
+    if metrics["impressions"]:
+        result = endpoint.query(siteUrl=site, body={**body, "dimensions": ["query"], "rowLimit": 10}).execute()
+        queries = [
+            {"query": row["keys"][0], **_metrics([row])}
+            for row in result.get("rows", []) if row.get("keys")
+        ]
+    return {"url": url, "metrics": metrics, "queries": queries}
+
+
 def collect_search_console(
     client,
     site: str,

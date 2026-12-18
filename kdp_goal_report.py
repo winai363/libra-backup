@@ -254,6 +254,14 @@ def render_report(report: dict) -> str:
     page_index = search.get("page_index") or {}
     if page_index.get("coverage"):
         lines.append(f"• ดัชนี Google หน้าตัวอย่าง Entregas · {page_index['coverage']}")
+    search_page = search.get("page_performance") or {}
+    if search_page.get("metrics"):
+        metrics = search_page["metrics"]
+        lines.append(f"• Google หน้าตัวอย่าง Entregas · แสดง {count(metrics.get('impressions'))}"
+                     f" · คลิก {count(metrics.get('clicks'))}")
+        queries = [row["query"] for row in search_page.get("queries", [])[:3]]
+        if queries:
+            lines.append("  คำค้นที่ Google รายงาน · " + " / ".join(queries))
     review_status = report["books"].get(REVIEW_SLUG, {}).get("status")
     if review_status == "LIVE_UPDATES_IN_REVIEW":
         lines.append("งานถัดไป · รอผลตรวจ Toolkit แล้วตรวจว่า Kindle ส่งฉบับแก้จริง")

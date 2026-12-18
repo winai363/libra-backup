@@ -1,0 +1,15 @@
+{
+  "id": "plantilla-para-pedir-aprobacion",
+  "language": "es",
+  "title": "Plantilla gratis para pedir la aprobación de un archivo",
+  "description": "Copia un mensaje para pedir por correo o chat la aprobación de un archivo. Incluye un ejemplo y tres comprobaciones para evitar dudas sobre la versión.",
+  "target_slug": "entregas-de-trabajo-es",
+  "campaign": "search-surface",
+  "cta_label": "Ver el libro Kindle en Amazon",
+  "book_line": "Guía breve en español con cinco capítulos, casos resueltos y una ficha para registrar revisiones, aprobaciones y entregas.",
+  "body": "Rellena los campos y pega el mensaje en el correo o chat donde se está revisando el archivo.\n\nCopia este mensaje\n\nHola, [persona responsable]. Te comparto [archivo y versión]: [enlace]. Revisa [sección o cambio concreto].\n\n¿Apruebas [decisión exacta]? Necesito tu respuesta antes de [fecha y hora] para [siguiente paso]. Si hace falta corregir algo, dime qué cambio debo hacer.\n\nSi vence el plazo, [qué queda pendiente y a quién avisaré].\n\nEjemplo rellenado\n\nInés, te comparto el aviso del taller v3: [enlace]. Revisa el botón «Inscríbete» y su destino.\n\n¿Apruebas enviar el aviso v3 con este enlace? Necesito tu respuesta el jueves a las 14:00 para cerrar la lista de envíos. Si el enlace debe cambiar, envíame el correcto.\n\nSi vence el plazo, dejaré el aviso como borrador y avisaré al equipo de envíos.\n\nAntes de enviar\n\nComprueba que la persona puede abrir el archivo y que el enlace apunta a la versión indicada.\n\nRelee la pregunta. Si responde «Sí», debe quedar claro qué aprobó.\n\nGuarda la respuesta en el mismo hilo. Si solo dice «Visto», la decisión sigue pendiente.",
+  "qa_approved": true,
+  "published_at": "2026-12-18T16:06:54+07:00",
+  "approved_by": "Bui — aprobación explícita para publicar la plantilla en Libra, 2026-12-18",
+  "semantic_review": "Revisión editorial de español por agente; reutiliza literalmente la plantilla preparada y verificada para este lanzamiento."
+}

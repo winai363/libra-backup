@@ -149,6 +149,7 @@ def test_partial_fetch_does_not_claim_books_vanished(telegram, isolated_paths):
     ("Live With unpublished changes", "LIVE"),
     ("In review Submitted on August 22, 2026", "IN_REVIEW"),
     ("Live - Updates in review", "LIVE_UPDATES_IN_REVIEW"),
+    ("Live Updates publishing", "LIVE_UPDATES_PUBLISHING"),
     ("Live – Updates in review Submitted on Sep 1, 2026", "LIVE_UPDATES_IN_REVIEW"),
     ("Blocked", "BLOCKED"),
     ("Draft", "DRAFT"),

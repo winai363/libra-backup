@@ -130,13 +130,13 @@ def public_search_urls(topics: list[dict], site_base: str, public_mount: str) ->
     return urls
 
 
-def build_view_event(slug: str, campaign: str, page_id: str, *, now=None) -> dict:
+def build_view_event(slug: str, campaign: str, page_id: str, *, now=None, event_kind="qualified_view") -> dict:
     return {
         "event_key": secrets.token_hex(16),
         "occurred_at": (now or datetime.now(timezone.utc)).isoformat(),
         "slug": slug,
         "campaign": campaign,
-        "event_kind": "qualified_view",
+        "event_kind": event_kind,
         "payload": {"page_id": page_id},
     }
 

@@ -113,7 +113,8 @@ def test_owned_domain_records_approved_article_and_amazon_click(client):
     campaign_file.write_text(json.dumps(campaigns))
     article_file = libra_app.GROWTH_ARTICLES_DIR / "a1.json"
     article = json.loads(article_file.read_text())
-    article.update(updated_at="2026-10-12T09:00:00+07:00", body="## Plantilla\n\nHola, [nombre].")
+    article.update(updated_at="2026-10-12T09:00:00+07:00", download_section="Plantilla",
+                   body="Introducción.\n\n## Plantilla\n\nHola, [nombre].")
     article_file.write_text(json.dumps(article))
     for slug in ("book-a", "held-book"):
         (libra_app.KDP_DIR / slug / "cover.jpg").write_bytes(b"cover")
@@ -124,6 +125,12 @@ def test_owned_domain_records_approved_article_and_amazon_click(client):
     assert soup.select_one('link[rel="canonical"]')["href"] == site + "/libra/growth/articles/a1"
     assert soup.select_one('meta[property="og:image"]')["content"] == site + "/libra/guides/covers/book-a"
     assert soup.select_one(".article-body h2").get_text() == "Plantilla"
+    download = soup.select_one(".article-download a")["href"].removeprefix("/libra")
+    response = client.get(download, headers=headers)
+    assert response.text == "Hola, [nombre].\n"
+    assert response.headers["content-disposition"] == 'attachment; filename="a1.txt"'
+    assert response.headers["x-robots-tag"] == "noindex"
+    assert client.get(download).status_code == 404
     assert json.loads(soup.select_one('script[type="application/ld+json"]').string)["dateModified"] == article["updated_at"]
     cta = soup.select_one('a[href^="/libra/growth/out/"]')["href"]
     redirect = client.get(cta.removeprefix("/libra"), headers=headers, follow_redirects=False)
@@ -137,6 +144,7 @@ def test_owned_domain_records_approved_article_and_amazon_click(client):
     with sqlite3.connect(libra_app.PROFIT_LEDGER_FILE) as ledger:
         assert ledger.execute("SELECT event_kind, campaign FROM hub_events").fetchall() == [
             ("qualified_view", "keenpeak-books"),
+            ("sample_download", "keenpeak-books"),
             ("amazon_outbound", "keenpeak-books"),
         ]
 

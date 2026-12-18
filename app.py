@@ -1463,7 +1463,9 @@ def _guide_cover_url(request: Request, config: dict, slug: str) -> str:
     return f"{GROWTH_SITE_BASE}{_public_path(f'/api/books/{slug}/cover')}"
 
 
-def _record_search_view(request: Request, slug: str, page_id: str, campaign: str) -> None:
+def _record_search_view(
+    request: Request, slug: str, page_id: str, campaign: str, *, event_kind: str = "qualified_view",
+) -> None:
     user_agent = request.headers.get("user-agent") or ""
     if (
         is_bot_user_agent(user_agent)
@@ -1473,7 +1475,7 @@ def _record_search_view(request: Request, slug: str, page_id: str, campaign: str
         return
     record_hub_event(
         PROFIT_LEDGER_FILE,
-        build_view_event(slug, campaign, page_id),
+        build_view_event(slug, campaign, page_id, event_kind=event_kind),
     )
 
 
@@ -1732,7 +1734,7 @@ async def growth_book_hub_page(slug: str, c: str | None = None):
 
 
 @app.get("/growth/articles/{article_id}", response_class=HTMLResponse)
-async def growth_article_hub_page(article_id: str, request: Request, c: str | None = None):
+async def growth_article_hub_page(article_id: str, request: Request, c: str | None = None, download: bool = False):
     """Public article hub page with exactly one tracked Amazon CTA linking
     to the article's target book."""
     if not _SLUG_ID_RE.fullmatch(article_id):
@@ -1770,6 +1772,19 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         campaign = SEARCH_CAMPAIGN if c == SEARCH_CAMPAIGN else UNATTRIBUTED_CAMPAIGN
     else:
         campaign = _hub_campaign(article.get("campaign"))
+    download_text = ""
+    if on_books_site and article.get("download_section"):
+        marker = f"\n\n## {article['download_section']}\n\n"
+        _, _, section = str(article.get("body", "")).partition(marker)
+        download_text = section.partition("\n\n## ")[0].strip()
+    if download:
+        if not download_text:
+            raise HTTPException(status_code=404)
+        _record_search_view(request, target_slug, f"article:{article_id}", campaign, event_kind="sample_download")
+        return Response(download_text + "\n", media_type="text/plain", headers={
+            "Content-Disposition": f'attachment; filename="{article_id}.txt"',
+            "X-Robots-Tag": "noindex",
+        })
     try:
         cta_path = _hub_cta_path(target_slug, campaign, destination)
     except TrackingConfigError:
@@ -1851,6 +1866,11 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "BOOK_FORMAT": escape_text(_book_offer(target_slug)["format_line"]),
         "TITLE": escape_text(article.get("title", article_id)),
         "BODY": paragraphs_html(article.get("body", "")),
+        "DOWNLOAD": (
+            f'<p class="article-download"><a href="{escape_text(_public_path(f"/growth/articles/{article_id}"))}'
+            '?download=1">Descargar plantilla editable (.txt)</a></p>'
+            if download_text else ""
+        ),
         "CTA_URL": escape_text(cta_path),
         "CTA_LABEL": escape_text(article.get("cta_label", "View on Amazon")),
         "GUIDE_NAV": guide_nav,

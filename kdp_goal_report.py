@@ -125,7 +125,7 @@ def _launch_windows(ledger, config: dict, article: dict, as_of: datetime, site_c
                 WHERE slug=? AND julianday(occurred_at) >= julianday(?)
                   AND julianday(occurred_at) < julianday(?)
                   AND (event_kind='amazon_outbound' OR
-                       (event_kind='qualified_view' AND
+                       (event_kind IN ('qualified_view', 'sample_download') AND
                         CASE WHEN json_valid(payload_json)
                              THEN json_extract(payload_json, '$.page_id') END = ?))
                 GROUP BY event_kind
@@ -135,6 +135,7 @@ def _launch_windows(ledger, config: dict, article: dict, as_of: datetime, site_c
             )}
         views = counts.get("qualified_view", (0, 0))
         clicks = counts.get("amazon_outbound", (0, 0))
+        downloads = counts.get("sample_download", (0, 0))
         window = {
             "days": days,
             "due": due.isoformat(),
@@ -145,6 +146,7 @@ def _launch_windows(ledger, config: dict, article: dict, as_of: datetime, site_c
         if site_campaign:
             window["owned_site"] = {
                 "sample_requests": views[1] if ledger is not None else None,
+                "sample_downloads": downloads[1] if ledger is not None else None,
                 "title_amazon_clicks": clicks[1] if ledger is not None else None,
             }
         windows.append(window)
@@ -177,6 +179,7 @@ def build_report(
             "asin": asin,
             **_book_status(listing, roster, slug, asin),
             "mtd": titles.get(slug),
+            "pending_update": bool(listing.get("pending_update")),
         }
     return {
         "generated_at": now.isoformat(timespec="seconds"),
@@ -221,6 +224,7 @@ def render_report(report: dict) -> str:
     }
     status_labels = {
         "LIVE_UPDATES_IN_REVIEW": "ฉบับเดิมขายอยู่ · ฉบับแก้รอตรวจ",
+        "LIVE_UPDATES_PUBLISHING": "Amazon กำลังเผยแพร่ฉบับแก้",
         "LIVE": "Live",
         "BLOCKED": "ถูกบล็อก",
     }
@@ -242,6 +246,7 @@ def render_report(report: dict) -> str:
         if "owned_site" in window:
             site = window["owned_site"]
             lines.append(f"  KeenPeak · เปิดตัวอย่าง {count(site['sample_requests'])}"
+                         f" · ดาวน์โหลด {count(site['sample_downloads'])}"
                          f" · คลิกไป Amazon {count(site['title_amazon_clicks'])}")
     search = report["search_console_site"]
     if search.get("status") == "AVAILABLE":
@@ -265,6 +270,10 @@ def render_report(report: dict) -> str:
     review_status = report["books"].get(REVIEW_SLUG, {}).get("status")
     if review_status == "LIVE_UPDATES_IN_REVIEW":
         lines.append("งานถัดไป · รอผลตรวจ Toolkit แล้วตรวจว่า Kindle ส่งฉบับแก้จริง")
+    elif review_status == "LIVE_UPDATES_PUBLISHING":
+        lines.append("งานถัดไป · รอ Toolkit กลับเป็น Live แล้วตรวจว่าฉบับที่ขายมี QR และเปิดชุดดาวน์โหลดได้")
+    elif review_status == "LIVE" and report["books"][REVIEW_SLUG].get("pending_update"):
+        lines.append("งานถัดไป · Toolkit กลับเป็น Live แล้ว ตรวจว่า Kindle ส่งฉบับแก้ก่อนปิดงาน")
     elif review_status == "BLOCKED":
         lines.append("งานถัดไป · เปิด Bookshelf เพื่ออ่านเหตุผลที่ Amazon ระบุ")
     if report["launch"]:

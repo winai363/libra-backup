@@ -64,7 +64,9 @@ def test_daily_report_uses_latest_kdp_totals_and_excludes_late_launch_events(tmp
     first, second = report["launch"]
     assert (first["state"], first["sample_requests"], first["title_amazon_clicks"]) == ("COMPLETE", 1, 1)
     assert (second["state"], second["sample_requests"], second["title_amazon_clicks"]) == ("COLLECTING", 1, 2)
-    assert first["owned_site"] == second["owned_site"] == {"sample_requests": 1, "title_amazon_clicks": 1}
+    assert first["owned_site"] == second["owned_site"] == {
+        "sample_requests": 1, "sample_downloads": 0, "title_amazon_clicks": 1,
+    }
 
 
 def test_two_recent_closed_months_at_target_are_required():

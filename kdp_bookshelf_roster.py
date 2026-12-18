@@ -47,7 +47,7 @@ from kdp_sales_sync import build_indexes, _load_json, _tokens  # noqa: E402
 
 # Status priority when several bookshelf rows resolve to the same local book
 # (duplicate uploads): keep the most "real" one's ASIN.
-_STATUS_RANK = {"LIVE": 4, "LIVE_UPDATES_IN_REVIEW": 4, "IN_REVIEW": 3, "DRAFT": 2,
+_STATUS_RANK = {"LIVE": 4, "LIVE_UPDATES_IN_REVIEW": 4, "LIVE_UPDATES_PUBLISHING": 4, "IN_REVIEW": 3, "DRAFT": 2,
                 "UNPUBLISHED": 1, "UNKNOWN": 0}
 
 ASIN_RE = re.compile(r"\bB0[A-Z0-9]{8}\b")
@@ -80,6 +80,8 @@ def classify_status(text: str) -> str:
         return "LIVE_UPDATES_IN_REVIEW" if "live" in t else "IN_REVIEW"
     if "blocked" in t or "quality issue" in t or "needs your attention" in t:
         return "BLOCKED"
+    if "live" in t and "updates publishing" in t:
+        return "LIVE_UPDATES_PUBLISHING"
     # "Live With unpublished changes" = the book IS live (selling); it just has a
     # draft edit that was never submitted. Must be checked BEFORE the bare
     # "unpublish" rule below, or the word "unpublished" mis-flags a live book as

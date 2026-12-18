@@ -61,7 +61,7 @@ except ImportError:  # a missing registry must degrade the report, not break it
 # A book whose shelf row is one of these is out of the campaign until it is Live
 # again. "Live - Updates in review" is still selling, so it is watched, not paused.
 PAUSE_STATUSES = ("IN_REVIEW", "BLOCKED", "UNPUBLISHED", "DRAFT")
-WATCH_STATUSES = ("LIVE_UPDATES_IN_REVIEW",)
+WATCH_STATUSES = ("LIVE_UPDATES_IN_REVIEW", "LIVE_UPDATES_PUBLISHING")
 
 
 def _load_json(path: Path, default):

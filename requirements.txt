@@ -6,3 +6,4 @@ python-dotenv
 pillow
 playwright
 stripe==15.5.1
+opencv-python-headless>=4.8

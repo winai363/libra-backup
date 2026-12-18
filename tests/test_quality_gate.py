@@ -2,6 +2,7 @@
 import json
 import sys
 import tempfile
+import zipfile
 import pytest
 from pathlib import Path
 from PIL import Image
@@ -14,8 +15,7 @@ KDP_DIR = Path("/root/kdp")
 
 @pytest.fixture(autouse=True)
 def _stub_epubcheck(monkeypatch):
-    """The synthetic fixture EPUB is a placeholder, not a real zip, so the
-    external W3C epubcheck tool can't validate it and reports a fatal. These
+    """The synthetic fixture EPUB is not a fully conforming package. These
     tests exercise validate_book's deterministic logic (word count, sections,
     references, URLs, cover), not the epubcheck integration — so stub it clean.
     Real books are still epubchecked by the production pipeline."""
@@ -69,8 +69,11 @@ def _make_book(tmp_path, words=12000, sections=15, refs=10, fiction=False):
     img = Image.new("RGB", (1600, 2560), color="white")
     img.save(str(book_dir / "cover.jpg"))
 
-    # EPUB (minimal — just needs to be > 5000 bytes)
-    (book_dir / "ebook.epub").write_bytes(b"PK" + b"\x00" * 6000)
+    # This package contains a real spine document for the resource check.
+    with zipfile.ZipFile(book_dir / "ebook.epub", "w") as archive:
+        archive.writestr("META-INF/container.xml", '<container><rootfiles><rootfile full-path="book.opf"/></rootfiles></container>')
+        archive.writestr("book.opf", '<package><manifest><item id="pr" href="chapter.xhtml"/></manifest><spine><itemref idref="pr"/></spine></package>')
+        archive.writestr("chapter.xhtml", "<html><body><p>" + "Test content. " * 500 + "</p></body></html>")
 
     # Research files
     (book_dir / "market-research.md").write_text("# Market Research\n\nTest market research content.")
@@ -242,3 +245,32 @@ def test_real_http_error_blocks_book(tmp_path, monkeypatch):
 
     assert not report.passed
     assert any("Unreachable reference URLs" in error for error in report.errors)
+
+
+def test_reader_resource_check_rejects_placeholder_in_final_epub(tmp_path, monkeypatch):
+    book_dir, slug = _make_book(tmp_path)
+    monkeypatch.setattr("quality_gate.KDP_DIR", tmp_path)
+    with zipfile.ZipFile(book_dir / "ebook.epub", "w") as archive:
+        archive.writestr("updated.xhtml", "<html><body><p>Scan [QR7].</p></body></html>" + " " * 6000)
+        archive.writestr(
+            "META-INF/container.xml",
+            '<container><rootfiles><rootfile full-path="updated.opf"/></rootfiles></container>',
+        )
+        archive.writestr(
+            "updated.opf",
+            '<package><manifest><item id="p" href="updated.xhtml"/></manifest>'
+            '<spine><itemref idref="p"/></spine></package>',
+        )
+    assert any("Unresolved QR placeholders: [QR7]" in error for error in validate_book(slug).errors)
+
+
+def test_download_promise_must_have_a_link_in_the_epub(tmp_path, monkeypatch):
+    book_dir, slug = _make_book(tmp_path)
+    monkeypatch.setattr("quality_gate.KDP_DIR", tmp_path)
+    path = book_dir / "listing.json"
+    listing = json.loads(path.read_text())
+    listing["title"] += " with Downloadable Templates"
+    path.write_text(json.dumps(listing))
+    url = "https://example.com/templates.zip"
+    (book_dir / "reader-resources.json").write_text(json.dumps({url: "a" * 64}))
+    assert any(f"Promised download is not linked in the final EPUB: {url}" in error for error in validate_book(slug).errors)

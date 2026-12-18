@@ -1949,6 +1949,15 @@ def _sample_pdf(slug: str) -> Path | None:
     return sample if sample.exists() else None
 
 
+@app.api_route("/resources/ai-productivity-toolkit.zip", methods=["GET", "HEAD"], include_in_schema=False)
+async def ai_productivity_toolkit_resources():
+    """Companion downloads for the AI-Enhanced Productivity Toolkit."""
+    archive = Path(__file__).parent / "data" / "reader_resources" / "ai-productivity-toolkit.zip"
+    if not archive.is_file():
+        raise HTTPException(status_code=404)
+    return FileResponse(archive, media_type="application/zip", filename=archive.name)
+
+
 @app.get("/growth/products/{slug}/sample.pdf")
 async def growth_product_sample(slug: str):
     """Public free extract -- only for a book that is actually a live product,

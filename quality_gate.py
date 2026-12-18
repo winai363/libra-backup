@@ -18,6 +18,8 @@ from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
+from reader_resources import reader_resource_errors
+
 
 KDP_DIR = Path("/root/kdp")
 MIN_WORDS = 9_000
@@ -441,6 +443,8 @@ def validate_book(
 
     content = required["ebook.md"].read_text(encoding="utf-8")
     metadata = required["metadata.yaml"].read_text(encoding="utf-8")
+    for error in reader_resource_errors(book_dir, listing, content, check_downloads=check_urls):
+        report.error(error)
     fiction = _is_fiction(listing)
     lang_code = _language_code(listing, metadata)
     units, unit_name = _content_units(content, lang_code)

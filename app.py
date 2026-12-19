@@ -2025,6 +2025,18 @@ async def ai_productivity_toolkit_resources():
     return FileResponse(archive, media_type="application/zip", filename=archive.name)
 
 
+@app.api_route("/recursos/tdah-mujeres", methods=["GET", "HEAD"], include_in_schema=False)
+async def tdah_mujeres_printable_sheets():
+    """Printable A4 sheets promised inside "TDAH en mujeres adultas: Cuaderno de trabajo"."""
+    sheets = Path(__file__).parent / "data" / "reader_resources" / "tdah-mujeres-cuaderno-es-hojas-imprimibles.pdf"
+    if not sheets.is_file():
+        raise HTTPException(status_code=404)
+    return FileResponse(
+        sheets, media_type="application/pdf", filename="tdah-mujeres-hojas-imprimibles.pdf",
+        content_disposition_type="inline", headers={"X-Robots-Tag": "noindex"},
+    )
+
+
 @app.get("/growth/products/{slug}/sample.pdf")
 async def growth_product_sample(slug: str):
     """Public free extract -- only for a book that is actually a live product,

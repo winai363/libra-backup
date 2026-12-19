@@ -632,3 +632,12 @@ def test_pin_image_is_served_only_for_an_approved_article(client, tmp_path, monk
     assert client.get("/growth/pins/draft-1.jpg").status_code == 404
     assert client.get("/growth/pins/no-such-article.jpg").status_code == 404
     assert client.get("/growth/pins/..%2Fsecret.jpg").status_code == 404
+
+
+def test_tdah_mujeres_printable_sheets_download_without_login(client):
+    """The workbook prints this address; it must serve the reviewed PDF to anyone."""
+    response = client.get("/recursos/tdah-mujeres")
+    assert response.status_code == 200
+    assert response.headers["content-type"] == "application/pdf"
+    assert response.content.startswith(b"%PDF")
+    assert client.head("/recursos/tdah-mujeres").status_code == 200

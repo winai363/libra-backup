@@ -1,8 +1,8 @@
 {
   "id": "plantilla-para-pedir-aprobacion",
   "language": "es",
-  "title": "Correo para pedir la aprobación de un documento",
-  "description": "Copia una plantilla gratis para pedir la aprobación de un documento por correo o chat. Incluye asuntos de ejemplo, un mensaje completo y un recordatorio.",
+  "title": "Correo formal para pedir la aprobación de un documento: ejemplo y plantilla",
+  "description": "Ejemplo de correo formal para pedir la aprobación de un documento, con una plantilla gratis para copiar, asuntos de ejemplo y un recordatorio.",
   "target_slug": "entregas-de-trabajo-es",
   "download_section": "Plantilla de correo para solicitar una aprobación",
   "campaign": "search-surface",
@@ -13,5 +13,5 @@
   "published_at": "2026-12-18T16:06:54+07:00",
   "approved_by": "Bui — aprobación explícita para publicar la plantilla en Libra, 2026-12-18",
   "semantic_review": "Edición en español: se conserva la plantilla original y se comprueban el asunto, el recordatorio y el cambio de versión con el ejemplo del aviso del taller.",
-  "updated_at": "2026-12-18T19:05:51+07:00"
+  "updated_at": "2026-12-19T09:50:08+07:00"
 }

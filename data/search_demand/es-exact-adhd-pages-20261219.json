@@ -1,0 +1,234 @@
+{
+ "generated_at": "2026-12-19T09:49:47+07:00",
+ "source": "KeywordPlanIdeaService.GenerateKeywordHistoricalMetrics",
+ "language": "es",
+ "geos": [
+  "ES",
+  "MX",
+  "US",
+  "AR",
+  "CO",
+  "CL",
+  "PE"
+ ],
+ "books": {
+  "adhd-pages": [
+   {
+    "query": "ceguera temporal",
+    "close_variants": [],
+    "avg_monthly_searches": 480,
+    "competition": "LOW"
+   },
+   {
+    "query": "disfunción ejecutiva tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 210,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah y memoria",
+    "close_variants": [],
+    "avg_monthly_searches": 90,
+    "competition": "LOW"
+   },
+   {
+    "query": "procrastinación tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 90,
+    "competition": "LOW"
+   },
+   {
+    "query": "que es la disfuncion ejecutiva",
+    "close_variants": [],
+    "avg_monthly_searches": 50,
+    "competition": "LOW"
+   },
+   {
+    "query": "parálisis por tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 40,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah desorden",
+    "close_variants": [],
+    "avg_monthly_searches": 30,
+    "competition": "LOW"
+   },
+   {
+    "query": "ceguera del tiempo tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 30,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah y el tiempo",
+    "close_variants": [],
+    "avg_monthly_searches": 20,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah habitos",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah llegar tarde",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah gestion del tiempo",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "HIGH"
+   },
+   {
+    "query": "modo espera tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "paralisis tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah perder cosas",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah olvidar citas",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "ordenar la casa con tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah limpieza casa",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah empezar tareas",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah no puedo empezar",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah interrupciones",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah planificación",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "como planificar con tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah lista de tareas",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah cocinar",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah pagos facturas",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah correo electronico",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah productividad",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah trucos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "trucos para tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah memoria adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "gestión del tiempo tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah postergar",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah motivación",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah rutina diaria",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "rutina diaria para adultos con tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   }
+  ]
+ }
+}

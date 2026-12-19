@@ -1,0 +1,340 @@
+{
+ "generated_at": "2026-12-19T09:48:37+07:00",
+ "source": "KeywordPlanIdeaService.GenerateKeywordHistoricalMetrics",
+ "language": "es",
+ "geos": [
+  "ES",
+  "MX",
+  "US",
+  "AR",
+  "CO",
+  "CL",
+  "PE"
+ ],
+ "books": {
+  "entregas-de-trabajo-es": [
+   {
+    "query": "acta de entrega",
+    "close_variants": [],
+    "avg_monthly_searches": 2400,
+    "competition": "LOW"
+   },
+   {
+    "query": "como redactar un correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 1300,
+    "competition": "LOW"
+   },
+   {
+    "query": "correo formal ejemplo",
+    "close_variants": [],
+    "avg_monthly_searches": 1000,
+    "competition": "LOW"
+   },
+   {
+    "query": "como empezar un correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 880,
+    "competition": "LOW"
+   },
+   {
+    "query": "como terminar un correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 720,
+    "competition": "LOW"
+   },
+   {
+    "query": "ejemplo de correo formal",
+    "close_variants": [
+     "ejemplos de correos formales"
+    ],
+    "avg_monthly_searches": 480,
+    "competition": "LOW"
+   },
+   {
+    "query": "despedida correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 140,
+    "competition": "LOW"
+   },
+   {
+    "query": "correo de seguimiento ejemplo",
+    "close_variants": [],
+    "avg_monthly_searches": 90,
+    "competition": "LOW"
+   },
+   {
+    "query": "saludo correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 70,
+    "competition": "LOW"
+   },
+   {
+    "query": "ejemplo de correo para enviar documentos",
+    "close_variants": [],
+    "avg_monthly_searches": 30,
+    "competition": "LOW"
+   },
+   {
+    "query": "formato de entrega de trabajo",
+    "close_variants": [],
+    "avg_monthly_searches": 20,
+    "competition": "LOW"
+   },
+   {
+    "query": "plantilla correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "LOW"
+   },
+   {
+    "query": "como escribir un correo a un cliente",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "LOW"
+   },
+   {
+    "query": "correo para pedir la aprobación de un documento",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para enviar un documento",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para enviar un informe",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para entregar un trabajo",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo de entrega de proyecto",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo formal para enviar documentos ejemplo",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "asunto de correo formal",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para solicitar aprobación",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "como pedir feedback por correo",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para enviar avance de trabajo",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para enviar entregable",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "ejemplo de correo para enviar un informe",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo adjunto documento ejemplo",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "adjunto envío documento correo",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "correo para enviar propuesta",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   }
+  ],
+  "adhd-adults-workbook-es": [
+   {
+    "query": "disfunción ejecutiva",
+    "close_variants": [],
+    "avg_monthly_searches": 1000,
+    "competition": "LOW"
+   },
+   {
+    "query": "libro tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 260,
+    "competition": "HIGH"
+   },
+   {
+    "query": "agenda tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 210,
+    "competition": "HIGH"
+   },
+   {
+    "query": "tdah adultos pdf",
+    "close_variants": [],
+    "avg_monthly_searches": 170,
+    "competition": "LOW"
+   },
+   {
+    "query": "ejercicios para tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 110,
+    "competition": "MEDIUM"
+   },
+   {
+    "query": "ceguera temporal tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 110,
+    "competition": "LOW"
+   },
+   {
+    "query": "libros sobre tdah en adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 90,
+    "competition": "HIGH"
+   },
+   {
+    "query": "paralisis tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 90,
+    "competition": "LOW"
+   },
+   {
+    "query": "body doubling tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 90,
+    "competition": "LOW"
+   },
+   {
+    "query": "herramientas para tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 70,
+    "competition": "MEDIUM"
+   },
+   {
+    "query": "tdah en el trabajo",
+    "close_variants": [],
+    "avg_monthly_searches": 70,
+    "competition": "LOW"
+   },
+   {
+    "query": "planner tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 50,
+    "competition": "HIGH"
+   },
+   {
+    "query": "agenda para tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 50,
+    "competition": "HIGH"
+   },
+   {
+    "query": "mejores libros tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 40,
+    "competition": "HIGH"
+   },
+   {
+    "query": "ejercicios para adultos con tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 20,
+    "competition": "MEDIUM"
+   },
+   {
+    "query": "funciones ejecutivas tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 20,
+    "competition": "MEDIUM"
+   },
+   {
+    "query": "consejos para adultos con tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah adultos trabajo",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "LOW"
+   },
+   {
+    "query": "tdah y limpieza",
+    "close_variants": [],
+    "avg_monthly_searches": 10,
+    "competition": "LOW"
+   },
+   {
+    "query": "cuaderno tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah procrastinacion",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "como organizar la casa con tdah",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "rutina tdah adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "como vivir con tdah en adultos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   },
+   {
+    "query": "tdah olvidos",
+    "close_variants": [],
+    "avg_monthly_searches": 0,
+    "competition": "UNSPECIFIED"
+   }
+  ]
+ }
+}

@@ -8,67 +8,17 @@
   "cta_label": "Ver el cuaderno Kindle en Amazon",
   "book_line": "Cuaderno de trabajo para mujeres adultas con TDAH: 69 hojas con una tarea concreta cada una, sobre casa, trabajo, energía y citas. Se lee en Kindle y las hojas se copian en una libreta o se imprimen.",
   "body": "Si eres una mujer adulta con TDAH y la casa, el trabajo y las citas se acumulan, separa tres momentos: empezar, seguir y cerrar. Cada uno se atasca por un motivo distinto y cada uno tiene su ejercicio. Para empezar, parte la tarea hasta que el primer paso sea muy pequeño. Para seguir, apunta en una hoja aparte lo que se te ocurra y vuelve a lo tuyo. Para cerrar, dedica cinco minutos a dejar el día listo para mañana. Solo necesitas papel, algo para escribir y un temporizador.\n\n## Para empezar: el primer paso ridículo\n\nElige una tarea que estés evitando y escríbela en la primera línea de la hoja. Debajo, contesta una pregunta: ¿cómo sabré que está terminada? Después divídela en pasos que empiecen con un verbo y anota al lado los minutos de cada uno.\n\nEl primer paso tiene que ser tan pequeño que dé un poco de risa: sacar la carpeta y ponerla en la mesa, abrir el documento, escribir el nombre de la persona en el correo. No tiene que avanzar la tarea. Solo tiene que ponerte dentro de ella.\n\nPara acabar, escribe qué día, a qué hora y dónde vas a hacer ese primer paso. Añade un premio pequeño para cuando lo termines, como un café tranquilo.\n\n## Para seguir: ideas en espera\n\nMientras trabajas en una cosa se te ocurren diez: comprar pilas, mirar aquel artículo, escribirle a tu hermana. Si las sigues, pierdes el hilo. Si intentas retenerlas, también.\n\nAntes de empezar, pon una hoja al lado y divídela en dos columnas. En la izquierda escribe «Se me ha ocurrido». En la derecha, «Después». Cada idea que aparezca se apunta en tres palabras, y vuelves a lo tuyo.\n\nCuando termines ese rato de trabajo, repasa la lista y decide qué haces con cada idea: hacerla, apuntarla donde corresponda u olvidarla. La excepción es lo que de verdad no puede esperar, como algo que se quema o alguien que espera en la puerta. Lo demás puede esperar 25 minutos.\n\n## Para cerrar: cierre del día en cinco minutos\n\nCerrar es distinto de terminar. Casi nunca se termina todo. Cerrar es dejar el día en un estado del que mañana puedas partir, y sirve para todo el día, no solo para el trabajo.\n\nToma una hoja y ponle fecha. Escribe tres cosas que hiciste hoy; las pequeñas también cuentan. Después anota lo que queda abierto y dónde lo has apuntado, para no llevarlo en la cabeza.\n\nPor último, haz cuatro comprobaciones para el día siguiente: mirar el calendario, elegir tus tres tareas de mañana, dejar preparada la ropa y lo que vas a llevar, y poner el teléfono a cargar fuera de la cama.\n\n## Una sola hoja a la vez\n\nNo empieces los tres ejercicios a la vez. Elige uno, ponle fecha y déjalo a la vista. Diez minutos bastan para empezar: pon un temporizador y, si al sonar quieres seguir, sigues. Una hoja a medias y con tachones sirve más que una hoja perfecta que nunca empiezas. Si una semana lo dejas, empieza otra vez desde hoy, sin rellenar hacia atrás.\n\nEstos tres ejercicios son hojas del cuaderno de trabajo. El cuaderno incluye todas sus hojas en un PDF tamaño A4, sin rellenar, para imprimir las que necesites tantas veces como quieras.",
-  "qa_approved": false,
-  "semantic_review": "Español neutro en registro de tú, sin voseo ni modismos regionales, con frases cortas. Se comprobó cada instrucción contra la hoja del manuscrito de la que procede (campos, ejemplos y cifras: tres palabras, 25 minutos, cinco minutos, tres cosas, cuatro comprobaciones, diez minutos) y se sustituyeron palabras de uso desigual entre países («bolígrafo», «bolso») por formas generales. Es una revisión semántica hecha al redactar; ninguna persona nativa ha leído el texto.",
-  "flagged_uncertainty": [
-    "Título: «empezar, seguir y cerrar» queda sin complemento para caber en 70 caracteres. Alternativa más clara, de 74 caracteres: «TDAH en mujeres adultas: 3 ejercicios para empezar, seguir y cerrar tareas».",
-    "«dé un poco de risa» y «el primer paso ridículo» proceden literalmente del manuscrito (hoja 7.2); un lector podría preferir «tan pequeño que parezca una broma».",
-    "«apuntarla donde corresponda»: el manuscrito dice solo «apuntar»; la precisión «donde corresponda» es de esta página.",
-    "«un café tranquilo» adapta el ejemplo del manuscrito («Un café en el balcón»)."
-  ],
+  "qa_approved": true,
+  "semantic_review": "Español neutro en registro de tú, sin voseo ni modismos regionales, con frases cortas. Se comprobó cada instrucción contra la hoja del manuscrito de la que procede (campos, ejemplos y cifras: tres palabras, 25 minutos, cinco minutos, tres cosas, cuatro comprobaciones, diez minutos) y se sustituyeron palabras de uso desigual entre países («bolígrafo», «bolso») por formas generales. Es una revisión semántica hecha al redactar; ninguna persona nativa ha leído el texto. Revisión independiente del 2026-12-19: seis cambios aplicados palabra por palabra; las cuatro dudas del autor se mantienen por decisión del revisor. Ningún hablante nativo lo ha leído.",
   "claims_check": "Sin afirmaciones médicas: el texto no habla de síntomas, diagnóstico, medicación, tratamiento, pruebas, cifras de prevalencia ni hormonas, y no promete resultados. Solo describe organización cotidiana con papel, y todas las cifras aparecen en el manuscrito.",
-  "source_map": [
-    {
-      "exercise": "El primer paso ridículo",
-      "manuscript_file": "41-empezar-seguir-cerrar.md",
-      "heading": "Hoja 7.2 · El primer paso ridículo"
-    },
-    {
-      "exercise": "Ideas en espera",
-      "manuscript_file": "41-empezar-seguir-cerrar.md",
-      "heading": "Hoja 7.5 · Ideas en espera"
-    },
-    {
-      "exercise": "Cierre del día en cinco minutos",
-      "manuscript_file": "41-empezar-seguir-cerrar.md",
-      "heading": "Hoja 7.6 · Cierre del día en cinco minutos"
-    },
-    {
-      "exercise": "Reglas de uso (una hoja a la vez, diez minutos, mal hecho cuenta)",
-      "manuscript_file": "00-antes-de-empezar.md",
-      "heading": "Cinco reglas para que el cuaderno te sirva"
-    },
-    {
-      "exercise": "Volver desde hoy, sin rellenar hacia atrás",
-      "manuscript_file": "42-sistema-semanal.md",
-      "heading": "Qué hace que un sistema aguante"
-    },
-    {
-      "exercise": "Hojas para imprimir en PDF A4",
-      "manuscript_file": "00-antes-de-empezar.md",
-      "heading": "Cinco reglas para que el cuaderno te sirva (recuadro «Las hojas para imprimir»)"
-    }
-  ],
-  "target_queries": [
-    {
-      "query": "tdah en mujeres",
-      "monthly_searches": 1000
-    },
-    {
-      "query": "tdah en mujeres adultas",
-      "monthly_searches": 880
-    },
-    {
-      "query": "tdah mujeres adultas",
-      "monthly_searches": 320
-    }
-  ],
-  "drafted_at": "2026-12-19T12:55:56+07:00",
   "semantic_qa": {
     "verdict": "SEMANTIC_QA_PASS after 6 reviewer edits applied word for word",
     "reviewed_on": "2026-12-19",
     "reviewer": "separate agent pass (not the writer)",
     "report": "/root/kdp-staging/tdah-mujeres-cuaderno-es/revision/PAGE-REVIEW-tdah-mujeres-adultas-ejercicios-es-20261219.md",
     "native_speaker_read": false
-  }
+  },
+  "published_at": "2026-12-19T13:20:49+07:00",
+  "updated_at": "2026-12-19T13:21:49+07:00",
+  "approved_by": "Bui — «ทำทั้งหมด ให้หน่อย» (página propuesta: una sola página para el cuaderno cuando KDP esté Live) y «kdp live แล้ว» en el chat, 2026-12-19"
 }

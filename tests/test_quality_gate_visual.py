@@ -194,6 +194,20 @@ def test_ai_generated_row_without_model_or_prompt_is_rejected(book):
         assert any(dropped in error for error in report.errors), dropped
 
 
+def test_code_rendered_diagrams_need_the_script_and_its_hash(book):
+    book_dir, slug, root = book
+    names = _images(book_dir)
+    drawn = {"source_kind": "code_rendered", "source": "tools/render_figures.py",
+             "tool": "tools/render_figures.py", "tool_sha256": "e" * 64}
+    _ai_provenance(book_dir, names, **drawn)
+    report = validate_book(slug, root=root, require_visuals=True)
+    assert report.passed, report.errors
+
+    _ai_provenance(book_dir, names, **{**drawn, "tool_sha256": ""})
+    report = validate_book(slug, root=root, require_visuals=True)
+    assert any("tool_sha256" in error for error in report.errors)
+
+
 def test_screenshot_row_still_needs_device_details(book):
     book_dir, slug, root = book
     names = _images(book_dir)

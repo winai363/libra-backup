@@ -710,6 +710,8 @@ VISUAL_SOURCE_KINDS = {
     "photo": ("captured_at", "device"),
     "ai_generated": ("model", "prompt", "generated_at"),
     "licensed_stock": ("source_url",),
+    # Diagrams drawn by our own script: the script and its hash are the proof.
+    "code_rendered": ("tool", "tool_sha256", "generated_at"),
 }
 
 

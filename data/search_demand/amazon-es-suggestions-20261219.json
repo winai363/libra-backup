@@ -1,0 +1,18 @@
+{
+ "generated_at": "2026-12-19T11:20:00+07:00",
+ "source": "completion.amazon.es/api/2017/suggestions (public search suggestions, read-only), mid A1RKKUPIHCS9HS; same empty result on amazon.com and amazon.com.mx for the Entregas terms",
+ "note": "A term with no suggestion has no visible shopper demand on Amazon. Suggestions are not volumes.",
+ "kindle_store": {
+  "correo formal": [], "como redactar un correo": [], "redaccion de correos": [], "correos electronicos profesionales": [],
+  "escribir correos": [], "seguimiento de entregas": [], "control de versiones": [], "comunicacion efectiva": [],
+  "correo": ["estrella correa", "correo kindle", "correo de mí kindle", "correo", "correo electronico"],
+  "redaccion": ["redaccion y ortografia"],
+  "tdah": ["tdah", "tdah adultos", "tdah de la lucha a la estrategia", "tdah gratis", "tdah niños"],
+  "libro tdah": ["libros tdah"], "tdah adultos": ["tdah adultos"]
+ },
+ "all_departments": {
+  "libro tdah": ["libro tdah", "libro tdah del caos mental al equilibrio", "libro tdah adultos", "libro tdah para adolescentes", "libro tdah niños"],
+  "tdah adultos": ["tdah adultos", "tdah adultos objetos", "agenda tdah adultos", "tdah adultos suplementos", "tdah adultos juguete", "tdah adultos mujeres", "tdah adultos pizarra", "tdah adultos ejercicios"]
+ },
+ "decision": "No KDP keyword edit on B0HWPCBVNN or B0H6VB1SDX: Amazon shows no shopper demand for the proposed Entregas terms, and the TDAH title already contains the terms Amazon suggests. An edit would re-enter KDP review for no measured gain."
+}

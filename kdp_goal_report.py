@@ -36,16 +36,23 @@ def _local_time(value) -> datetime | None:
 
 
 def _book_status(listing: dict, roster: dict, slug: str, asin: str) -> dict:
-    local = _local_time(listing.get("live_status_checked_at"))
+    # A watched ASIN may be the ebook (top-level fields) or a print edition
+    # (fields under its own "paperback"/"hardcover" key, as the roster writes them).
+    fmt, edition = next(
+        ((name, listing[name]) for name in ("paperback", "hardcover")
+         if isinstance(listing.get(name), dict) and listing[name].get("asin") == asin),
+        ("ebook", listing),
+    )
+    local = _local_time(edition.get("live_status_checked_at"))
     remote = _local_time(roster.get("fetched_at"))
     matches = [
         row for row in roster.get("entries", [])
-        if row.get("slug") == slug and row.get("asin") == asin and row.get("format") == "ebook"
+        if row.get("slug") == slug and row.get("asin") == asin and row.get("format", "ebook") == fmt
     ]
     if matches and remote and (not local or remote >= local):
         return {"status": matches[0]["status"], "checked_at": remote.isoformat()}
-    if local and listing.get("asin") == asin:
-        return {"status": listing.get("live_status", "UNKNOWN"), "checked_at": local.isoformat()}
+    if local and edition.get("asin") == asin:
+        return {"status": edition.get("live_status", "UNKNOWN"), "checked_at": local.isoformat()}
     return {"status": "UNKNOWN", "checked_at": None}
 
 

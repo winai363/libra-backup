@@ -69,6 +69,16 @@ def test_daily_report_uses_latest_kdp_totals_and_excludes_late_launch_events(tmp
     }
 
 
+def test_paperback_watch_reads_its_own_status_from_listing_and_roster():
+    slug, asin = "paper-only", "B0PAPER001"
+    listing = {"paperback": {"asin": asin, "live_status": "IN_REVIEW",
+                             "live_status_checked_at": "2026-12-19T18:30:00+07:00"}}
+    assert goals._book_status(listing, {}, slug, asin)["status"] == "IN_REVIEW"
+    roster = {"fetched_at": "2026-12-20T08:45:00",
+              "entries": [{"slug": slug, "asin": asin, "format": "paperback", "status": "LIVE"}]}
+    assert goals._book_status(listing, roster, slug, asin)["status"] == "LIVE"
+
+
 def test_two_recent_closed_months_at_target_are_required():
     config = {"target_royalties_usd": 1000, "first_full_month": "2027-01", "consecutive_months": 2}
     rows = [

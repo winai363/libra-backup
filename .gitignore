@@ -36,3 +36,4 @@ data/growth-autopilot.lock
 payhip_session.json
 data/payhip-bundles/
 logs/payhip-shots/
+data/indexnow_state.json

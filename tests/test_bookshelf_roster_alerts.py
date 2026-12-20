@@ -197,9 +197,16 @@ def test_paperback_row_uses_its_own_asin_not_the_linked_ebooks():
     assert _row_asin("no asin here", "B0HWXV4X5Y") is None
 
 
-def test_paperback_row_uses_its_own_price():
-    from kdp_bookshelf_roster import _row_price
-    text = "Title  Kindle eBook B0HTXJ6N25 Live $4.99 USD  Paperback B0HWXV4X5Y Live $12.99 USD"
-    assert _row_price(text, "B0HWXV4X5Y").group(1) == "12.99"
-    assert _row_price(text, "B0HTXJ6N25").group(1) == "4.99"
-    assert _row_price(text, None).group(1) == "4.99"
+def test_grouped_row_is_read_per_edition():
+    # Real layout of a KDP bookshelf row, 20 Dec 2026 (title shortened).
+    from kdp_bookshelf_roster import _edition_text, classify_status, PRICE_RE, ASIN_RE
+    text = ("Examen de ciudadanía by WK Bui Manage title Kindle eBook In review Submitted on "
+            "December 20, 2026 $4.99 USD View on Amazon ASIN: B0HTXJ6N25 Promote and advertise "
+            "Paperback Live Submitted on December 19, 2026 $12.99 USD View on Amazon ASIN: B0HWXV4X5Y "
+            "Order author copies Hardcover + Create hardcover Link existing hardcover")
+    ebook, paper = _edition_text(text, "ebook"), _edition_text(text, "paperback")
+    assert (ASIN_RE.findall(ebook), PRICE_RE.search(ebook).group(1), classify_status(ebook)) == (
+        ["B0HTXJ6N25"], "4.99", "IN_REVIEW")
+    assert (ASIN_RE.findall(paper), PRICE_RE.search(paper).group(1), classify_status(paper)) == (
+        ["B0HWXV4X5Y"], "12.99", "LIVE")
+    assert _edition_text("Old row Live $2.99 USD ASIN: B0AAAAAAAA", "ebook").startswith("Old row")

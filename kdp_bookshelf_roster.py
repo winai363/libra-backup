@@ -322,11 +322,24 @@ def _row_asin(text: str, expected: str | None) -> str | None:
     return found[0] if found else None
 
 
-def _row_price(text: str, asin: str | None):
-    """Price match for one edition: the first price printed after its ASIN,
-    since a grouped row lists ebook and paperback in turn; else the first price."""
-    start = text.find(asin) if asin else -1
-    return (PRICE_RE.search(text, start) if start >= 0 else None) or PRICE_RE.search(text)
+_EDITION_MARKERS = {"ebook": "Kindle eBook", "paperback": "Paperback", "hardcover": "Hardcover"}
+
+
+def _edition_text(text: str, fmt: str) -> str:
+    """Part of a bookshelf row that belongs to one edition.
+
+    KDP groups every edition of a title in one row: "<title> ... Kindle eBook
+    <status> ... $price ... ASIN: X  Paperback <status> ... ASIN: Y  Hardcover ...".
+    Read status, price and ASIN from the edition's own block so the paperback
+    does not inherit the ebook's values (20 Dec 2026 citizenship guide). Rows
+    without the marker are returned whole."""
+    marker = _EDITION_MARKERS.get(fmt)
+    start = text.find(" " + marker + " ") if marker else -1
+    if start < 0:
+        return text
+    ends = [text.find(" " + m + " ", start + 1) for f, m in _EDITION_MARKERS.items() if f != fmt]
+    ends = [e for e in ends if e > start]
+    return text[start:min(ends)] if ends else text[start:]
 
 
 def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
@@ -368,8 +381,12 @@ def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
             if slug:
                 authority = 1
         if slug:
+            part = _edition_text(text, fmt)
+            if ASIN_RE.search(part):
+                text = part
+                status = classify_status(part)
             asin = _row_asin(text, edition_asin.get((slug, fmt)))
-        price_m = _row_price(text, asin)
+        price_m = PRICE_RE.search(text)
 
         entries.append({
             "book_id": book_id,

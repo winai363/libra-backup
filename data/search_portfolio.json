@@ -34,10 +34,11 @@
       "slug": "beginner-watercolor-spanish",
       "topic": "acuarela-principiantes",
       "language": "es",
-      "promotion_status": "QA_REQUIRED",
+      "promotion_status": "APPROVED",
       "title": "Acuarela para principiantes",
       "description": "Ejercicios básicos de acuarela para practicar materiales, color y pinceladas.",
-      "review_basis": "Pending product, image, rights and article review"
+      "review_basis": "LIVE ebook B0H4FMMP8P (illustrated edition, 126 pages); article reviewed by a separate agent (13 edits applied); owner approved 20 Dec 2026",
+      "book_label": "Libro relacionado"
     },
     {
       "slug": "senior-smartphone-french",
@@ -65,6 +66,16 @@
       "title": "TDAH en mujeres adultas: ejercicios prácticos en papel",
       "description": "Ejercicios en papel para mujeres adultas con TDAH: empezar una tarea que evitas, no perder el hilo mientras trabajas y cerrar el día en cinco minutos.",
       "review_basis": "LIVE Kindle B0HWWYPHTP (roster 2026-12-19 13:20; página de Amazon con portada, 4,99 USD y botón de compra en preventa hasta la fecha de salida del 19 de diciembre, hora de EE. UU.); solo artículos aprobados individualmente; sin contenido clínico"
+    },
+    {
+      "slug": "ciudadania-128-bilingue-es",
+      "topic": "examen-ciudadania-espanol",
+      "language": "es",
+      "promotion_status": "APPROVED",
+      "title": "Examen de ciudadanía en español: guía de las 128 preguntas",
+      "description": "Quién puede hacer el examen de ciudadanía en español, qué lista le toca y cómo se aprueba.",
+      "book_label": "Guía relacionada",
+      "review_basis": "LIVE ebook B0HTXJ6N25 + paperback B0HWXV4X5Y; article SEMANTIC_QA_PASS (separate reviewer, round 2, checked against uscis.gov); owner approved 20 Dec 2026"
     }
   ]
 }

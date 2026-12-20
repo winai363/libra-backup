@@ -224,6 +224,8 @@ def test_theme_follows_apple_style_standard():
     assert header and "text-align:center" in header.group(1)
     for selector in (".article-body ul", ".article-body strong", ".related-card a"):
         assert selector in css, selector
+    # 20 Dec 2026 owner: reading text justified, with hyphenation.
+    assert "text-align: justify" in css and "hyphens: auto" in css
 
 
 def test_article_has_named_landmarks_and_one_h1(client):

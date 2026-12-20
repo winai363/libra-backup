@@ -116,3 +116,9 @@ a, button { min-height: 44px; min-width: 44px; }
 .article-body a { min-height: 0; min-width: 0; text-decoration: underline; }
 @media (prefers-contrast: more) { :root { --ink-2: #3a3a3c; --line: rgba(0,0,0,.4); } .cta, .topic-card__action { outline: 2px solid #000; } }
 @media (prefers-reduced-transparency: reduce) { .site-bar { background: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; } }
+/* 20 Dec 2026 owner: "จัดตัวอักษรให้ดี ซ้ายขวาเรียงเท่ากัน" — justified reading text.
+   Hyphenation follows the page language so justified lines do not open wide gaps. */
+.article-body p, .article-body li, .disclosure p, .editorial, .editorial-note p, .note-card__summary, .book-dock p:not(.dock-label):not(.format) {
+  text-align: justify; text-justify: inter-word; -webkit-hyphens: auto; hyphens: auto; hyphenate-limit-chars: 6 3 3;
+}
+.book-dock>div{text-align:center} .book-dock>div>p:not(.dock-label):not(.format){text-align-last:center}

@@ -184,3 +184,22 @@ def test_updates_in_review_is_not_counted_as_a_live_duplicate():
     ]))
 
     assert alerts["live_duplicates"] == {}
+
+
+def test_paperback_row_uses_its_own_asin_not_the_linked_ebooks():
+    # 20 Dec 2026: the citizenship paperback row printed the ebook ASIN first.
+    from kdp_bookshelf_roster import _row_asin
+    text = "Examen de ciudadanía  Kindle eBook B0HTXJ6N25  Paperback B0HWXV4X5Y  LIVE"
+    assert _row_asin(text, "B0HWXV4X5Y") == "B0HWXV4X5Y"
+    assert _row_asin(text, "B0HTXJ6N25") == "B0HTXJ6N25"
+    assert _row_asin(text, None) == "B0HTXJ6N25"
+    assert _row_asin(text, "B0AAAAAAAA") == "B0HTXJ6N25"
+    assert _row_asin("no asin here", "B0HWXV4X5Y") is None
+
+
+def test_paperback_row_uses_its_own_price():
+    from kdp_bookshelf_roster import _row_price
+    text = "Title  Kindle eBook B0HTXJ6N25 Live $4.99 USD  Paperback B0HWXV4X5Y Live $12.99 USD"
+    assert _row_price(text, "B0HWXV4X5Y").group(1) == "12.99"
+    assert _row_price(text, "B0HTXJ6N25").group(1) == "4.99"
+    assert _row_price(text, None).group(1) == "4.99"

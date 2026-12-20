@@ -311,6 +311,24 @@ def _title_match(api_tokens: set[str], listings: dict) -> tuple[str | None, floa
     return None, best_score
 
 
+def _row_asin(text: str, expected: str | None) -> str | None:
+    """ASIN of one bookshelf row. A paperback row also prints its linked ebook's
+    ASIN, and that one may come first; when the edition's own ASIN is known and
+    appears in the row, use it (20 Dec 2026: citizenship paperback showed the
+    ebook's B0HTXJ6N25 instead of B0HWXV4X5Y)."""
+    found = ASIN_RE.findall(text)
+    if expected and expected in found:
+        return expected
+    return found[0] if found else None
+
+
+def _row_price(text: str, asin: str | None):
+    """Price match for one edition: the first price printed after its ASIN,
+    since a grouped row lists ebook and paperback in turn; else the first price."""
+    start = text.find(asin) if asin else -1
+    return (PRICE_RE.search(text, start) if start >= 0 else None) or PRICE_RE.search(text)
+
+
 def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
     by_asin, _by_title, listings = build_indexes()
 
@@ -319,6 +337,7 @@ def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
     # — otherwise their LIVE bookshelf rows look like orphans (false "no listing" alert).
     asin_index = {a: (s, "ebook") for a, s in by_asin.items()}
     bookid_index = {}
+    edition_asin = {(s, "ebook"): a for a, s in by_asin.items()}
     for slug, info in listings.items():
         d = _load_json(info["path"], {})
         if d.get("kdp_book_id"):
@@ -327,6 +346,7 @@ def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
             f = d.get(fmt) or {}
             if f.get("asin"):
                 asin_index[f["asin"]] = (slug, fmt)
+                edition_asin[(slug, fmt)] = f["asin"]
             if f.get("kdp_book_id"):
                 bookid_index[f["kdp_book_id"]] = (slug, fmt)
 
@@ -334,10 +354,8 @@ def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
     #   3 = book_id exact, 2 = asin exact, 1 = title token-overlap, 0 = none.
     entries = []
     for book_id, text in sorted(rows.items()):
-        asin_m = ASIN_RE.search(text)
-        asin = asin_m.group(0) if asin_m else None
+        asin = _row_asin(text, None)
         status = classify_status(text)
-        price_m = PRICE_RE.search(text)
         title_guess = text.split("  ")[0][:120]
 
         slug, fmt, authority, score = None, "ebook", 0, 0.0
@@ -349,6 +367,9 @@ def reconcile(rows: dict[str, str], dry_run: bool) -> dict:
             slug, score = _title_match(_tokens(title_guess), listings)
             if slug:
                 authority = 1
+        if slug:
+            asin = _row_asin(text, edition_asin.get((slug, fmt)))
+        price_m = _row_price(text, asin)
 
         entries.append({
             "book_id": book_id,

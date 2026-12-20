@@ -102,3 +102,38 @@ def test_scheduled_wrapper_uses_existing_notification_and_keeps_legacy_outputs(m
                         lambda *, send: legacy.append(send))
     assert libra_distribution_report.main(send=True) == 0
     assert sent == ["current goal"] and legacy == [False]
+
+
+def test_one_title_can_watch_ebook_and_paperback(tmp_path):
+    # 20 Dec 2026: the citizenship guide sells as ebook B0HTXJ6N25 and paperback
+    # B0HWXV4X5Y; the goal report must show both editions.
+    data = tmp_path / "data"
+    books = tmp_path / "kdp"
+    config = json.loads((goals.ROOT / "data/kdp_goal.json").read_text())
+    config["watch_asins"] = {"ciudadania-128-bilingue-es": ["B0HTXJ6N25", "B0HWXV4X5Y"]}
+    _write(data / "kdp_goal.json", config)
+    _write(data / "search_portfolio.json", {})
+    _write(books / "ciudadania-128-bilingue-es" / "listing.json", {
+        "asin": "B0HTXJ6N25", "paperback": {"asin": "B0HWXV4X5Y"},
+    })
+    _write(books / "bookshelf-roster.json", {
+        "fetched_at": "2026-12-20T13:25:00",
+        "entries": [
+            {"slug": "ciudadania-128-bilingue-es", "asin": "B0HTXJ6N25", "format": "ebook", "status": "LIVE"},
+            {"slug": "ciudadania-128-bilingue-es", "asin": "B0HWXV4X5Y", "format": "paperback", "status": "LIVE"},
+        ],
+    })
+    ledger = data / "libra-business.db"
+    init_ledger(ledger)
+    with sqlite3.connect(ledger) as db:
+        db.execute(
+            "INSERT INTO kdp_snapshots(id,observed_at,month,royalties_usd,orders_all_types,kenp,raw_json,source_key,content_hash) VALUES(1,'2026-12-20T09:15:00+07:00','2026-12',1.0,1,0,'{}','k','h')"
+        )
+        db.execute("INSERT INTO kdp_title_attribution VALUES(1,'B0HWXV4X5Y',4.26,1,0)")
+    report = goals.build_report(data, books, as_of=datetime.fromisoformat("2026-12-20T14:00:00+07:00"))
+    ebook = report["books"]["ciudadania-128-bilingue-es#B0HTXJ6N25"]
+    paper = report["books"]["ciudadania-128-bilingue-es#B0HWXV4X5Y"]
+    assert (ebook["status"], ebook["mtd"]) == ("LIVE", None)
+    assert (paper["status"], paper["mtd"]["royalties_usd"]) == ("LIVE", 4.26)
+    text = goals.render_report(report)
+    assert "B0HTXJ6N25" in text and "B0HWXV4X5Y" in text

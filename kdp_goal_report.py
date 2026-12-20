@@ -35,6 +35,17 @@ def _local_time(value) -> datetime | None:
     return parsed.astimezone(BANGKOK) if parsed.tzinfo else parsed.replace(tzinfo=BANGKOK)
 
 
+def _watched(config: dict) -> list[tuple[str, str, str]]:
+    """(report key, slug, asin) per watched edition. A slug may list several
+    ASINs (ebook + paperback of one title); each gets its own key."""
+    out = []
+    for slug, value in config["watch_asins"].items():
+        asins = [value] if isinstance(value, str) else list(value)
+        for asin in asins:
+            out.append((slug if len(asins) == 1 else f"{slug}#{asin}", slug, asin))
+    return out
+
+
 def _book_status(listing: dict, roster: dict, slug: str, asin: str) -> dict:
     # A watched ASIN may be the ebook (top-level fields) or a print edition
     # (fields under its own "paperback"/"hardcover" key, as the roster writes them).
@@ -90,6 +101,7 @@ def _goal(rows: list[dict], config: dict, as_of: datetime) -> dict:
 
 
 def _money(ledger: sqlite3.Connection, as_of: datetime, asins: dict[str, str]) -> tuple[list[dict], dict]:
+    """`asins` maps a report key to one ASIN."""
     ledger.row_factory = sqlite3.Row
     rows = ledger.execute(
         """
@@ -173,19 +185,20 @@ def build_report(
     state = "AVAILABLE"
     try:
         with closing(sqlite3.connect(f"{ledger_path.resolve().as_uri()}?mode=ro", uri=True)) as ledger:
-            rows, titles = _money(ledger, now, config["watch_asins"])
+            rows, titles = _money(ledger, now, {key: asin for key, _, asin in _watched(config)})
             windows = _launch_windows(ledger, config, article, now, site_campaign)
     except sqlite3.Error:
         state = "UNKNOWN"
         rows, titles = [], {}
         windows = _launch_windows(None, config, article, now, site_campaign)
     books = {}
-    for slug, asin in config["watch_asins"].items():
+    for key, slug, asin in _watched(config):
         listing = _read_json(kdp_dir / slug / "listing.json")
-        books[slug] = {
+        books[key] = {
+            "slug": slug,
             "asin": asin,
             **_book_status(listing, roster, slug, asin),
-            "mtd": titles.get(slug),
+            "mtd": titles.get(key),
             "pending_update": bool(listing.get("pending_update")),
         }
     return {
@@ -228,6 +241,8 @@ def render_report(report: dict) -> str:
         "entregas-de-trabajo-es": "Entregas",
         "adhd-adults-workbook-es": "Cuaderno de Ejercicios",
         REVIEW_SLUG: "Toolkit",
+        "ciudadania-128-bilingue-es": "Ciudadanía",
+        "tdah-mujeres-cuaderno-es": "TDAH mujeres",
     }
     status_labels = {
         "LIVE_UPDATES_IN_REVIEW": "ฉบับเดิมขายอยู่ · ฉบับแก้รอตรวจ",
@@ -235,7 +250,8 @@ def render_report(report: dict) -> str:
         "LIVE": "Live",
         "BLOCKED": "ถูกบล็อก",
     }
-    for slug, book in report["books"].items():
+    for key, book in report["books"].items():
+        slug = book.get("slug", key)
         mtd = book["mtd"]
         sales_text = (
             f"{dollars(mtd['royalties_usd'])} · {mtd['orders_count']} ออเดอร์ที่รายงาน"

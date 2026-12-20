@@ -1666,7 +1666,7 @@ async def search_guide_topic(topic_id: str, request: Request):
         "ALL_GUIDES_LABEL": escape_text(copy["all_guides"]),
         "NOTES_LABEL": escape_text(copy["notes"]),
         "NOTE_WORD": escape_text(copy["note_word"]),
-        "BOOK_LABEL": escape_text(copy["book"]),
+        "BOOK_LABEL": escape_text(topic.get("book_label") or copy["book"]),
         "METHOD_TITLE": escape_text(copy["method_title"]),
         "METHOD_TEXT": escape_text(copy["method_text"]),
         "TITLE": escape_text(topic.get("title", "")),
@@ -1855,7 +1855,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "ARTICLE_LABEL": escape_text(copy["article"]),
         "DISCLOSURE_LABEL": escape_text(copy["disclosure"]),
         "DISCLOSURE_LANG": escape_text(language if language in disclosures else "en"),
-        "BOOK_LABEL": escape_text(copy["book"]),
+        "BOOK_LABEL": escape_text(article.get("book_label") or copy["book"]),
         "BOOK_COVER_ALT": escape_text(f"{copy['cover_prefix']} {book_title}"),
         "SUMMARY": escape_text(article.get("description", "")),
         "CANONICAL": escape_text(canonical),
@@ -1876,7 +1876,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "GUIDE_NAV": guide_nav,
         "RELATED": related_html,
         "JSON_LD": structured,
-        "DISCLOSURE": escape_text(disclosures.get(
+        "DISCLOSURE": escape_text(article.get("disclosure") or disclosures.get(
             article.get("language"),
             "Practical educational note. It does not replace professional advice or promise results.",
         )),

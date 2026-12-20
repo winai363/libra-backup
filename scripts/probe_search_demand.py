@@ -3,7 +3,7 @@
 
 Asks Google Ads KeywordPlanIdeaService for keyword ideas around seed phrases per live book and writes the
 monthly volumes to data/search_demand/<lang>-<date>.json. No campaign, budget or account setting is touched.
-Run by hand:  /root/toeic-sale/.venv-ads/bin/python scripts/probe_search_demand.py
+Run by hand:  /root/toeic-sale/.venv-ads/bin/python scripts/probe_search_demand.py [--lang fr]
 """
 from __future__ import annotations
 
@@ -36,20 +36,36 @@ SEEDS = {
 }
 
 
+# French-speaking markets (added 20 Dec 2026 for the French smartphone guide).
+LANGUAGE_FR = "languageConstants/1002"
+GEOS_FR = {"FR": 2250, "BE": 2056, "CH": 2756, "CA": 2124}
+SEEDS_FR = {
+    "senior-smartphone-french": [
+        "smartphone pour seniors", "apprendre à utiliser un smartphone", "utiliser un smartphone",
+        "guide smartphone senior", "smartphone pour les nuls", "comment utiliser whatsapp",
+        "apprendre à se servir d'un smartphone", "livre smartphone senior", "smartphone débutant",
+        "comment utiliser un téléphone portable", "tutoriel smartphone",
+    ],
+}
+LANGS = {"es": (LANGUAGE_ES, GEOS, SEEDS), "fr": (LANGUAGE_FR, GEOS_FR, SEEDS_FR)}
+
+
 def main() -> int:
+    lang = sys.argv[sys.argv.index("--lang") + 1] if "--lang" in sys.argv else "es"
+    language, geos, seeds_by_book = LANGS[lang]
     sys.path.insert(0, "/root/toeic-sale")
     import ads_api  # type: ignore
 
     client, cid = ads_api.client()
     svc = client.get_service("KeywordPlanIdeaService")
     result = {"generated_at": dt.datetime.now().astimezone().isoformat(timespec="seconds"),
-              "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas", "language": "es",
-              "geos": sorted(GEOS), "note": "avg monthly searches summed over the listed countries", "books": {}}
-    for book, seeds in SEEDS.items():
+              "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas", "language": lang,
+              "geos": sorted(geos), "note": "avg monthly searches summed over the listed countries", "books": {}}
+    for book, seeds in seeds_by_book.items():
         req = client.get_type("GenerateKeywordIdeasRequest")
         req.customer_id = str(cid).replace("-", "")
-        req.language = LANGUAGE_ES
-        for geo in GEOS.values():
+        req.language = language
+        for geo in geos.values():
             req.geo_target_constants.append(f"geoTargetConstants/{geo}")
         req.keyword_plan_network = client.enums.KeywordPlanNetworkEnum.GOOGLE_SEARCH
         req.keyword_seed.keywords.extend(seeds)
@@ -63,7 +79,7 @@ def main() -> int:
         result["books"][book] = {"seeds": seeds, "ideas": rows, "ideas_total": len(rows)}
         print(book, len(rows), "ideas")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    out = OUT_DIR / f"es-{dt.date.today():%Y%m%d}.json"
+    out = OUT_DIR / f"{lang}-{dt.date.today():%Y%m%d}.json"
     out.write_text(json.dumps(result, ensure_ascii=False, indent=1), encoding="utf-8")
     print(out)
     return 0

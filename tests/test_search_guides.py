@@ -256,6 +256,35 @@ def test_article_has_skip_link_reading_landmark_and_localized_related_heading(cl
     assert nav.select_one('a[href="/libra/guides/rutinas-tdah-adultos"]')
 
 
+def test_article_can_set_its_own_book_label_and_disclosure(client, tmp_path):
+    # 20 Dec 2026: a citizenship study guide is not a "cuaderno" and the default
+    # Spanish notice talks about medical advice. Articles may set both; others keep the default.
+    path = tmp_path / "articles" / "a1.json"
+    article = json.loads(path.read_text())
+    article["book_label"] = "Guía relacionada"
+    article["disclosure"] = "Nota educativa. No es asesoría legal ni está afiliada a USCIS."
+    path.write_text(json.dumps(article))
+
+    soup = BeautifulSoup(client.get("/growth/articles/a1?c=search-surface").text, "html.parser")
+    assert soup.select_one(".dock-label").get_text(strip=True) == "Guía relacionada"
+    assert soup.select_one(".disclosure p").get_text(strip=True) == (
+        "Nota educativa. No es asesoría legal ni está afiliada a USCIS."
+    )
+
+    other = BeautifulSoup(client.get("/growth/articles/a2?c=search-surface").text, "html.parser")
+    assert other.select_one(".dock-label").get_text(strip=True) == "Cuaderno relacionado"
+
+
+def test_topic_can_set_its_own_book_label(client, tmp_path):
+    portfolio = tmp_path / "search_portfolio.json"
+    data = json.loads(portfolio.read_text())
+    data["books"][0]["book_label"] = "Guía relacionada"
+    portfolio.write_text(json.dumps(data))
+
+    soup = BeautifulSoup(client.get("/guides/rutinas-tdah-adultos").text, "html.parser")
+    assert soup.select_one(".dock-label").get_text(strip=True) == "Guía relacionada"
+
+
 def test_article_related_cards_keep_one_tagged_link_each(client):
     soup = BeautifulSoup(client.get("/growth/articles/a1?c=search-surface").text, "html.parser")
     cards = soup.select(".related-grid > .related-card")

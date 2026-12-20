@@ -1,0 +1,34 @@
+{
+  "id": "tecnicas-acuarela-principiantes-es",
+  "language": "es",
+  "title": "Técnicas de acuarela para principiantes: las 7 básicas, con ejercicios",
+  "description": "Cómo pintar con acuarela: técnicas de acuarela para principiantes. Control del agua y siete técnicas básicas (húmedo sobre húmedo, degradado, veladura, pincel seco y más), con un ejercicio corto para cada una.",
+  "target_slug": "beginner-watercolor-spanish",
+  "campaign": "search-surface",
+  "cta_label": "Ver el libro Kindle en Amazon",
+  "book_line": "Acuarela para principiantes, guía paso a paso en Kindle: materiales, control del agua, doce técnicas con una figura cada una, ejercicios y proyectos sencillos como cielos, flores y paisajes.",
+  "body": "Si quieres aprender cómo pintar con acuarela, empieza por controlar el agua y practicar siete técnicas básicas, una a una, en ejercicios cortos. Lo que sigue resume esas siete técnicas con un ejercicio para cada una. Para los ejercicios usarás papel de acuarela, azul, amarillo y marrón (el verde puedes mezclarlo con azul y amarillo), un pincel redondo, papel absorbente y dos recipientes de agua: uno para limpiar el pincel y otro para humedecerlo.\n\n## Primero, el agua: leche, crema y mantequilla\n\nLa cantidad de agua en el pincel cambia mucho el resultado. Una forma sencilla de recordarlo es pensar en tres texturas. Leche: mucha agua, color fluido y transparente. Crema: menos agua, color más intenso pero todavía fluido. Mantequilla: poca agua, pigmento casi puro, más opaco y con textura marcada.\n\nTambién importa cómo está el papel. Si está húmedo, recién mojado, el color se expande rápido. Si está húmedo-tibio, porque ya absorbió parte del agua, los bordes quedan más controlados. Si está seco, el color queda definido y no se expande.\n\nEjercicio: pinta tres rectángulos y prueba la misma pincelada en cada estado del papel. Fíjate en cómo se comporta el pigmento.\n\n## 1. Húmedo sobre húmedo (wet-on-wet)\n\nAplicas color sobre una zona previamente mojada con agua limpia. El pigmento se expande suavemente y se mezcla solo. Sirve para cielos, fondos y atmósferas.\n\nEjercicio: moja un rectángulo, pon azul en un extremo y amarillo en el otro, y mira cómo se funden en verde al encontrarse.\n\n## 2. Húmedo sobre seco (wet-on-dry)\n\nAplicas color húmedo sobre papel seco. El borde del trazo queda definido y el color se mantiene intenso. Sirve para detalles y formas precisas.\n\nEjercicio: sobre papel seco, haz una pincelada de verde intenso y comprueba que no se expande.\n\n## 3. Degradado (graded wash)\n\nPasas de un tono intenso a uno claro del mismo color añadiendo agua al pincel a medida que avanzas.\n\nEjercicio: carga el pincel con azul oscuro y pinta una franja. Sin limpiar el pincel, mójalo en agua y sigue pintando debajo, cada vez más claro.\n\n## 4. Lavado plano (flat wash)\n\nEs una capa de color uniforme, útil para fondos lisos. Requiere pinceladas rápidas y uniformes.\n\nEjercicio: cubre una hoja con una capa uniforme de un solo color. Trabaja rápido y en horizontal, sin volver sobre las zonas ya pintadas.\n\n## 5. Veladura o superposición de capas (glazing)\n\nPintas una capa, esperas a que seque por completo y pintas otra encima. Así consigues matices y profundidad.\n\nEjercicio: pinta un área de amarillo, deja que seque y pinta azul encima de una parte. Donde se superponen verás un verde translúcido.\n\n## 6. Levantar color (lifting)\n\nRetiras pigmento con un pincel limpio y húmedo, o con papel absorbente, para aclarar una zona o corregir un error.\n\nEjercicio: pinta una mancha, limpia el pincel y, todavía húmedo, retira color de la parte que quieras aclarar. Repite con papel absorbente y compara.\n\n## 7. Pincel seco (dry brush)\n\nUsas un pincel casi seco y cargado de pigmento. Al pasarlo, el color solo toca el relieve del papel y deja una textura rugosa, ideal para imitar hierba, pelo o madera.\n\nEjercicio: sobre papel seco, pasa un pincel con poca agua y pigmento marrón para imitar la veta de la madera.\n\n## Cómo practicar\n\nHaz cada técnica por separado, en ejercicios cortos, antes de combinarlas en un cuadro. Usa una hoja de prueba para observar cómo varía el resultado según la cantidad de agua y de pigmento.",
+  "qa_approved": false,
+  "semantic_review": null,
+  "claims_check": "Every technique, exercise and the leche/crema/mantequilla analogy is taken from chapters 4 and 5 of /root/kdp-staging/beginner-watercolor-spanish-rev2/ebook.md (the illustrated edition now Live). The materials line (blue, yellow, brown, round brush) is the set of colours those exercises use, not a claim from the book. The book_line counts: 7 techniques in chapter 5 plus 5 in chapter 6 = 12, each with a figure (figures 5.1–5.7, 6.1–6.5) — to be confirmed by the reviewer. No promise of results. Separate review 2026-12-20 SEMANTIC_QA_UNCERTAIN with 13 required edits; all applied word for word plus the optional lifting edit.",
+  "semantic_qa": null,
+  "keywords_measured": {
+    "source": "data/search_demand/es-20261219.json books.beginner-watercolor-spanish (Google Ads Keyword Planner, AR CL CO ES MX PE US summed)",
+    "primary": {
+      "cómo pintar con acuarela": 1600,
+      "acuarela para principiantes": 1300,
+      "técnicas de acuarela": 880
+    },
+    "secondary": {
+      "acuarela tecnica": 880,
+      "tecnicas acuarelas": 880,
+      "tecnica acuarelas": 880,
+      "acuarela facil": 880
+    }
+  },
+  "note_for_owner": "Book text error: «poco agua» in chapters 4.1 and 7.5; correct Spanish is «poca agua». Fix in the next book revision. Not copied to this page.",
+  "published_at": null,
+  "approved_by": null,
+  "book_label": "Libro relacionado",
+  "disclosure": "Nota educativa práctica. No promete resultados."
+}

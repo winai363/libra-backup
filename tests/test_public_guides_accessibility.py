@@ -109,8 +109,10 @@ def test_article_marks_ui_and_editorial_without_overriding_content(client, langu
     for selector in ("h1", ".article-summary", ".article-body", ".disclosure p", ".cta"):
         assert inherited_language(soup.select_one(selector)) == language, selector
     editorial = soup.select_one(".editorial")
-    assert inherited_language(editorial) == "en"
-    assert editorial.get_text(strip=True).startswith("Prepared by Libra.")
+    # 20 Dec 2026: the editorial note follows the page interface language.
+    assert inherited_language(editorial) == ui_language
+    expected = "Preparado por Libra." if ui_language == "es" else "Prepared by Libra."
+    assert editorial.get_text(strip=True).startswith(expected)
 
 
 def test_spanish_index_marks_fixed_english_brand_word(client):
@@ -208,20 +210,20 @@ def test_theme_has_accessibility_preferences_and_target_floor():
         assert contract in css
 
 
-def test_theme_keeps_content_opaque_and_glass_progressive():
+def test_theme_follows_apple_style_standard():
+    # 20 Dec 2026 owner: "จัดหน้าไม่ตามมาตรฐานเลย". Same standard as the EngPeak site
+    # (12 Dec 2026): full-width bands, centred large type, one blue action, no
+    # stacked glass cards, the book cover as the only rich element.
     css = THEME.read_text(encoding="utf-8")
-    for selector in (".reading-surface", ".topic-card", ".note-card"):
-        rule = re.search(r"^" + re.escape(selector) + r"\s*\{([^}]+)\}", css, re.M)
-        assert rule, selector
-        assert "background: var(--white)" in rule.group(1)
-        assert "backdrop-filter" not in rule.group(1)
-    assert css.index(".glass-control {") < css.index("@supports (backdrop-filter:")
-    assert ".focus-lens" in css
-    assert "max-width: 68ch" in css
-    assert "text-decoration: underline" in css
-    assert "max-width: 760px" in css
-    assert "max-width: 420px" in css
-    assert "--r-pill: 999px" in css
+    assert "--blue:#0071e3" in css
+    assert ".glass-control" not in css
+    assert "--read:680px" in css
+    book = re.search(r"^\.book-dock\{([^}]+)\}", css, re.M)
+    assert book and "border-radius:0" in book.group(1) and "background:var(--tint)" in book.group(1)
+    header = re.search(r"^\.article-header\{([^}]+)\}", css, re.M)
+    assert header and "text-align:center" in header.group(1)
+    for selector in (".article-body ul", ".article-body strong", ".related-card a"):
+        assert selector in css, selector
 
 
 def test_article_has_named_landmarks_and_one_h1(client):

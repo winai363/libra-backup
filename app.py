@@ -1811,7 +1811,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
     if search_topic:
         guide_href = _public_path(f"/guides/{search_topic['topic']}")
         guide_nav = (
-            '<header class="site-bar glass-control">'
+            '<header class="site-bar">'
             f'<nav class="guide-nav" lang="{ui_language}" aria-label="{escape_text(copy["nav"])}">'
             f'<a href="{escape_text(_public_path("/guides/"))}">{escape_text(copy["all_guides"])}</a>'
             f'<a lang="{escape_text(search_topic.get("language", "en"))}" '
@@ -1881,6 +1881,10 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
             "Practical educational note. It does not replace professional advice or promise results.",
         )),
         "EDITORIAL_NOTE": escape_text(
+            "Preparado por Libra. Este artículo se revisó individualmente antes de publicarse y "
+            "el enlace al libro se comprueba con el catálogo en vivo. La disponibilidad en Amazon "
+            "puede cambiar."
+            if ui_language == "es" else
             "Prepared by Libra. This article was individually approved before publication; "
             "the related book link is checked against the live catalogue. It is practical "
             "educational material, not professional advice, and Amazon availability can change."

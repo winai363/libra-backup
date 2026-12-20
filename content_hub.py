@@ -293,15 +293,28 @@ def escape_text(value) -> str:
     return html.escape(str(value if value is not None else ""))
 
 
+def _inline_html(line: str) -> str:
+    """Escape one line, then turn paired **bold** markers into <strong>."""
+    parts = escape_text(line).split("**")
+    if len(parts) % 2 == 0:  # unpaired marker: leave the text as written
+        return escape_text(line)
+    return "".join(f"<strong>{p}</strong>" if i % 2 else p for i, p in enumerate(parts))
+
+
 def paragraphs_html(text) -> str:
-    """Render escaped paragraphs and standalone level-two headings."""
+    """Render escaped paragraphs, standalone level-two headings, "- " lists,
+    **bold** spans and single line breaks inside a paragraph."""
     blocks = []
     for chunk in str(text or "").split("\n\n"):
         block = chunk.strip()
         if not block:
             continue
-        if block.startswith("## ") and "\n" not in block:
+        lines = [line.strip() for line in block.split("\n") if line.strip()]
+        if block.startswith("## ") and len(lines) == 1:
             blocks.append(f"<h2>{escape_text(block[3:])}</h2>")
+        elif all(line.startswith("- ") for line in lines):
+            items = "".join(f"<li>{_inline_html(line[2:])}</li>" for line in lines)
+            blocks.append(f"<ul>{items}</ul>")
         else:
-            blocks.append(f"<p>{escape_text(block)}</p>")
+            blocks.append(f"<p>{'<br>'.join(_inline_html(line) for line in lines)}</p>")
     return "\n".join(blocks) or "<p></p>"

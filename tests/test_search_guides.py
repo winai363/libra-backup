@@ -230,7 +230,7 @@ def test_eligible_article_has_topic_navigation_related_links_and_schema(client):
     assert "application/ld+json" in response.text
     assert '"@type": "Article"' in response.text
     assert "Nota educativa práctica" in response.text
-    assert "Prepared by Libra" in response.text
+    assert "Preparado por Libra" in response.text  # Spanish page, Spanish note (20 Dec 2026)
     start = response.text.index('href="/libra/growth/out/') + len('href="/libra/growth/out/')
     token = response.text[start:response.text.index('"', start)]
     assert resolve_tracking_token(token)["campaign"] == "search-surface"

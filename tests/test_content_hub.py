@@ -210,3 +210,19 @@ def test_bot_user_agents_are_detected(user_agent):
 ])
 def test_reader_user_agents_are_not_bots(user_agent):
     assert is_bot_user_agent(user_agent) is False
+
+
+def test_paragraphs_html_renders_lists_bold_leads_and_line_breaks():
+    # 20 Dec 2026: the owner rejected walls of text; bodies may use "- " lists,
+    # **bold** leads and single line breaks. Everything stays escaped.
+    result = paragraphs_html(
+        "- uno <x>\n- dos\n\n**Regla 50/20.** Usted <tiene> 50 años.\n\n"
+        "**Pregunta 2.** ¿Cuál?\nWhat?\nRespuesta: La Constitución"
+    )
+    assert "<ul><li>uno &lt;x&gt;</li><li>dos</li></ul>" in result
+    assert "<p><strong>Regla 50/20.</strong> Usted &lt;tiene&gt; 50 años.</p>" in result
+    assert "<p><strong>Pregunta 2.</strong> ¿Cuál?<br>What?<br>Respuesta: La Constitución</p>" in result
+
+
+def test_paragraphs_html_leaves_unpaired_asterisks_alone():
+    assert paragraphs_html("Nota * suelta") == "<p>Nota * suelta</p>"

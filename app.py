@@ -33,6 +33,7 @@ from content_hub import (
     paragraphs_html,
     resolve_tracking_token,
 )
+import public_brand
 from organic_search import (
     SEARCH_CAMPAIGN,
     UNATTRIBUTED_CAMPAIGN,
@@ -1370,7 +1371,8 @@ def _book_offer(slug: str) -> dict:
         return {"format_line": ""}
     price, currency = ebook.get("price"), ebook.get("currency") or "USD"
     if price:
-        return {"format_line": f"Kindle ebook · {price:.2f} {currency} · Amazon"}
+        return {"format_line": f"Kindle ebook · {price:.2f} {currency} · Amazon",
+                "price": price, "currency": currency}
     return {"format_line": "Kindle ebook · Amazon"}
 
 
@@ -1463,6 +1465,39 @@ def _guide_cover_url(request: Request, config: dict, slug: str) -> str:
     return f"{GROWTH_SITE_BASE}{_public_path(f'/api/books/{slug}/cover')}"
 
 
+def _brand_book(request: Request, config: dict, slug: str, listing: dict, language: str) -> dict:
+    return public_brand.book(
+        _search_site_base(config), slug, listing, language=language,
+        cover_url=_guide_cover_url(request, config, slug), offer=_book_offer(slug),
+    )
+
+
+def _brand_core(config: dict, topics: list[dict]) -> list[dict]:
+    base = _search_site_base(config)
+    return [public_brand.organization(base, topics), public_brand.person(base), public_brand.website(base)]
+
+
+def _about_books(request: Request, config: dict, topics: list[dict]) -> str:
+    """Live books on the index 'Acerca de Libra' block, each with the same tracked
+    Amazon redirect the topic page uses. Tracking unavailable = plain titles."""
+    on_books_site = _on_books_site(request, config)
+    campaign = _hub_campaign(config.get("public_site_campaign" if on_books_site else "campaign"))
+    rows = []
+    for topic in topics:
+        listing = topic["listing"]
+        title = escape_text(listing.get("title", topic["slug"]))
+        language = escape_text(topic.get("language", "en"))
+        try:
+            href = _hub_cta_path(topic["slug"], campaign, f"https://www.amazon.com/dp/{listing['asin']}")
+            link = f'<a lang="{language}" href="{escape_text(href)}" rel="nofollow sponsored">{title}</a>'
+        except TrackingConfigError:
+            link = f'<span lang="{language}">{title}</span>'
+        fmt = _book_offer(topic["slug"])["format_line"]
+        detail = f' <span lang="en">· {escape_text(fmt)}</span>' if fmt else ""
+        rows.append(f"<li>{link}{detail}</li>")
+    return "".join(rows)
+
+
 def _record_search_view(
     request: Request, slug: str, page_id: str, campaign: str, *, event_kind: str = "qualified_view",
 ) -> None:
@@ -1495,7 +1530,8 @@ def _index_copy(language: str) -> dict[str, str]:
             "eyebrow": "Guías para días reales", "title_1": "Pequeños sistemas.",
             "title_2": "Días más claros.",
             "description": "Ideas prácticas que puedes probar hoy, con cuadernos completos cuando quieras profundizar.",
-            "editorial_title": "Cómo preparamos estas guías",
+            "editorial_title": "Acerca de Libra",
+            "books_title": "Libros de WK Bui en Amazon",
             "editorial_text": "Libra publica únicamente artículos revisados individualmente y comprueba que el libro relacionado siga disponible. El contenido es educativo y no sustituye asesoramiento profesional.",
             "meta_title": "Guías prácticas de Libra",
             "meta_description": "Notas prácticas para organizar días reales y encontrar el cuaderno completo cuando lo necesites.",
@@ -1507,7 +1543,8 @@ def _index_copy(language: str) -> dict[str, str]:
         "eyebrow": "Guides for real days", "title_1": "Small systems.",
         "title_2": "Clearer days.",
         "description": "Practical ideas to try today, with complete workbooks when you want to go deeper.",
-        "editorial_title": "How these guides are prepared",
+        "editorial_title": "About Libra",
+        "books_title": "Books by WK Bui on Amazon",
         "editorial_text": "Libra publishes individually reviewed articles and checks that each related book remains available. The material is educational and does not replace professional advice.",
         "meta_title": "Libra practical guides",
         "meta_description": "Practical notes for real days, with complete workbooks when you want to go deeper.",
@@ -1577,6 +1614,33 @@ def _related_cards(rows: list[dict], campaign: str) -> str:
     )
 
 
+def _index_json_ld(request: Request, config: dict, topics: list[dict], copy: dict) -> str:
+    base = _search_site_base(config)
+    ref = public_brand.ids(base)
+    collection = {
+        "@type": "CollectionPage",
+        "@id": ref["guides"],
+        "url": ref["guides"],
+        "name": copy["meta_title"],
+        "description": copy["meta_description"],
+        "isPartOf": {"@id": ref["site"]},
+        "publisher": {"@id": ref["org"]},
+        "about": {"@id": ref["org"]},
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": topic.get("title", topic["topic"]),
+                 "url": base + _public_path("/guides/" + topic["topic"])}
+                for i, topic in enumerate(topics, start=1)
+            ],
+        },
+    }
+    books = [
+        _brand_book(request, config, t["slug"], t["listing"], t.get("language", "en")) for t in topics
+    ]
+    return public_brand.dump(_brand_core(config, topics) + [collection] + books)
+
+
 @app.get("/guides/", response_class=HTMLResponse)
 async def search_guides_index(request: Request):
     config, topics = _search_topics()
@@ -1597,6 +1661,10 @@ async def search_guides_index(request: Request):
         "HERO_DESCRIPTION": escape_text(copy["description"]),
         "EDITORIAL_TITLE": escape_text(copy["editorial_title"]),
         "EDITORIAL_TEXT": escape_text(copy["editorial_text"]),
+        "BRAND_DEFINITION": escape_text(public_brand.DEFINITION[language]),
+        "BOOKS_TITLE": escape_text(copy["books_title"]),
+        "ABOUT_BOOKS": _about_books(request, config, topics),
+        "JSON_LD": _index_json_ld(request, config, topics, copy),
         "META_TITLE": escape_text(copy["meta_title"]),
         "META_DESCRIPTION": escape_text(copy["meta_description"]),
         "TOPIC_LABEL": escape_text(copy["topic_label" if len(topics) == 1 else "topics_label"]),
@@ -1617,6 +1685,37 @@ async def search_guide_cover(slug: str):
     if not cover.is_file():
         raise HTTPException(status_code=404)
     return FileResponse(cover, media_type="image/jpeg")
+
+
+def _topic_json_ld(request: Request, config: dict, topics: list[dict], topic: dict,
+                   canonical: str, all_guides_label: str) -> str:
+    base = _search_site_base(config)
+    ref = public_brand.ids(base)
+    language = topic.get("language", "en")
+    book = _brand_book(request, config, topic["slug"], topic["listing"], language)
+    page = {
+        "@type": "CollectionPage",
+        "@id": canonical,
+        "url": canonical,
+        "name": topic.get("title", ""),
+        "description": topic.get("description", ""),
+        "inLanguage": language,
+        "isPartOf": {"@id": ref["site"]},
+        "publisher": {"@id": ref["org"]},
+        "about": {"@id": book["@id"]},
+        "mainEntity": {
+            "@type": "ItemList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": i, "name": article.get("title", article["id"]),
+                 "url": base + _public_path("/growth/articles/" + article["id"])}
+                for i, article in enumerate(topic["articles"], start=1)
+            ],
+        },
+    }
+    crumbs = public_brand.breadcrumbs([
+        (all_guides_label, ref["guides"]), (topic.get("title", topic["topic"]), canonical),
+    ])
+    return public_brand.dump(_brand_core(config, topics) + [page, book, crumbs])
 
 
 @app.get("/guides/{topic_id}", response_class=HTMLResponse)
@@ -1680,6 +1779,7 @@ async def search_guide_topic(topic_id: str, request: Request):
         "BOOK_FORMAT": escape_text(_book_offer(topic["slug"])["format_line"]),
         "CTA_URL": escape_text(cta_path),
         "CTA_LABEL": escape_text(copy["amazon"]),
+        "JSON_LD": _topic_json_ld(request, config, topics, topic, canonical, copy["all_guides"]),
     })
     _record_search_view(request, topic["slug"], f"guide:{topic_id}", campaign if on_books_site else SEARCH_CAMPAIGN)
     return HTMLResponse(page)
@@ -1706,6 +1806,27 @@ async def search_sitemap(request: Request):
         ET.tostring(root, encoding="unicode", xml_declaration=True),
         media_type="application/xml",
     )
+
+
+@app.get("/llms.txt")
+async def search_llms_txt(request: Request):
+    """Brand facts and the public guide map for AI answer engines (llmstxt.org).
+    Served at https://books.keenpeak.net/llms.txt through one nginx location."""
+    config, topics = _search_topics()
+    if config.get("release", {}).get("state") != "ACTIVE":
+        return Response("Not found", status_code=404, media_type="text/plain")
+    base = _search_site_base(config)
+    books = [
+        {
+            "title": t["listing"].get("title", t["slug"]),
+            "asin": t["listing"]["asin"],
+            "format_line": _book_offer(t["slug"])["format_line"],
+            "guide_url": base + _public_path("/guides/" + t["topic"]),
+        }
+        for t in topics
+    ]
+    text = public_brand.llms_txt(base, topics, books, _index_copy("es")["editorial_text"])
+    return Response(text, media_type="text/plain; charset=utf-8")
 
 
 @app.get("/growth/books/{slug}", response_class=HTMLResponse)
@@ -1831,8 +1952,13 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
             f'<ul class="related-grid">{links}</ul></aside>'
         )
     modified_at = article_modified_at(article)
-    structured = json.dumps({
-        "@context": "https://schema.org",
+    brand_base = _search_site_base(config)
+    brand_ref = public_brand.ids(brand_base)
+    brand_book = _brand_book(
+        request, config, target_slug, listing,
+        (search_topic or {}).get("language") or article.get("language") or "en",
+    )
+    article_node = {
         "@type": "Article",
         "headline": article.get("title", article_id),
         "description": article.get("description", ""),
@@ -1840,7 +1966,34 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "datePublished": article.get("published_at"),
         **({"dateModified": modified_at} if modified_at else {}),
         "mainEntityOfPage": canonical,
-    }, ensure_ascii=False, indent=2).replace("<", "\\u003c")
+        "image": cover_url,
+        "author": {"@id": brand_ref["org"]},
+        "publisher": {"@id": brand_ref["org"]},
+        "isPartOf": {"@id": brand_ref["site"]},
+        "about": {"@id": brand_book["@id"]},
+    }
+    crumbs = [(copy["all_guides"], brand_ref["guides"])]
+    if search_topic:
+        crumbs.append((search_topic.get("title", search_topic["topic"]),
+                       brand_base + _public_path(f"/guides/{search_topic['topic']}")))
+    crumbs.append((article.get("title", article_id), canonical))
+    if search_topic:
+        structured = public_brand.dump(
+            [article_node, brand_book, public_brand.breadcrumbs(crumbs)]
+            + _brand_core(config, search_topics)
+        )
+    else:
+        # Not a guide article (e.g. a held book's Pin page): no link into the
+        # guides or their brand graph, same minimal Article as before.
+        minimal = {key: article_node[key] for key in (
+            "headline", "description", "inLanguage", "datePublished", "mainEntityOfPage",
+        )}
+        if modified_at:
+            minimal["dateModified"] = modified_at
+        structured = json.dumps(
+            {"@context": "https://schema.org", "@type": "Article", **minimal},
+            ensure_ascii=False, indent=2,
+        ).replace("<", "\\u003c")
     disclosures = {
         "es": "Nota educativa práctica. No sustituye asesoramiento médico ni promete resultados.",
         "fr": "Note éducative pratique. Elle ne remplace pas un avis professionnel et ne promet aucun résultat.",
@@ -1880,12 +2033,19 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
             article.get("language"),
             "Practical educational note. It does not replace professional advice or promise results.",
         )),
+        "ABOUT_LINK": (
+            '<a href="/libra/guides/#acerca">'
+            + escape_text("Acerca de Libra" if ui_language == "es" else "About Libra") + "</a>"
+            if search_topic else ""
+        ),
         "EDITORIAL_NOTE": escape_text(
-            "Preparado por Libra. Este artículo se revisó individualmente antes de publicarse y "
+            "Preparado por Libra. " + public_brand.DEFINITION["es"] + " "
+            "Este artículo se revisó individualmente antes de publicarse y "
             "el enlace al libro se comprueba con el catálogo en vivo. La disponibilidad en Amazon "
             "puede cambiar."
             if ui_language == "es" else
-            "Prepared by Libra. This article was individually approved before publication; "
+            "Prepared by Libra. " + public_brand.DEFINITION["en"] + " "
+            "This article was individually approved before publication; "
             "the related book link is checked against the live catalogue. It is practical "
             "educational material, not professional advice, and Amazon availability can change."
         ),

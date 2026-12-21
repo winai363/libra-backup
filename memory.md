@@ -815,3 +815,11 @@ Codex สร้าง scripts/libra_kdp_sales_post.py (commit 7d754f5) โพส
 - เข้าตัวสร้าง: campaigns page → ปุ่ม Create campaign → modal → Sponsored Products → `/cb/sp?entityId=...` (URL `/cm/sp/campaigns/new` ให้ 404).
 - gate ยัง `BLOCKED_WITH_EVIDENCE` เหลือ 5 ข้อ: create/pause write capability · spend watcher · bid_usd · owner approval ต่อ exact plan. ไม่ได้สร้าง draft หรือแคมเปญ.
 - เศรษฐศาสตร์: ราคา USD2.99 ค่าลิขสิทธิ์ราว USD2.04/เล่ม (70%) · ที่ CPC 0.38 ต้องได้ conversion ≥18.6% ถึงเท่าทุน · งบ USD10 ≈ 26–33 คลิก · pilot นี้ปิด gap USD19 ไม่ได้ เป็นการซื้อข้อมูล.
+
+## 21 ธ.ค. 2026 — แบรนด์ Libra ใน schema + llms.txt (brand mention / citation / ranking)
+- บุ๋ยสั่งให้ SEO/GEO ของ EngPeak และ Libra มี brand mention, brand citation, brand ranking ครบขึ้น (ฝั่ง Libra ทำโดย fork ของ session หลัก)
+- `public_brand.py` = ข้อเท็จจริงแบรนด์ชุดเดียว: Organization "Libra" (`…/libra/guides/#org`, alternateName "Libra Guides") · Person "WK Bui" (`#wk-bui`, ผู้เขียนตาม listing.json ทุกเล่ม) · WebSite (`#site`) · Book ต่อเล่ม (`#book-<slug>`, ASIN, ลิงก์ Amazon, ราคาจาก roster เมื่อมี) · ⛔ ไม่ใส่ logo/sameAs/foundingDate/หน้าผู้เขียนจนกว่าจะยืนยันได้ · เล่มที่ listing ระบุผู้เขียนอื่นไม่ได้ @id ของ WK Bui
+- หน้า index: JSON-LD @graph + ส่วน "Acerca de Libra" (`#acerca` บนหน้าเดิม ไม่สร้าง URL ใหม่) มีประโยคนิยามแบรนด์ + รายชื่อเล่มพร้อมลิงก์ Amazon ผ่าน `/libra/growth/out/` (ติดป้าย campaign เดิม) · หน้า topic: CollectionPage + Book + BreadcrumbList · หน้าบทความในคู่มือ: Article author/publisher = #org, about = Book, Breadcrumb, og:site_name, ลิงก์ "Acerca de Libra" · บทความที่ไม่อยู่ในคู่มือ (Pin เล่มที่พัก) คง Article แบบเดิม ไม่ลิงก์เข้าคู่มือ
+- `https://books.keenpeak.net/llms.txt` (route `/llms.txt` + nginx `location = /llms.txt` · สำรอง vhost เดิม `/root/backups/libra-brand-20261221/`)
+- ข้อความสเปนใหม่ 3 ประโยค (นิยามแบรนด์ · หัวข้อ "Libros de WK Bui en Amazon" · ประโยคความเป็นอิสระใน llms.txt) = SEMANTIC_QA_UNCERTAIN (AI เขียน ไม่มีเจ้าของภาษาอ่าน)
+- ⚠ เทสต์ `tests/test_organic_activation_plan.py` 43 ตัว error `KeyError: 'channel'` ก่อนงานนี้แล้ว (บทความที่เสิร์ฟอยู่บางไฟล์ไม่มีคีย์ channel) ไม่เกี่ยวกับงานนี้ ยังไม่แก้

@@ -91,6 +91,9 @@ p{margin:0 0 1em}
 .note-card:hover .note-card__title{color:var(--link)}
 .editorial-note{max-width:var(--read);margin:0 auto;padding:40px 20px 56px;font-size:14px;line-height:1.5;color:var(--ink-2)}
 .editorial-note h2{font-size:15px;color:var(--ink);margin:0 0 6px}
+.about-brand h3{font-size:14px;color:var(--ink);margin:16px 0 6px}
+.about-books{margin:0;padding:0 0 0 18px}
+.about-books li{margin:0 0 4px}
 
 /* ---------- guides index ---------- */
 .guides-index main{margin:0;padding:0}

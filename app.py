@@ -1579,7 +1579,7 @@ def _topic_cards(topics: list[dict], books_site_base: str | None = None) -> str:
             f'<span id="{action_id}">{action} {count} {note_word}</span> '
             '<span aria-hidden="true">→</span></a></div>'
             f'<div class="topic-card__visual" aria-hidden="true">'
-            f'<span class="focus-lens"></span><img src="{cover}" alt=""></div>'
+            f'<span class="focus-lens"></span><img src="{cover}" alt="{title}"></div>'
             '</article>'
         )
     return "\n".join(cards)
@@ -1669,7 +1669,8 @@ async def search_guides_index(request: Request):
         "META_DESCRIPTION": escape_text(copy["meta_description"]),
         "TOPIC_LABEL": escape_text(copy["topic_label" if len(topics) == 1 else "topics_label"]),
         "TOPICS": _topic_cards(topics, _search_site_base(config) if _on_books_site(request, config) else None),
-        "CANONICAL": escape_text(f"{_search_site_base(config)}{_public_path('/guides/')}")
+        "CANONICAL": escape_text(f"{_search_site_base(config)}{_public_path('/guides/')}"),
+        "OG_IMAGE": escape_text(_guide_cover_url(request, config, topics[0]["slug"]) if topics else ""),
     })
     campaign = _hub_campaign(config.get("public_site_campaign")) if _on_books_site(request, config) else SEARCH_CAMPAIGN
     _record_search_view(request, "search-guides", "guides:index", campaign)

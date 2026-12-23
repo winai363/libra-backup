@@ -466,3 +466,14 @@ def test_card_renderers_escape_dynamic_content():
         assert "<script>" not in html
         assert "&lt;script&gt;" in html
         assert not BeautifulSoup(html, "html.parser").select("script")
+
+
+def test_guide_pages_carry_open_graph_tags_and_cover_alt_text(client):
+    index = client.get("/guides/").text
+    topic = client.get("/guides/rutinas-tdah-adultos").text
+
+    for page in (index, topic):
+        for prop in ("og:title", "og:description", "og:image", "og:url"):
+            assert f'<meta property="{prop}" content="' in page
+            assert f'<meta property="{prop}" content="">' not in page
+    assert 'alt=""' not in index

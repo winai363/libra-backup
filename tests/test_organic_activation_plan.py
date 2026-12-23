@@ -40,6 +40,8 @@ def plan():
     served = paths.served
     for file in sorted(served.glob("*.json")) if served.is_dir() else []:
         data = json.loads(file.read_text())
+        if data["campaign"] == "search-surface":  # website-only page: no Pinterest or owner-post lane
+            continue
         rows.append({"file": file, "id": data["id"], "lane": data["channel"],
                      "order": data["publication_order"], "campaign": data["campaign"],
                      "slug": data["target_slug"], "title": data["title"],

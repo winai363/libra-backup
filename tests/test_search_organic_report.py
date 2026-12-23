@@ -7,6 +7,7 @@ from organic_search import build_view_event
 from scripts.search_organic_report import (
     build_report,
     evaluate_goal,
+    human_summary,
     latest_search_console_snapshot,
 )
 
@@ -187,3 +188,30 @@ def test_build_report_includes_latest_search_console_snapshot(tmp_path):
 
     assert payload["search_console"]["status"] == "AVAILABLE"
     assert payload["search_console"]["metrics"]["impressions"] == 4
+
+
+def test_build_report_ignores_snapshots_of_another_site(tmp_path):
+    ledger = tmp_path / "ledger.db"
+    portfolio = tmp_path / "portfolio.json"
+    snapshots = tmp_path / "snapshots.jsonl"
+    write_portfolio(portfolio)
+    config = json.loads(portfolio.read_text())
+    config["search_console_site"] = "https://books.example/"
+    portfolio.write_text(json.dumps(config))
+    seed_snapshot(ledger, "2026-11", 0.72, "2026-11-18T09:00:00+07:00")
+
+    def row(day, site, impressions):
+        return json.dumps({"observed_on": day, "search_console": {
+            "status": "CONNECTED", "property": site,
+            "metrics": {"impressions": impressions, "clicks": 0, "ctr": 0.0, "position": 1.0},
+        }})
+
+    snapshots.write_text(row("2026-11-17", "https://books.example/", 3) + "\n"
+                         + row("2026-11-18", "https://old.example/", 99) + "\n")
+    payload = build_report(ledger, portfolio, as_of=date(2026, 11, 19), snapshots_path=snapshots)
+    assert payload["search_console"]["metrics"]["impressions"] == 3
+    assert "site https://books.example/" in human_summary(payload)
+
+    snapshots.write_text(row("2026-11-18", "https://old.example/", 99) + "\n")
+    payload = build_report(ledger, portfolio, as_of=date(2026, 11, 19), snapshots_path=snapshots)
+    assert payload["search_console"]["status"] == "UNKNOWN"

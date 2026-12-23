@@ -183,7 +183,10 @@ def build_report(
         },
     }
     if snapshots_path is not None:
-        payload["search_console"] = latest_search_console_snapshot(snapshots_path, as_of)
+        payload["search_console"] = latest_search_console_snapshot(
+            snapshots_path, as_of, site=config.get("search_console_site"),
+        )
+        payload["search_console"]["site"] = config.get("search_console_site") or "UNKNOWN"
     return payload
 
 
@@ -222,7 +225,8 @@ def human_summary(payload: dict) -> str:
         f"Search-surface Amazon outbound clicks: {traffic['amazon_outbound'] if traffic['amazon_outbound'] is not None else 'UNKNOWN'}",
         "Traffic note: requests are not unique people; source filtering is incomplete.",
         "Purchase attribution: UNKNOWN",
-        f"Search Console: {search_status} ({search_values}; observed {search_observed})",
+        f"Search Console: {search_status} ({search_values}; observed {search_observed}; "
+        f"site {search_console.get('site', 'UNKNOWN')})",
     ])
 
 

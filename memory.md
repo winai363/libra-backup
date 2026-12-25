@@ -816,6 +816,10 @@ Codex สร้าง scripts/libra_kdp_sales_post.py (commit 7d754f5) โพส
 - gate ยัง `BLOCKED_WITH_EVIDENCE` เหลือ 5 ข้อ: create/pause write capability · spend watcher · bid_usd · owner approval ต่อ exact plan. ไม่ได้สร้าง draft หรือแคมเปญ.
 - เศรษฐศาสตร์: ราคา USD2.99 ค่าลิขสิทธิ์ราว USD2.04/เล่ม (70%) · ที่ CPC 0.38 ต้องได้ conversion ≥18.6% ถึงเท่าทุน · งบ USD10 ≈ 26–33 คลิก · pilot นี้ปิด gap USD19 ไม่ได้ เป็นการซื้อข้อมูล.
 
+## 20 ธ.ค. 2026 ~18:00 — ตัวอ่าน Search Console ของ books.keenpeak.net
+- บุ๋ย "ทำให้ที" → `scripts/libra_search_console.mjs` (อ่านอย่างเดียว · ใช้กุญแจ service account เดียวกับ engpeak.net ซึ่งเป็น siteOwner ของ `https://books.keenpeak.net/` อยู่แล้ว) · cron 09:47 `# owner:libra-search-console-20261220` · ผล `data/search_console.json` + `data/gsc_history/` + หน้าอ่าน `/root/downloads/libra-search-queries.html` · log `logs/search-console.log` · commit `de48d2e`
+- รันครั้งแรก: 22 พ.ย.–19 ธ.ค. คลิก 0 เห็น 0 (OBSERVED_ZERO) · หน้าสัญชาติ/สีน้ำเพิ่งเผยแพร่ 20 ธ.ค. 13:26 ยังไม่อยู่ในช่วงนี้ · อ่านผลจริงราว 3 ม.ค. 2027
+
 ## 21 ธ.ค. 2026 — แบรนด์ Libra ใน schema + llms.txt (brand mention / citation / ranking)
 - บุ๋ยสั่งให้ SEO/GEO ของ EngPeak และ Libra มี brand mention, brand citation, brand ranking ครบขึ้น (ฝั่ง Libra ทำโดย fork ของ session หลัก)
 - `public_brand.py` = ข้อเท็จจริงแบรนด์ชุดเดียว: Organization "Libra" (`…/libra/guides/#org`, alternateName "Libra Guides") · Person "WK Bui" (`#wk-bui`, ผู้เขียนตาม listing.json ทุกเล่ม) · WebSite (`#site`) · Book ต่อเล่ม (`#book-<slug>`, ASIN, ลิงก์ Amazon, ราคาจาก roster เมื่อมี) · ⛔ ไม่ใส่ logo/sameAs/foundingDate/หน้าผู้เขียนจนกว่าจะยืนยันได้ · เล่มที่ listing ระบุผู้เขียนอื่นไม่ได้ @id ของ WK Bui
@@ -823,3 +827,8 @@ Codex สร้าง scripts/libra_kdp_sales_post.py (commit 7d754f5) โพส
 - `https://books.keenpeak.net/llms.txt` (route `/llms.txt` + nginx `location = /llms.txt` · สำรอง vhost เดิม `/root/backups/libra-brand-20261221/`)
 - ข้อความสเปนใหม่ 3 ประโยค (นิยามแบรนด์ · หัวข้อ "Libros de WK Bui en Amazon" · ประโยคความเป็นอิสระใน llms.txt) = SEMANTIC_QA_UNCERTAIN (AI เขียน ไม่มีเจ้าของภาษาอ่าน)
 - ⚠ เทสต์ `tests/test_organic_activation_plan.py` 43 ตัว error `KeyError: 'channel'` ก่อนงานนี้แล้ว (บทความที่เสิร์ฟอยู่บางไฟล์ไม่มีคีย์ channel) ไม่เกี่ยวกับงานนี้ ยังไม่แก้
+
+## 25 ธ.ค. 2026 — SEO debug (เจ้าของ "Debug และ improve performance seo/geo/aeo engpeak และ libra")
+- แก้และขึ้นเว็บ (`4655abd` + commit dateModified ของหน้าคู่มือ): HEAD ตอบ 200 บน `/guides/*`, `/growth/articles/*`, `/sitemap.xml`, `/llms.txt` ผ่าน middleware `security_headers` (ตั้ง `scope["libra_head"]` แล้ว `_record_search_view` ข้าม) · `article_modified_at` คืนวันเผยแพร่เมื่อไม่มีวันแก้ · `latest_modified_at` ให้วันของหน้าคู่มือ · sitemap lastmod 25/25 · root 301 · twitter:card · เทสต์ `tests/test_public_head_and_dates_20261225.py`
+- ดัชนี Google 25 ธ.ค.: 9/25 เก็บ · 16 Crawled-not-indexed (รวมหน้ารวมคู่มือและบันทึก TDAH 11 ชิ้น) · Search Console 28 วัน แสดง 0
+- รอเจ้าของ: รวมบันทึก TDAH ที่ไม่ถูกเก็บเข้าหน้า `rutinas-tdah-adultos` แล้วส่งต่อ 301 · เติมหน้ารวมคู่มือ (วัดปริมาณค้นก่อน) · รายงาน `/root/downloads/SEO-GEO-DEBUG-ENGPEAK-LIBRA-20261225.md`

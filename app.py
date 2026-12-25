@@ -1647,6 +1647,8 @@ def _index_json_ld(request: Request, config: dict, topics: list[dict], copy: dic
         "isPartOf": {"@id": ref["site"]},
         "publisher": {"@id": ref["org"]},
         "about": {"@id": ref["org"]},
+        **({"dateModified": d} if (d := latest_modified_at(
+            [a for topic in topics for a in topic["articles"]])) else {}),
         "mainEntity": {
             "@type": "ItemList",
             "itemListElement": [
@@ -1725,6 +1727,7 @@ def _topic_json_ld(request: Request, config: dict, topics: list[dict], topic: di
         "isPartOf": {"@id": ref["site"]},
         "publisher": {"@id": ref["org"]},
         "about": {"@id": book["@id"]},
+        **({"dateModified": d} if (d := latest_modified_at(topic["articles"])) else {}),
         "mainEntity": {
             "@type": "ItemList",
             "itemListElement": [

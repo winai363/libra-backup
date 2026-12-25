@@ -62,3 +62,11 @@ def test_article_without_an_edit_reports_its_publication_date_as_modified(client
     node = next(n for n in graph if n["@type"] == "Article")
     assert node["dateModified"] == node["datePublished"] == article["published_at"]
     assert soup.select_one('meta[name="twitter:card"]')["content"] == "summary"
+
+
+def test_guide_pages_carry_the_newest_article_date(client):
+    for path in ("/guides/", "/guides/rutinas-tdah-adultos"):
+        soup = BeautifulSoup(client.get(path, headers=BOOKS).text, "html.parser")
+        graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)["@graph"]
+        page = next(n for n in graph if n["@type"] == "CollectionPage")
+        assert page["dateModified"].startswith("2026-09-12"), path

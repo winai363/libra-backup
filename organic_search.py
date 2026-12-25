@@ -107,14 +107,29 @@ def related_articles(topic: dict | None, article_id: str, *, limit: int = 3) -> 
 
 
 def article_modified_at(article: dict) -> str | None:
+    """Date of the last change: the edit date when it is valid, else the
+    publication date, so every published article reports one."""
+    try:
+        published = datetime.fromisoformat(article["published_at"])
+    except (KeyError, TypeError, ValueError):
+        return None
+    now = datetime.now(timezone.utc)
     try:
         updated = datetime.fromisoformat(article["updated_at"])
-        published = datetime.fromisoformat(article["published_at"])
-        if published <= updated <= datetime.now(timezone.utc):
+        if published <= updated <= now:
             return updated.isoformat()
     except (KeyError, TypeError, ValueError):
         pass
-    return None
+    try:
+        return published.isoformat() if published <= now else None
+    except TypeError:  # naive timestamp: not comparable, not publishable as a date
+        return None
+
+
+def latest_modified_at(articles: list[dict]) -> str | None:
+    """Newest article date of a guide page that lists these articles."""
+    dates = [datetime.fromisoformat(d) for a in articles if (d := article_modified_at(a))]
+    return max(dates).isoformat() if dates else None
 
 
 def public_search_urls(topics: list[dict], site_base: str, public_mount: str) -> list[str]:

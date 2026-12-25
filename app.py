@@ -38,6 +38,7 @@ from organic_search import (
     SEARCH_CAMPAIGN,
     UNATTRIBUTED_CAMPAIGN,
     article_modified_at,
+    latest_modified_at,
     build_view_event,
     eligible_topics,
     load_search_portfolio,
@@ -79,9 +80,28 @@ TELEGRAM_BOT_TOKEN = ENV.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = ENV.get("TELEGRAM_CHAT_ID", "")
 
 
+# Public read-only pages that must also answer HEAD (crawlers, link checkers and
+# uptime probes send it first). Click (/growth/out) and download routes stay GET-only.
+_PUBLIC_HEAD_PATHS = ("/guides/", "/growth/articles/")
+_PUBLIC_HEAD_EXACT = {"/sitemap.xml", "/llms.txt"}
+
+
 @app.middleware("http")
 async def security_headers(request: Request, call_next):
+    path = request.scope.get("path", "")
+    head_as_get = (
+        request.method == "HEAD"
+        and not request.scope.get("query_string")
+        and (path in _PUBLIC_HEAD_EXACT or path.startswith(_PUBLIC_HEAD_PATHS))
+    )
+    if head_as_get:
+        request.scope["method"] = "GET"
+        request.scope["libra_head"] = True  # a HEAD is never a reader view
     response = await call_next(request)
+    if head_as_get:
+        request.scope["method"] = "HEAD"
+        headers = {k: v for k, v in response.headers.items() if k.lower() != "content-length"}
+        response = Response(status_code=response.status_code, headers=headers)
     response.headers["X-Content-Type-Options"] = "nosniff"
     response.headers["X-Frame-Options"] = "DENY"
     response.headers["Referrer-Policy"] = "no-referrer"
@@ -1503,7 +1523,8 @@ def _record_search_view(
 ) -> None:
     user_agent = request.headers.get("user-agent") or ""
     if (
-        is_bot_user_agent(user_agent)
+        request.scope.get("libra_head")
+        or is_bot_user_agent(user_agent)
         or request.headers.get("x-libra-measurement", "").lower() in {"synthetic", "owner", "test"}
         or user_agent.lower().startswith("testclient")
     ):
@@ -1798,6 +1819,12 @@ async def search_sitemap(request: Request):
         for topic in topics for article in topic["articles"]
         if (date := article_modified_at(article))
     }
+    # A guide page changes when one of the articles it lists does.
+    for topic in topics:
+        if (date := latest_modified_at(topic["articles"])):
+            modified[site_base + _public_path(f"/guides/{topic['topic']}")] = date
+    if (date := latest_modified_at([a for topic in topics for a in topic["articles"]])):
+        modified[site_base + _public_path("/guides/")] = date
     for url in public_search_urls(topics, site_base, LIBRA_PUBLIC_MOUNT):
         node = ET.SubElement(root, "url")
         ET.SubElement(node, "loc").text = url

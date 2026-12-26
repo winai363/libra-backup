@@ -49,6 +49,8 @@ from organic_search import (
 )
 
 logger = logging.getLogger("libra")
+# uvicorn configures only its own loggers; info lines on "libra" are dropped.
+measure_log = logging.getLogger("uvicorn.error")
 logging.getLogger("httpx").setLevel(logging.WARNING)
 
 # ── Config from .env ──
@@ -1531,7 +1533,7 @@ def _record_search_view(
     ):
         return
     # Header values only: evidence for deciding a view rule on 17 Jan 2027.
-    logger.info(
+    measure_log.info(
         "growth view kind=%s sec-fetch-mode=%s dest=%s site=%s",
         event_kind, request.headers.get("sec-fetch-mode", "-")[:16],
         request.headers.get("sec-fetch-dest", "-")[:16], request.headers.get("sec-fetch-site", "-")[:16],
@@ -2127,7 +2129,7 @@ async def growth_outbound_click(token: str, request: Request):
     # Header values only (no address, no user agent): evidence for the 17 Jan 2027
     # read of how browsers and link-following crawlers differ on this route.
     counted = is_user_activated_navigation(request.headers.get("sec-fetch-user"))
-    logger.info(
+    measure_log.info(
         "growth out-click counted=%s sec-fetch-user=%s mode=%s site=%s",
         counted, request.headers.get("sec-fetch-user", "-")[:8],
         request.headers.get("sec-fetch-mode", "-")[:16], request.headers.get("sec-fetch-site", "-")[:16],

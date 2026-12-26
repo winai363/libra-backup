@@ -1,0 +1,635 @@
+{
+ "generated_at": "2026-12-26T09:53:06+07:00",
+ "source": "KeywordPlanIdeaService.GenerateKeywordHistoricalMetrics",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "groups": {
+  "notes": {
+   "asked": [
+    "lista de tareas tdah",
+    "como planificar el dia con tdah",
+    "tdah perder las llaves",
+    "no perder las llaves",
+    "como retomar una tarea",
+    "tdah interrupciones trabajo",
+    "como empezar una tarea con tdah",
+    "regla de los dos minutos",
+    "regla de los 2 minutos",
+    "hoja de pagos mensuales",
+    "control de pagos mensuales",
+    "plantilla pagos mensuales",
+    "tdah pagar facturas",
+    "como vaciar la bandeja de entrada",
+    "bandeja de entrada cero",
+    "tdah correo electronico",
+    "revision semanal",
+    "planificacion semanal tdah",
+    "tdah olvidar citas",
+    "recordatorios tdah",
+    "temporizador visual",
+    "temporizador tdah",
+    "temporizador visual tdah",
+    "ordenar la casa con tdah",
+    "como ordenar la casa con tdah",
+    "tdah olvidos",
+    "tdah olvidar cosas",
+    "dividir tareas tdah",
+    "siguiente accion",
+    "menu semanal tdah",
+    "tdah cocinar",
+    "tdah cena",
+    "modo espera tdah",
+    "waiting mode tdah",
+    "paralisis tdah"
+   ],
+   "rows": [
+    {
+     "query": "temporizador visual",
+     "close_variants": [],
+     "avg_monthly_searches": 1900,
+     "competition": "HIGH"
+    },
+    {
+     "query": "regla de los 2 minutos",
+     "close_variants": [],
+     "avg_monthly_searches": 170,
+     "competition": "LOW"
+    },
+    {
+     "query": "hoja de pagos mensuales",
+     "close_variants": [],
+     "avg_monthly_searches": 170,
+     "competition": "LOW"
+    },
+    {
+     "query": "regla de los dos minutos",
+     "close_variants": [],
+     "avg_monthly_searches": 110,
+     "competition": "LOW"
+    },
+    {
+     "query": "control de pagos mensuales",
+     "close_variants": [],
+     "avg_monthly_searches": 110,
+     "competition": "LOW"
+    },
+    {
+     "query": "paralisis tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 90,
+     "competition": "LOW"
+    },
+    {
+     "query": "temporizador tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 50,
+     "competition": "HIGH"
+    },
+    {
+     "query": "revision semanal",
+     "close_variants": [],
+     "avg_monthly_searches": 40,
+     "competition": "LOW"
+    },
+    {
+     "query": "plantilla pagos mensuales",
+     "close_variants": [],
+     "avg_monthly_searches": 30,
+     "competition": "LOW"
+    },
+    {
+     "query": "tdah olvidar cosas",
+     "close_variants": [],
+     "avg_monthly_searches": 30,
+     "competition": "LOW"
+    },
+    {
+     "query": "temporizador visual tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 20,
+     "competition": "HIGH"
+    },
+    {
+     "query": "no perder las llaves",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": "HIGH"
+    },
+    {
+     "query": "waiting mode tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": null
+    },
+    {
+     "query": "lista de tareas tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "como planificar el dia con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah perder las llaves",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "como retomar una tarea",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah interrupciones trabajo",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "como empezar una tarea con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah pagar facturas",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "como vaciar la bandeja de entrada",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "bandeja de entrada cero",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah correo electronico",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "planificacion semanal tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah olvidar citas",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "recordatorios tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "ordenar la casa con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "como ordenar la casa con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah olvidos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "dividir tareas tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "siguiente accion",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "menu semanal tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah cocinar",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah cena",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "modo espera tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    }
+   ]
+  },
+  "topic_page": {
+   "asked": [
+    "ejercicios para tdah adultos",
+    "ejercicios tdah adultos",
+    "ejercicios para adultos con tdah",
+    "ejercicios practicos tdah adultos",
+    "actividades para adultos con tdah",
+    "actividades tdah adultos",
+    "rutinas para adultos con tdah",
+    "rutinas tdah adultos",
+    "tecnicas para tdah en adultos",
+    "estrategias tdah adultos",
+    "como organizarse con tdah",
+    "herramientas para tdah adultos",
+    "trucos tdah adultos",
+    "consejos tdah adultos",
+    "consejos para adultos con tdah",
+    "habitos tdah adultos",
+    "tdah adultos organizacion",
+    "organizacion tdah adultos",
+    "cuaderno de ejercicios tdah adultos",
+    "cuaderno tdah adultos",
+    "libro tdah adultos",
+    "agenda tdah",
+    "planificador tdah",
+    "tdah adultos pdf",
+    "ejercicios tdah adultos pdf",
+    "terapia tdah adultos ejercicios",
+    "como vivir con tdah adulto",
+    "tdah adultos que hacer"
+   ],
+   "rows": [
+    {
+     "query": "libro tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 260,
+     "competition": "HIGH"
+    },
+    {
+     "query": "agenda tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 210,
+     "competition": "HIGH"
+    },
+    {
+     "query": "tdah adultos pdf",
+     "close_variants": [],
+     "avg_monthly_searches": 170,
+     "competition": "LOW"
+    },
+    {
+     "query": "ejercicios tdah adultos pdf",
+     "close_variants": [],
+     "avg_monthly_searches": 140,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "ejercicios para tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 110,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "planificador tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 90,
+     "competition": "HIGH"
+    },
+    {
+     "query": "herramientas para tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 70,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "ejercicios tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 40,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "estrategias tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 40,
+     "competition": "HIGH"
+    },
+    {
+     "query": "ejercicios para adultos con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 20,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "actividades para adultos con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 20,
+     "competition": "LOW"
+    },
+    {
+     "query": "como organizarse con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": "HIGH"
+    },
+    {
+     "query": "consejos tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": "HIGH"
+    },
+    {
+     "query": "consejos para adultos con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": null
+    },
+    {
+     "query": "actividades tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": "LOW"
+    },
+    {
+     "query": "rutinas para adultos con tdah",
+     "close_variants": [],
+     "avg_monthly_searches": 10,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "ejercicios practicos tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "rutinas tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tecnicas para tdah en adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "trucos tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "habitos tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah adultos organizacion",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "organizacion tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "cuaderno de ejercicios tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "cuaderno tdah adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "terapia tdah adultos ejercicios",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "como vivir con tdah adulto",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "tdah adultos que hacer",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    }
+   ]
+  },
+  "guides_index": {
+   "asked": [
+    "guias practicas",
+    "guías prácticas",
+    "cuadernos de ejercicios",
+    "cuaderno de ejercicios",
+    "cuaderno de ejercicios para adultos",
+    "cuadernos de trabajo",
+    "cuadernos de trabajo para adultos",
+    "libros de ejercicios para adultos",
+    "libros practicos",
+    "libros prácticos en español",
+    "libros kindle en español",
+    "ebooks en español",
+    "guias paso a paso",
+    "guías en español",
+    "libros de autoayuda practicos",
+    "workbook en español",
+    "wk bui",
+    "libra guides",
+    "libra libros",
+    "cuadernos practicos",
+    "libros de trabajo para adultos",
+    "libros con ejercicios practicos",
+    "guias practicas para adultos",
+    "cuadernos de ejercicios pdf"
+   ],
+   "rows": [
+    {
+     "query": "cuadernos de trabajo",
+     "close_variants": [],
+     "avg_monthly_searches": 720,
+     "competition": "LOW"
+    },
+    {
+     "query": "workbook en español",
+     "close_variants": [],
+     "avg_monthly_searches": 320,
+     "competition": "LOW"
+    },
+    {
+     "query": "guias paso a paso",
+     "close_variants": [],
+     "avg_monthly_searches": 260,
+     "competition": "LOW"
+    },
+    {
+     "query": "cuadernos de ejercicios",
+     "close_variants": [
+      "cuaderno de ejercicios"
+     ],
+     "avg_monthly_searches": 210,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "ebooks en español",
+     "close_variants": [],
+     "avg_monthly_searches": 170,
+     "competition": "LOW"
+    },
+    {
+     "query": "libra libros",
+     "close_variants": [],
+     "avg_monthly_searches": 140,
+     "competition": "LOW"
+    },
+    {
+     "query": "guias practicas",
+     "close_variants": [
+      "guías prácticas"
+     ],
+     "avg_monthly_searches": 50,
+     "competition": "LOW"
+    },
+    {
+     "query": "libros practicos",
+     "close_variants": [],
+     "avg_monthly_searches": 40,
+     "competition": "LOW"
+    },
+    {
+     "query": "libros kindle en español",
+     "close_variants": [],
+     "avg_monthly_searches": 30,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "cuadernos practicos",
+     "close_variants": [],
+     "avg_monthly_searches": 20,
+     "competition": "MEDIUM"
+    },
+    {
+     "query": "cuaderno de ejercicios para adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "cuadernos de trabajo para adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "libros de ejercicios para adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "libros prácticos en español",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "guías en español",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "libros de autoayuda practicos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "wk bui",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "libra guides",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "libros de trabajo para adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "libros con ejercicios practicos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "guias practicas para adultos",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    },
+    {
+     "query": "cuadernos de ejercicios pdf",
+     "close_variants": [],
+     "avg_monthly_searches": 0,
+     "competition": null
+    }
+   ]
+  }
+ }
+}

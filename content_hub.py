@@ -199,6 +199,8 @@ BOT_USER_AGENT_MARKERS = (
     "python-requests", "python-urllib", "aiohttp", "httpx/", "curl/", "wget/",
     "go-http-client", "okhttp", "axios/", "libwww-perl", "java/",
     "uptimerobot", "pingdom", "statuscake", "newrelicpinger",
+    # Google fetchers that carry no "bot" token (seen following book links, Dec 2026).
+    "googleother", "google-inspectiontool", "google-read-aloud", "storebot-google",
 )
 
 
@@ -221,6 +223,15 @@ def is_bot_user_agent(user_agent) -> bool:
     if "mozilla" not in lowered:
         return any(marker in lowered for marker in ("pinterest/", "whatsapp/"))
     return False
+
+
+def is_user_activated_navigation(sec_fetch_user) -> bool:
+    """True when the browser marked the request as started by a person
+    (`Sec-Fetch-User: ?1`, sent by Chrome 76+, Firefox 90+, Safari 16.4+ only for
+    a click, tap or key press). Crawlers that follow every link on a page with a
+    browser-like user agent do not send it, so an out-click without it is
+    redirected but not counted."""
+    return str(sec_fetch_user or "").strip() == "?1"
 
 
 def build_outbound_event(slug: str, campaign: str, *, now: datetime | None = None,

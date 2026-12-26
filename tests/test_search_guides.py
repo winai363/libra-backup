@@ -134,7 +134,8 @@ def test_owned_domain_records_approved_article_and_amazon_click(client):
     graph = json.loads(soup.select_one('script[type="application/ld+json"]').string)["@graph"]
     assert next(n for n in graph if n["@type"] == "Article")["dateModified"] == article["updated_at"]
     cta = soup.select_one('a[href^="/libra/growth/out/"]')["href"]
-    redirect = client.get(cta.removeprefix("/libra"), headers=headers, follow_redirects=False)
+    redirect = client.get(cta.removeprefix("/libra"), headers={**headers, "Sec-Fetch-User": "?1"},
+                          follow_redirects=False)
     assert redirect.status_code == 307
     assert redirect.headers["location"] == "https://www.amazon.com/dp/B0TESTASIN1"
     assert client.get("/guides/covers/book-a", headers=headers).content == b"cover"

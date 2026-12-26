@@ -1,0 +1,35 @@
+{
+ "generated_at": "2026-12-26T10:09:13+07:00",
+ "source": "completion.<marketplace>/api/2017/suggestions (public search suggestions, plain GET, read-only, 4 requests)",
+ "note": "Suggestions are not volumes. An empty list means Amazon suggested nothing for that prefix.",
+ "results": {
+  "amazon.com.mx|aps|libro acuarela": [
+   "libro acuarela",
+   "libro acuarela para pintar",
+   "libro acuarelas para adultos",
+   "libro acuarela niños",
+   "libro acuarela adultos",
+   "libro acuarela para principiantes",
+   "libro acuarelas para niños",
+   "libro acuarelables",
+   "libro acuarela flores",
+   "libro acuarela animales"
+  ],
+  "amazon.es|aps|libro acuarela": [
+   "libro acuarelas niños",
+   "libro acuarela",
+   "libro acuarelas adultos",
+   "libro acuarelas adultos principiantes",
+   "libro acuarela principiantes",
+   "libro acuarela flores",
+   "libro acuarela botanica",
+   "libro acuarelas de viaje",
+   "libro acuarelas infantil",
+   "libro acuarelas paso a paso"
+  ],
+  "amazon.es|aps|ortografia y redaccion": [],
+  "amazon.com.mx|aps|acuarela para principiantes": [
+   "acuarela para principiantes"
+  ]
+ }
+}

@@ -1,0 +1,1308 @@
+{
+ "generated_at": "2026-12-26T10:08:38+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "libro de acuarela",
+  "libro acuarela para principiantes",
+  "libros de acuarela",
+  "curso de acuarela",
+  "acuarela botánica",
+  "cuaderno de acuarela",
+  "aprender acuarela desde cero",
+  "libro para aprender a pintar con acuarela"
+ ],
+ "ideas": [
+  {
+   "query": "libro acuarela",
+   "avg_monthly_searches": 6600,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros acuarela",
+   "avg_monthly_searches": 6600,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno para acuarela",
+   "avg_monthly_searches": 880,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela botánica",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno acuarela",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarelas botanicas",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno acuarelable",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de acuarela",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de acuarela",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno de acuarela",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para pintar con acuarelas",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para pintar acuarela",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de acuarela",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso acuarela",
+   "avg_monthly_searches": 390,
+   "competition": "HIGH"
+  },
+  {
+   "query": "taller de acuarela",
+   "avg_monthly_searches": 390,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarelas curso",
+   "avg_monthly_searches": 390,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarelas mercadolibre",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para acuarela",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "taller acuarela",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso acuarela online",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de acuarela para principiantes",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases acuarela",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno para pintar acuarela",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno para pintar acuarelas",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para colorear con acuarelas",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela filgo",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela libreria artistica",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno para acuarela 300 gr",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el gran libro de la acuarela pdf",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pablo ruben acuarela",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "domestika acuarela",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "cursos de acuarela online",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela creativa",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de acuarela gratis",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela online gratis",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de acuarela pdf",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para colorear acuarela",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros acuarela pdf gratis",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela cuaderno",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarela para urban sketchers",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "colorear acuarela",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno acuarela 300 g",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno dibujo acuarela",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela pdf gratis",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de acuarela pdf gratis",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de acuarela pdf gratis",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro acuarela para principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso online acuarela",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela botanica pdf",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "arte botanico con acuarela",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clase de acuarela para principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno papel acuarela",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso acuarela pdf",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela presencial",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro pintar acuarela",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender acuarela",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de acuarela online",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela creativa pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "alicia aradilla libro",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "blurone acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "botanica acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de pintura acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de pintura en acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno de dibujo acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno de dibujo para acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno de dibujo para acuarelas",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso acuarela gratis",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de pintura acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "domestika curso acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libreta papel acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro colorear acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender a pintar acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para pintar en acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros sobre acuarela",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso pintura acuarela",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor curso acuarela online",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela botánica pdf gratis",
+   "avg_monthly_searches": 30,
+   "competition": null
+  },
+  {
+   "query": "clases de acuarela gratis",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de acuarela presenciales",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno acuarela a5",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno acuarela tiger",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno canson acuarela",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno watercolor",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso acuarela online gratis",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de acuarela gratis",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender acuarela desde cero",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso acuarela principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases acuarela online",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "alicia aradilla cursos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela botanica paso a paso",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela domestika",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarela iniciacion",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela libreria nacional",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela para urban sketchers pdf",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela parramon",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarelas oscuras",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ana victoria calderon libros",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "arte botánico con acuarela pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "botanica en acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno 300 gr",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno acuarela a4",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno ledesma acuarel",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuadernos para colorear con acuarelas",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso acuarela domestika",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso acuarela presencial",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela a traves del paisaje",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso gratis acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso online de acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "domestika acuarela principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "el mundo en acuarela alicia aradilla",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libreta canson acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro acuarela creativa",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro aprender acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de lectura acuarelas",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "mejor libro para aprender acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pablo ruben lopez sanz acuarelista",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "parramon acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sketchbook canson acuarela",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso acuarela online principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela botanica principiantes",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "acuarela creativa ana victoria calderón pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "acuarela creativa con tecnica mixta",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela creativa guía paso a paso para principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela creativa parramon",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "acuarela creativa pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarela curso gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarela curso online",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela floral the flower journal",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "acuarela helen birch pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela libro pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "acuarela para aprender a pintar paso a paso parramon",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "acuarela parramon pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarela pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarela tecnica mixta",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarela urban sketchers",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarelas atl reseña",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "acuarelas de libros",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarelas giorgione reseña",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarelas lápiz lópez",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "acuarelas para apuntes",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "acuarelas simball",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "alicia aradilla domestika",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "alvaro castagnet libro",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "alvaro castagnet libro pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "amazon cuaderno acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ana victoria calderon domestika",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "aprender a pintar acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender acuarela online",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender acuarela principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "apuntes acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "arteza cuaderno acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "berta llonch domestika",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "blurone cesc farre",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de acuarela gratis online",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de acuarela online gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases online acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "como pintar en acuarela desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "crehana acuarela",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuaderno acuarela a3",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno acuarela amazon",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno acuarela canson",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno acuarela hahnemuhle",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno colorear acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno con hojas para acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno de papel para acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno hojas acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno para acuarela lumen",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno para acuarela mercadolibre",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno para acuarela precio",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuaderno para colorear acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno sketchbook acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno xl acuarela",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "curso acuarela botanica",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso acuarela floral",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso acuarela flores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso acuarela japonesa",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso acuarela para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso basico acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso basico de acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso completo de acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "curso de acuarela botanica",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de acuarela domestika",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela floral",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela on line",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de acuarela para acuarelistas avanzados",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de acuarela para principiantes gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de acuarela paso a paso",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de acuarela pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de iniciacion a la acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de pintura acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de pintura acuarela online",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "curso de pintura en acuarela para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso domestika acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso gratis de acuarela para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso gratis de pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso iniciacion acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso intensivo acuarela",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "curso on line acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso online acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso online gratis acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso online pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso para aprender a pintar con acuarelas",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso para pintar con acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso pintar con acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso pintura acuarela gratis online",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "curso retrato acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cursos de pintura acuarela online gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cursos en linea de acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cursos gratuitos pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "domestika acuarela botanica",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "domestika acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "domestika acuarela japonesa",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "domestika alicia aradilla",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "domestika ana santos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "domestika ana victoria calderon",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "domestika aradilla",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "domestika cristina cilloniz",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "domestika curso acuarela botanica",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "domestika curso de acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "domestika cursos gratis acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "domestika retrato acuarela",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "domestika tecnicas modernas de acuarela",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "eduardo baamonde acuarelas",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el gran libro de la acuarela parramon pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "el mundo en acuarela alicia aradilla y sergio alonso",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "el mundo en acuarela libro",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "enciclopedia de técnicas de acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "fabrice moireau acuarelas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "fermín lópez acuarelas curso",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "guía completa de técnicas de acuarela pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "iniciacion a la pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libreria nacional acuarelas",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro alvaro castagnet",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro ana victoria calderon",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro técnica acuarela pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de acuarela gratis pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de alvaro castagnet",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ana victoria calderon",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender a pintar con acuarela pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros sobre acuarela pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "pablo ruben lopez acuarelas",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "pintar a la acuarela kate gwynn",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "pintura botanica acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "taller de acuarela gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "taller de acuarela para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "taller de acuarela presencial",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "taller de pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "taller pintura acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "udemy acuarela",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "urban sketchers acuarela",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "zacarias cerezo acuarelas",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "helen birch acuarela pdf",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro para aprender a pintar con acuarela",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 256
+}

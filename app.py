@@ -30,6 +30,7 @@ from content_hub import (
     render_hub_page,
     escape_text,
     is_bot_user_agent,
+    is_user_activated_navigation,
     paragraphs_html,
     resolve_tracking_token,
 )
@@ -1529,6 +1530,12 @@ def _record_search_view(
         or user_agent.lower().startswith("testclient")
     ):
         return
+    # Header values only: evidence for deciding a view rule on 17 Jan 2027.
+    logger.info(
+        "growth view kind=%s sec-fetch-mode=%s dest=%s site=%s",
+        event_kind, request.headers.get("sec-fetch-mode", "-")[:16],
+        request.headers.get("sec-fetch-dest", "-")[:16], request.headers.get("sec-fetch-site", "-")[:16],
+    )
     record_hub_event(
         PROFIT_LEDGER_FILE,
         build_view_event(slug, campaign, page_id, event_kind=event_kind),
@@ -2116,6 +2123,16 @@ async def growth_outbound_click(token: str, request: Request):
     except ValueError:
         raise HTTPException(status_code=404, detail="Invalid tracking link")
     if is_bot_user_agent(request.headers.get("user-agent")):
+        return RedirectResponse(url=payload["destination"], status_code=307)
+    # Header values only (no address, no user agent): evidence for the 17 Jan 2027
+    # read of how browsers and link-following crawlers differ on this route.
+    counted = is_user_activated_navigation(request.headers.get("sec-fetch-user"))
+    logger.info(
+        "growth out-click counted=%s sec-fetch-user=%s mode=%s site=%s",
+        counted, request.headers.get("sec-fetch-user", "-")[:8],
+        request.headers.get("sec-fetch-mode", "-")[:16], request.headers.get("sec-fetch-site", "-")[:16],
+    )
+    if not counted:
         return RedirectResponse(url=payload["destination"], status_code=307)
     kind = payload.get("destination_kind", "amazon")
     if kind in ("payhip", "lemonsqueezy"):

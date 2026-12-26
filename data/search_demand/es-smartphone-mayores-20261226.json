@@ -1,0 +1,2158 @@
+{
+ "generated_at": "2026-12-26T10:08:22+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "celular para adultos mayores",
+  "como usar whatsapp para adultos mayores",
+  "manual de celular para adultos mayores",
+  "curso de celular para adultos mayores",
+  "aprender a usar el celular",
+  "smartphone para mayores",
+  "libro smartphone para mayores",
+  "guía de android para principiantes"
+ ],
+ "ideas": [
+  {
+   "query": "celular para adultos mayores",
+   "avg_monthly_searches": 5400,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor",
+   "avg_monthly_searches": 5400,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor",
+   "avg_monthly_searches": 3600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono para adulto mayor",
+   "avg_monthly_searches": 3600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil para mayores",
+   "avg_monthly_searches": 2900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos para personas mayores",
+   "avg_monthly_searches": 2900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles para personas mayores",
+   "avg_monthly_searches": 2900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono para mayores",
+   "avg_monthly_searches": 1900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para mayores",
+   "avg_monthly_searches": 1600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono personas mayores",
+   "avg_monthly_searches": 1000,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfono móvil para personas mayores",
+   "avg_monthly_searches": 1000,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono celular para adulto mayor",
+   "avg_monthly_searches": 880,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus 4g pro",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores con whatsapp",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para mayores",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para personas mayores",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para persona mayor",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles para gente mayor",
+   "avg_monthly_searches": 390,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos para gente mayor",
+   "avg_monthly_searches": 390,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para personas mayores",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor lider",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil mayores",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil personas mayores",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono para ancianos",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor con whatsapp",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular basico adulto mayor",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor samsung",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor entel",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móvil teclas grandes personas mayores",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono sencillo para personas mayores",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular básico adulto mayor",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con mayor duracion de bateria",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares basicos adulto mayor",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus 4g",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil para ancianos",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móvil spc para mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para adultos mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para gente mayor",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular de adulto mayor",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para abuelos",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles con tapa para mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móviles sencillos para personas mayores",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone personas mayores",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil sencillo para mayores",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular senior adulto mayor",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc movil mayores",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para ancianos",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para viejitos",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono spc mayores",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender a usar el celular",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "telefonos con tapa para mayores",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor movil para personas mayores",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor teléfono para personas mayores",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfono celular para adultos mayores telcel",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor con whatsapp",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular basico para adulto mayor",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares sencillos para adultos mayores",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfono inteligente para adulto mayor",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc jasper",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil mayores",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles faciles para mayores",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con mayor bateria",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares basicos para adultos mayores",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor celular para adulto mayor",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor celular para adultos mayores",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil con tapa para personas mayores",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para gente mayor",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil basico para mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con teclado grandes para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone adulto mayor",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos basicos para personas mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adultos mayores telcel",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con mayor capacidad de bateria",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular personas mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular touch para adulto mayor",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores walmart",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso para aprender a usar el celular",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "movil con mayor bateria",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil spc stella 2",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone sencillo para personas mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc jasper 2",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono doro para mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfono móvil teclas grandes para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles sencillos para gente mayor",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para gente mayor",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono facil para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles baratos para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "zeus 4g pro",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles basicos para personas mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfonos spc para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono con tapa personas mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adulto mayor gobierno",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para ancianos",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil con tapa para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "adulto mayor con celular",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "celular samsung para adulto mayor",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares samsung para adultos mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil basico para personas mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil telefunken para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc fortune 2 4g",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono con tapa para personas mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos spc para mayores",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor movil para mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos sencillos para mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles tactiles para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono inteligente para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus 4g pro opiniones",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos faciles para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores 4g",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos celulares para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles sencillos para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus 4g pro media markt",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor movistar",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor nokia",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular azumi adulto mayor",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular recomendado para adultos mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular simple para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares con numeros grandes para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores anses",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores claro",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles baratos para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles con mayor duracion de bateria",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles doro para mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móviles con mayor duración de batería",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono basico para mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono celular para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para abuelos",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para adulto mayor",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos inteligentes para adultos mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil facil para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles con teclas grandes para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "adulto mayor celular",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor irt",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular almeja adulto mayor",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular inteligente para adulto mayor",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para personas adultas",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular senior entel",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares faciles de usar para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores coppel",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para personas adultas",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "lider celular adulto mayor",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manejo de celulares para adultos mayores",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "movil android para mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil con internet para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil con tapa android",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil grande para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles con numeros grandes para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móvil fácil de usar para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móvil personas mayores media markt",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "samsung para adultos mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil basico para mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono smartphone para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles con tapa para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfono móvil con tapa para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de celular para adultos mayores",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "el mejor teléfono para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefunken movil mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "teléfono telefunken para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor movil para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adulto mayor entel",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor movil personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone gente mayor",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil telefunken para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para personas mayores con whatsapp",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil tapa personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "amazon telefono movil para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor 4g",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor almeja",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor claro",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor con tapa",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor mercado libre",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con tapa adulto mayor",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con teclado para adultos mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular grande para adulto mayor",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular mlab senior",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular nokia adulto mayor",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para gente adulta",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular senior mlab",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular tecnolab senior",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares baratos para adultos mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para gente grande",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor celular para adultos mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor telefono para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor celular para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor smartphone para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor smartphone para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor telefono movil para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor telefono movil para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores smartphones para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil barato personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil libre para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil simple para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil smartphone para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles tactiles pequeños",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "precio de celular para adulto mayor",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone basico para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone facil de usar para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para abuelos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para ancianos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para mayores con whatsapp",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone sencillo para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphones para ancianos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus pro",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono adaptado para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono de tapa para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil facil para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles faciles para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles gente mayor",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles para personas mayores con tapa",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles senior",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "como usar whatsapp para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "celulares para adultos mayores 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "movil telefunken personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor móvil para mayores 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "smartphone al por mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para mayores media markt",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos faciles de usar para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "amazon telefonos moviles para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "bateria de celular con mayor duracion",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular 4g para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor con boton de panico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor gobierno",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "celular adulto mayor sos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular adulto mayor telcel",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular alcatel adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular alcatel para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular almeja para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular ancianos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular android para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular basico senior",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular blu adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular blu para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular con mayor resolucion de camara",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular dblue adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "celular dblue adulto mayor manual",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "celular del adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular entel para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular exo jubilados",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celular exo para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celular exo para jubilados",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "celular facil para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular ideal para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular introtech adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celular microlab adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular nokia para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular own adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor abcdin",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor claro",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor entel chile",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor falabella",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor lider",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor movistar",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular para adulto mayor ripley",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celular samsung adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular senior almeja",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular senior introtech",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular sos adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular spanky facil",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celular touch adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celular zte adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celulares especiales para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "celulares inteligentes para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares numeros grandes para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "celulares para adulto mayor falabella",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adulto mayor ripley",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para adultos mayores mercado libre",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para seniors",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares para señoras",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares recomendados para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "celulares senior falabella",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "dblue celular adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "desventajas xiaomi",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "doro telefono mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "el celular con mayor bateria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el mejor movil para ancianos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "el mejor movil para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor smartphone para mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "el mejor smartphone para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor telefono movil para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor telefono para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el móvil más sencillo para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "entel celular senior",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "equipos celulares para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "exo spanky facil",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "exo spanky fácil 4g",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "falabella celulares para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "fravega celulares para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frávega celulares para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "funker e500i easy opiniones",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "introtech celular senior",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "kölbi celular adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "los mejores moviles para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores moviles para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores smartphones para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores telefonos moviles para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mejor movil con tapa para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor movil mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor movil para abuelos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor movil para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor móvil con tapa para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor móvil para mayores 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mejor móvil personas mayores 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mejor smartphone para ancianos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor smartphone para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor smartphone personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor telefono para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor telefono personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores moviles para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores moviles personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores telefonos moviles para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mercado libre celulares para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "motorola para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil con internet para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil con mayor autonomia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil con tapa personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil especial personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil gente mayor amazon",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "movil libre para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil libre personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil mayor duracion bateria",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil para mayores con wifi",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil recomendado para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil senior con tapa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil spc apolo",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "movil spc opal",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil spc zeus",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil xiaomi para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movil xiaomi para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles baratos para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles especiales para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles mayor bateria",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles mayores libres",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "moviles smartphone para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles tactiles para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "moviles tactiles sencillos para mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "moviles telefunken para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "movistar celular adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "móviles adaptados personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "smartphone abuelos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone adulto mayor samsung",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "smartphone ancianos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone con mayor bateria",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone facil para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone faciles para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para jubilados",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "smartphone para mayores amazon",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para personas mayores 2019",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "smartphone para personas mayores 2020",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "smartphone para personas mayores 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "smartphone samsung para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone teclas grandes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc apolo opiniones",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "spc apolo smartphone senior",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc apolo teléfono para mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "spc fortune opiniones",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "spc harmony no se escucha",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "spc jasper 2 4g opiniones",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc opal características",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "spc zeus 4g media markt",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "spc zeus 4g opiniones",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "spc zeus 4g pro amazon",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "tecnolab tl038",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "telcel celular para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telcel telefono para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono doro mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "telefono emporia para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono grande para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono inteligente adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "telefono libre para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil con numeros grandes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil grande para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil libre para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil numeros grandes personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para mayores con internet",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono movil para mayores telefunken",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "telefono para el adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono para personas mayores movil",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono personas mayores con tapa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono senior para adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono simple para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefono smartphone para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos baratos para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos basicos para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos celulares para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos celulares para jubilados",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "telefonos inteligentes para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos libres para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles baratos para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles grandes para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "telefonos moviles libres con tapa para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos moviles libres para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "telefonos sencillos para ancianos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "teléfonos especiales para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "venta de celulares para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "xiaomi para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "zeus 4g",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "smartphone para personas mayores 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "celular adulto mayor gollo",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "celulares para adultos mayores 2020",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "celulares para adultos mayores 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dblue telefono senior para adulto mayor",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "exo celular para mayores",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "exo spanky 4g características y especificaciones",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "funda para móvil spc apolo",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "mejores moviles para personas mayores 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "mejores móviles para mayores 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "moviles de facil manejo para mayores",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "moviles libres baratos para personas mayores",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "moviles libres para gente mayor",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "móvil spc apolo opiniones",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "móvil spc senior apolo con botón sos",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "smartphone exo spanky",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "smartphone para adultos mayores 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "smartphone para mayores 2020 con whatsapp",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "telefonos moviles tactiles para personas mayores",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "teléfono celular senior adulto mayor touch 3g sos mlab",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de celular para adultos mayores",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro smartphone para mayores",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "guía de android para principiantes",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 426
+}

@@ -137,3 +137,32 @@ def test_one_title_can_watch_ebook_and_paperback(tmp_path):
     assert (paper["status"], paper["mtd"]["royalties_usd"]) == ("LIVE", 4.26)
     text = goals.render_report(report)
     assert "B0HTXJ6N25" in text and "B0HWXV4X5Y" in text
+
+
+def test_report_lists_earning_titles_outside_the_watch_list(tmp_path):
+    data = tmp_path / "data"
+    books = tmp_path / "kdp"
+    config = json.loads((goals.ROOT / "data/kdp_goal.json").read_text())
+    _write(data / "kdp_goal.json", config)
+    _write(data / "search_portfolio.json", {})
+    _write(data / "growth_articles" / (config["launch_article"] + ".json"), {
+        "qa_approved": True, "published_at": "2026-12-18T16:06:00+07:00",
+    })
+    _write(books / "watercolor" / "listing.json", {"asin": "B0OTHER0001", "title": "Acuarela"})
+    ledger = data / "libra-business.db"
+    init_ledger(ledger)
+    watched = config["watch_asins"][config["launch_slug"]]
+    watched = watched if isinstance(watched, str) else watched[0]
+    with sqlite3.connect(ledger) as db:
+        db.execute(
+            "INSERT INTO kdp_snapshots(id,observed_at,month,royalties_usd,orders_all_types,kenp,raw_json,source_key,content_hash)"
+            " VALUES(1,'2026-12-25T09:15:00+07:00','2026-12',9.01,4,249,'{}','a','a')")
+        db.executemany("INSERT INTO kdp_title_attribution VALUES(?,?,?,?,?)", [
+            (1, "B0OTHER0001", 4.78, 2, 83), (1, "B0OTHER0002", 0.0, 0, 0), (1, watched, 2.08, 1, 0),
+        ])
+    report = goals.build_report(data, books, as_of=datetime.fromisoformat("2026-12-26T09:50:00+07:00"))
+
+    assert report["other_earners"] == [
+        {"asin": "B0OTHER0001", "royalties_usd": 4.78, "orders_count": 2, "kenp": 83, "title": "Acuarela"},
+    ]
+    assert "นอกรายการเฝ้า · Acuarela B0OTHER0001 · $4.78 · 2 ออเดอร์ที่รายงาน · 83 หน้าที่อ่าน" in goals.render_report(report)

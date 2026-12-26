@@ -1,0 +1,72 @@
+{
+ "generated_at": "2026-12-26T10:09:01+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "libros bilingües para niños",
+  "cuentos bilingües inglés español",
+  "libro para aprender inglés niños",
+  "primeras palabras en inglés",
+  "cuentos en inglés para niños",
+  "libro de inglés para niños",
+  "vocabulario en inglés para niños"
+ ],
+ "ideas": [
+  {
+   "query": "primeras palabras en inglés",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuentos bilingües inglés español pdf",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "primeras palabras ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuentos infantiles bilingues ingles español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "jumbo mis primeras palabras en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "las primeras palabras en inglés",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "primeras 100 palabras en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "primeras palabras para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuentos bilingües inglés español",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  }
+ ],
+ "ideas_total": 9
+}

@@ -129,6 +129,35 @@ def _money(ledger: sqlite3.Connection, as_of: datetime, asins: dict[str, str]) -
     return data, titles
 
 
+def _other_earners(ledger: sqlite3.Connection, as_of: datetime, watched: set[str]) -> list[dict]:
+    """Titles outside the watch list that KDP reports royalties, orders or pages
+    for in the current month's latest snapshot, so the report shows where the
+    month's money really came from."""
+    ledger.row_factory = sqlite3.Row
+    snapshot = ledger.execute(
+        "SELECT id FROM kdp_snapshots WHERE month=? AND julianday(observed_at) <= julianday(?)"
+        " ORDER BY observed_at DESC, id DESC LIMIT 1",
+        (as_of.strftime("%Y-%m"), as_of.isoformat()),
+    ).fetchone()
+    if snapshot is None:
+        return []
+    rows = ledger.execute(
+        "SELECT asin, royalties_usd, orders_count, kenp FROM kdp_title_attribution"
+        " WHERE snapshot_id=? ORDER BY royalties_usd DESC, asin", (snapshot["id"],),
+    ).fetchall()
+    return [dict(row) for row in rows
+            if row["asin"] not in watched and (row["royalties_usd"] or row["orders_count"] or row["kenp"])]
+
+
+def _titles_by_asin(kdp_dir: Path) -> dict[str, str]:
+    names = {}
+    for path in kdp_dir.glob("*/listing.json"):
+        listing = _read_json(path)
+        if listing.get("asin"):
+            names[listing["asin"]] = listing.get("title") or path.parent.name
+    return names
+
+
 def _launch_windows(ledger, config: dict, article: dict, as_of: datetime, site_campaign: str | None) -> list[dict]:
     launch = _local_time(article.get("published_at"))
     if not launch or not article.get("qa_approved") or launch > as_of:
@@ -187,9 +216,10 @@ def build_report(
         with closing(sqlite3.connect(f"{ledger_path.resolve().as_uri()}?mode=ro", uri=True)) as ledger:
             rows, titles = _money(ledger, now, {key: asin for key, _, asin in _watched(config)})
             windows = _launch_windows(ledger, config, article, now, site_campaign)
+            others = _other_earners(ledger, now, {asin for _, _, asin in _watched(config)})
     except sqlite3.Error:
         state = "UNKNOWN"
-        rows, titles = [], {}
+        rows, titles, others = [], {}, []
         windows = _launch_windows(None, config, article, now, site_campaign)
     books = {}
     for key, slug, asin in _watched(config):
@@ -201,11 +231,13 @@ def build_report(
             "mtd": titles.get(key),
             "pending_update": bool(listing.get("pending_update")),
         }
+    names = _titles_by_asin(kdp_dir) if others else {}
     return {
         "generated_at": now.isoformat(timespec="seconds"),
         "ledger": state,
         "goal": _goal(rows, config, now),
         "books": books,
+        "other_earners": [{**row, "title": names.get(row["asin"])} for row in others],
         "milestones": config["milestones_usd"],
         "launch": windows,
         "search_console_site": latest_search_console_snapshot(
@@ -261,6 +293,10 @@ def render_report(report: dict) -> str:
         if slug == REVIEW_SLUG and book["checked_at"]:
             status += f" (เช็ก {book['checked_at'][:16]})"
         lines.append(f"• {labels.get(slug, slug)} {book['asin']} · {status} · {sales_text}")
+    for other in report.get("other_earners", []):
+        lines.append(f"• นอกรายการเฝ้า · {other.get('title') or 'ไม่ทราบชื่อ'} {other['asin']}"
+                     f" · {dollars(other['royalties_usd'])} · {other['orders_count']} ออเดอร์ที่รายงาน"
+                     f" · {other['kenp']} หน้าที่อ่าน")
     for window in report["launch"]:
         progress = "ครบกำหนด" if window["state"] == "COMPLETE" else "กำลังเก็บข้อมูล"
         lines.append(f"• Entregas {window['days']} วัน {window['due'][:10]} · {progress}"

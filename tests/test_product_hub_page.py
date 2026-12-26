@@ -66,7 +66,8 @@ def test_clicking_the_cta_redirects_to_payhip_and_records_a_payhip_click(world):
     cta = page[start:page.index('"', start)]
 
     # TestClient serves the app without nginx's /libra mount.
-    outbound = client.get(cta.removeprefix("/libra"), follow_redirects=False)
+    outbound = client.get(cta.removeprefix("/libra"), follow_redirects=False,
+                          headers={"Sec-Fetch-User": "?1"})
 
     assert outbound.status_code == 307
     assert outbound.headers["location"] == "https://payhip.com/b/abc12"

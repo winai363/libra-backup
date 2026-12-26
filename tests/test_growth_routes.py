@@ -75,7 +75,7 @@ def _write_article(articles_dir, article_id, **overrides):
 
 def test_outbound_click_records_once_and_redirects(client, ledger):
     token = make_tracking_token("book-a", "organic-1", "https://www.amazon.com/dp/ASIN")
-    response = client.get(f"/growth/out/{token}", follow_redirects=False)
+    response = client.get(f"/growth/out/{token}", follow_redirects=False, headers={"Sec-Fetch-User": "?1"})
     assert response.status_code == 307
     assert response.headers["location"] == "https://www.amazon.com/dp/ASIN"
     assert count_events(ledger, event_kind="amazon_outbound") == 1
@@ -86,8 +86,8 @@ def test_outbound_click_records_once_and_redirects(client, ledger):
 def test_repeated_clicks_are_recorded_as_separate_events(client, ledger):
     token = make_tracking_token("book-a", "organic-1", "https://www.amazon.com/dp/ASIN")
 
-    client.get(f"/growth/out/{token}", follow_redirects=False)
-    client.get(f"/growth/out/{token}", follow_redirects=False)
+    client.get(f"/growth/out/{token}", follow_redirects=False, headers={"Sec-Fetch-User": "?1"})
+    client.get(f"/growth/out/{token}", follow_redirects=False, headers={"Sec-Fetch-User": "?1"})
 
     assert count_events(ledger, event_kind="amazon_outbound") == 2
     with sqlite3.connect(ledger) as connection:
@@ -131,10 +131,43 @@ def test_in_app_browser_click_is_recorded(client, ledger):
     client.get(
         f"/growth/out/{token}",
         follow_redirects=False,
-        headers={"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 [Pinterest/iOS]"},
+        headers={"User-Agent": "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 [Pinterest/iOS]", "Sec-Fetch-User": "?1"},
     )
 
     assert count_events(ledger, event_kind="amazon_outbound") == 1
+
+
+def test_link_following_crawler_with_browser_user_agent_is_not_recorded(client, ledger):
+    """Dec 2026: crawlers with a plain Firefox user agent followed every book link
+    (10 in 2 seconds, referer set). A browser marks a person's click with
+    Sec-Fetch-User: ?1; without it the visitor is redirected and not counted."""
+    init_ledger(ledger)
+    token = make_tracking_token("book-a", "organic-1", "https://www.amazon.com/dp/ASIN")
+
+    response = client.get(
+        f"/growth/out/{token}",
+        follow_redirects=False,
+        headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:148.0) Gecko/20100101 Firefox/148.0",
+            "Referer": "https://books.keenpeak.net/libra/guides/",
+        },
+    )
+
+    assert response.status_code == 307
+    assert response.headers["location"] == "https://www.amazon.com/dp/ASIN"
+    assert count_events(ledger, event_kind="amazon_outbound") == 0
+
+
+def test_google_fetchers_without_bot_token_are_not_recorded(client, ledger):
+    init_ledger(ledger)
+    token = make_tracking_token("book-a", "organic-1", "https://www.amazon.com/dp/ASIN")
+    for agent in (
+        "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) Chrome/158.0 Mobile Safari/537.36 (compatible; GoogleOther)",
+        "Mozilla/5.0 (compatible; Google-InspectionTool/1.0;)",
+    ):
+        client.get(f"/growth/out/{token}", follow_redirects=False,
+                   headers={"User-Agent": agent, "Sec-Fetch-User": "?1"})
+    assert count_events(ledger, event_kind="amazon_outbound") == 0
 
 
 def test_outbound_click_rejects_forged_token(client, ledger):
@@ -152,7 +185,7 @@ def test_outbound_click_never_stores_ip_or_user_agent(client, ledger):
     client.get(
         f"/growth/out/{token}",
         follow_redirects=False,
-        headers={"User-Agent": "SecretBrowser/1.0 (tracking-me)"},
+        headers={"User-Agent": "SecretBrowser/1.0 (tracking-me)", "Sec-Fetch-User": "?1"},
     )
 
     with sqlite3.connect(ledger) as connection:
@@ -270,7 +303,7 @@ def test_rendered_cta_never_uses_the_unprefixed_path_and_still_tracks(client, le
 
         # The href minus nginx's mount prefix is the app route: it redirects and records.
         response = client.get(href.removeprefix("/libra"), follow_redirects=False,
-                              headers={"User-Agent": "Mozilla/5.0 (iPhone) AppleWebKit/605.1.15"})
+                              headers={"User-Agent": "Mozilla/5.0 (iPhone) AppleWebKit/605.1.15", "Sec-Fetch-User": "?1"})
         assert response.status_code == 307
         assert response.headers["location"] == "https://www.amazon.com/dp/B0TESTASIN1"
         with sqlite3.connect(ledger) as connection:
@@ -354,9 +387,9 @@ def test_outbound_click_returns_503_when_tracking_secret_unset(client, monkeypat
 def test_growth_summary_api_reflects_recorded_clicks(client, ledger):
     token_a = make_tracking_token("book-a", "organic-1", "https://www.amazon.com/dp/ASIN")
     token_b = make_tracking_token("book-b", "reddit-1", "https://www.amazon.co.uk/dp/ASIN2")
-    client.get(f"/growth/out/{token_a}", follow_redirects=False)
-    client.get(f"/growth/out/{token_a}", follow_redirects=False)
-    client.get(f"/growth/out/{token_b}", follow_redirects=False)
+    client.get(f"/growth/out/{token_a}", follow_redirects=False, headers={"Sec-Fetch-User": "?1"})
+    client.get(f"/growth/out/{token_a}", follow_redirects=False, headers={"Sec-Fetch-User": "?1"})
+    client.get(f"/growth/out/{token_b}", follow_redirects=False, headers={"Sec-Fetch-User": "?1"})
 
     summary = client.get("/api/growth/summary").json()
 
@@ -423,7 +456,7 @@ def test_campaign_click_is_recorded_under_its_own_campaign(client, ledger, campa
     cta = body[start:body.index('"', start)]
 
     client.get(cta.removeprefix("/libra"), follow_redirects=False,
-               headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36"})
+               headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120.0 Safari/537.36", "Sec-Fetch-User": "?1"})
 
     with sqlite3.connect(ledger) as connection:
         rows = connection.execute("SELECT slug, campaign FROM hub_events").fetchall()

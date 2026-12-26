@@ -1,0 +1,1043 @@
+{
+ "generated_at": "2026-12-26T10:08:29+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "entrevista de ciudadanía preguntas",
+  "preguntas n-400 en español",
+  "formulario n-400 preguntas",
+  "lectura y escritura examen de ciudadanía",
+  "vocabulario n-400",
+  "examen de ciudadanía para mayores de 65",
+  "entrevista de ciudadania americana",
+  "libro de ciudadania americana"
+ ],
+ "ideas": [
+  {
+   "query": "preguntas para la ciudadanía",
+   "avg_monthly_searches": 2400,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de ciudadania americana",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para la ciudadania americana",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de ciudadania en ingles",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen en ingles de ciudadania",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para ciudadania en ingles",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "pregunta de ciudadanía en inglés",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas en ingles para la ciudadania",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de la ciudadanía americana",
+   "avg_monthly_searches": 320,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas dela ciudadanía americana",
+   "avg_monthly_searches": 320,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas del examen de ciudadania",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen para ciudadania",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas de la ciudadanía en inglés",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de examen de ciudadania",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de ciudadania preguntas",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas de examen de ciudadanía",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas del examen de la ciudadania",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas examen de ciudadania",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para el examen de ciudadania",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen para la ciudadanía americana",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen en ingles para la ciudadania",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para la ciudadanía en inglés",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania americana en español",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la ciudadania americana en ingles",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para ciudadania americana en ingles",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas ciudadanía americana",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "entrevista de ciudadania en ingles",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista de la ciudadania en ingles",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "pregunta y respuesta de la ciudadanía",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas y respuesta para la ciudadania",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen ciudadania americana",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen ciudadania en ingles",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen ciudadania ingles",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania americana en ingles",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de la ciudadania usa",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "las preguntas de la ciudadanía en inglés",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para examen de ciudadania",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pregunta para ciudadania americana",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de ciudadania de estados unidos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania en estados unidos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania estados unidos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania ingles",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "examen de la ciudadania de estados unidos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para la ciudadanía americana en inglés",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "pregunta de la ciudadanía de estados unidos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "pregunta para la ciudadania en ingles",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la ciudadania de estados unidos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para estudiar la ciudadania americana",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "entrevista para la ciudadania americana",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para la ciudadanía estadounidense",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "las preguntas para la ciudadania americana",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para ciudadania americana en español",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para ciudadania estadounidense",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para la ciudadania estadounidense",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "entrevista de ciudadania americana",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de la ciudadanía americana",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "entrevista para la ciudadania en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania estadounidense",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de la ciudadania en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para la ciudadanía de estados unidos",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de la ciudadania americana",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para ciudadania americana",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas del examen de ciudadania en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas examen de ciudadania en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para ciudadania usa",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas para el examen de ciudadania americana",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de ciudadania en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para el examen de ciudadanía americana",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de la ciudadania",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para examen de ciudadania americana",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para hacer la ciudadanía",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas para la ciudadania usa",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas y respuestas de ciudadanía",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "examen de la ciudadania americana",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "100 preguntas para la ciudadania americana en español",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen civico de ciudadania",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania de los estados unidos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para hacerse ciudadano americano",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "las preguntas de la ciudadanía americana",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "las preguntas dela ciudadanía en inglés",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "las preguntas para la ciudadania en ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de la ciudadania americana",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas escritas para la ciudadania americana",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas examen ciudadania americana",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para el examen de la ciudadania americana",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para la ciudadania ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de ciudadania 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para la ciudadania americana en español",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen ciudadania 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "100 preguntas del examen de ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "100 preguntas en ingles para la entrevista de ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ciudadania americana entrevista",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuestionario de preguntas para la ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuestionario de preguntas para la ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuestionario para examen de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "el examen de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "entrevista ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista de ciudadania 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista de ciudadania 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista de ciudadania americana 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista de ciudadania americana en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista de ciudadania americana en ingles y español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista de ciudadania americana preguntas personales",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista de la ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista en espanol para ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista para ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista para examen de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista para la ciudadania americana 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista para la ciudadania americana 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista para la ciudadania americana en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "entrevista para la ciudadanía 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista para la ciudadanía americana 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevista personal para la ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "entrevistas de ciudadania 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen ciudadania estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen ciudadania usa",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania 2022 en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania americana 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de ciudadania americana 2022 en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de ciudadania de estados unidos en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania de los estados unidos en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de ciudadania en ingles 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de ciudadania en ingles escrito",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania n 400",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadania usa en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de la ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para ciudadano americano",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen para ciudadanía americana 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen para hacer la ciudadanía",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "examen para hacerse ciudadano",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para la ciudadanía de los estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "las preguntas para hacer la ciudadanía",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "las preguntas para hacerse ciudadano",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "nuevo examen de ciudadania americana en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "pregunta para la ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de examen de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de examen de ciudadania en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de la ciudadanía de los estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas de la entrevista para la ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas del examen de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de ciudadania americana en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas del examen de ciudadania de los estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas del examen para la ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas dela ciudadanía americana en inglés",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas dela ciudadanía en inglés",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas en ingles para ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas en inglés de la ciudadanía",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas escritas para la ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas escritas para la ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas examen ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas examen ciudadania americana ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para el examen de ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de ciudadania de estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de ciudadania de los estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para el test de ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para examen ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para examen de ciudadania americana en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para examen de ciudadania de estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para examen de ciudadania en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas para examen de la ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas para hacer examen de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la ciudadania 2020",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para la ciudadania americana gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para la ciudadania de estados unidos en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para la ciudadania de los estados unidos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas para la ciudadania gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la entrevista de ciudadania americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas personales para la ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas personales para la entrevista de ciudadanía americana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del examen de ciudadania americana en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas y respuestas en ingles para la ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas para ciudadania",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas y respuestas para examen de ciudadania americana en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ciudadanía para mayores de 65",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para la ciudadanía americana 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas de ciudadanía 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de la ciudadania 2022 en ingles",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen ciudadania americana 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas para ciudadania americana 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "ciudadania americana examen y entrevista",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista ciudadania 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista ciudadania 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista ciudadania americana 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista de ciudadania americana 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista de la ciudadania 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista de la ciudadania 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista para ciudadania 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista para ciudadania 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista para ciudadania americana 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista para la ciudadania 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de la ciudadania americana 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de la ciudadania en ingles 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "las 100 preguntas en ingles para la entrevista de ciudadania",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas de la ciudadanía 2022 en inglés",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas para la ciudadania 2022 ingles",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "entrevista de ciudadanía preguntas",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas n 400 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "formulario n 400 preguntas",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "lectura y escritura examen de ciudadanía",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "vocabulario n 400",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 203
+}

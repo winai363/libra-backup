@@ -35,10 +35,65 @@
       "topic": "acuarela-principiantes",
       "language": "es",
       "promotion_status": "APPROVED",
-      "title": "Acuarela para principiantes",
-      "description": "Ejercicios básicos de acuarela para practicar materiales, color y pinceladas.",
+      "title": "Acuarela para principiantes: libro, técnicas y ejercicios",
+      "description": "Guía y libro de acuarela para principiantes: materiales, control del agua, técnicas básicas y ejercicios paso a paso para pintar en casa.",
       "review_basis": "LIVE ebook B0H4FMMP8P (illustrated edition, 126 pages); article reviewed by a separate agent (13 edits applied); owner approved 20 Dec 2026",
-      "book_label": "Libro relacionado"
+      "book_label": "Libro relacionado",
+      "guide_updated_at": "2026-12-27T10:11:26+07:00",
+      "guide_sections": [
+        {
+          "heading": "Qué necesitas para empezar a pintar con acuarela",
+          "text": "Para empezar bastan pocos materiales. Esta es la lista básica que da el capítulo 2 del libro:",
+          "items": [
+            "Papel de acuarela de 300 g/m² (140 lb). El de 100 % algodón es el mejor y el de grano fino es versátil y equilibrado.",
+            "Acuarelas en pastilla: un set de 8 a 24 colores.",
+            "Pinceles redondos de fibra sintética. Los números 4, 8 y 12 cubren casi todo; un pincel plano ayuda con los fondos.",
+            "Dos recipientes de agua: uno para limpiar el pincel y otro para humedecerlo.",
+            "Paleta para mezclar, cinta adhesiva para fijar el papel, papel absorbente, y lápiz HB con goma de borrar para el boceto."
+          ]
+        },
+        {
+          "heading": "Las técnicas de acuarela que conviene practicar primero",
+          "text": "El libro explica siete técnicas fundamentales: húmedo sobre húmedo, húmedo sobre seco, degradado, lavado plano, veladura (superposición de capas), levantar color y pincel seco. Después añade cinco más: lavado multicolor, efecto «coliflor», textura con sal, reserva con cera y suavizado de bordes."
+        },
+        {
+          "heading": "Plan de práctica de cuatro semanas",
+          "text": "El capítulo 12 propone un plan para el primer mes. El libro recomienda practicar diez minutos al día en lugar de sesiones largas y esporádicas.",
+          "items": [
+            "Semana 1: conocer los materiales con muestras de color, lavado plano y control del agua.",
+            "Semana 2: una técnica por día, con ejercicios de levantar color y pincel seco.",
+            "Semana 3: proyectos sencillos, como cielos y atardeceres, flores, paisajes pequeños y tarjetas o marcapáginas.",
+            "Semana 4: elegir un tema, pintar varias versiones y probar técnicas adicionales, como la sal y la cera."
+          ]
+        },
+        {
+          "heading": "Qué incluye el libro",
+          "text": "«Acuarela para Principiantes» es un libro Kindle ilustrado, en español, de WK Bui. Sus 13 capítulos tratan los materiales, el control del agua, las técnicas, ejercicios, proyectos sencillos, errores comunes y preguntas frecuentes. Al final hay secciones adicionales sobre mezcla de color, naturaleza, composición, texturas y retrato, entre otros temas."
+        }
+      ],
+      "faq_title": "Preguntas frecuentes sobre acuarela para principiantes",
+      "faq": [
+        {
+          "q": "¿Qué papel es mejor para acuarela?",
+          "a": "Papel de acuarela de 300 g/m² (140 lb), preferiblemente 100 % algodón y de grano fino. El papel fino o de impresora se daña con el agua y no permite trabajar las técnicas."
+        },
+        {
+          "q": "¿Cuántos colores hacen falta para empezar?",
+          "a": "Un set básico de 8 a 12 colores en pastilla es suficiente. La mayoría de los tonos se pueden mezclar a partir de los primarios."
+        },
+        {
+          "q": "¿Hay que saber dibujar para pintar con acuarela?",
+          "a": "No es imprescindible. Se puede empezar con formas simples y bocetos ligeros."
+        },
+        {
+          "q": "¿Cómo se consiguen colores más intensos?",
+          "a": "Con más pigmento y menos agua en el pincel, y con pinturas de buena calidad."
+        },
+        {
+          "q": "¿Cómo evitar que los colores se mezclen demasiado?",
+          "a": "Deja secar cada color antes de añadir el siguiente si quieres bordes definidos. Si buscas efectos suaves, pinta sobre el papel todavía húmedo."
+        }
+      ]
     },
     {
       "slug": "senior-smartphone-french",

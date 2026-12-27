@@ -40,6 +40,7 @@ from organic_search import (
     UNATTRIBUTED_CAMPAIGN,
     article_modified_at,
     latest_modified_at,
+    topic_modified_at,
     build_view_event,
     eligible_topics,
     load_search_portfolio,
@@ -1736,7 +1737,7 @@ def _topic_json_ld(request: Request, config: dict, topics: list[dict], topic: di
         "isPartOf": {"@id": ref["site"]},
         "publisher": {"@id": ref["org"]},
         "about": {"@id": book["@id"]},
-        **({"dateModified": d} if (d := latest_modified_at(topic["articles"])) else {}),
+        **({"dateModified": d} if (d := topic_modified_at(topic)) else {}),
         "mainEntity": {
             "@type": "ItemList",
             "itemListElement": [
@@ -1749,7 +1750,49 @@ def _topic_json_ld(request: Request, config: dict, topics: list[dict], topic: di
     crumbs = public_brand.breadcrumbs([
         (all_guides_label, ref["guides"]), (topic.get("title", topic["topic"]), canonical),
     ])
-    return public_brand.dump(_brand_core(config, topics) + [page, book, crumbs])
+    faq = [row for row in topic.get("faq") or [] if row.get("q") and row.get("a")]
+    faq_page = [{
+        "@type": "FAQPage", "@id": canonical + "#faq", "inLanguage": language,
+        "mainEntity": [{"@type": "Question", "name": row["q"],
+                        "acceptedAnswer": {"@type": "Answer", "text": row["a"]}} for row in faq],
+    }] if faq else []
+    return public_brand.dump(_brand_core(config, topics) + [page, book, crumbs] + faq_page)
+
+
+_MONTHS_ES = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+              "septiembre", "octubre", "noviembre", "diciembre")
+
+
+def _topic_updated_line(topic: dict) -> str:
+    """Visible date of the last change, matching dateModified in the structured data."""
+    stamp = topic_modified_at(topic)
+    if not stamp:
+        return ""
+    day = datetime.fromisoformat(stamp)
+    if topic.get("language") == "es":
+        text = f"Actualizado el {day.day} de {_MONTHS_ES[day.month - 1]} de {day.year}"
+    else:
+        text = f"Updated {day.strftime('%B')} {day.day}, {day.year}"
+    return f'<p class="updated"><time datetime="{day.date().isoformat()}">{escape_text(text)}</time></p>'
+
+
+def _topic_extra_sections(topic: dict) -> str:
+    """Optional text of a guide page, written per book in the search portfolio:
+    guide_sections = [{heading, text?, items?}], faq = [{q, a}] under faq_title."""
+    parts = []
+    for section in topic.get("guide_sections") or []:
+        if not section.get("heading"):
+            continue
+        parts.append(f"<h2>{escape_text(section['heading'])}</h2>")
+        if section.get("text"):
+            parts.append(f"<p>{escape_text(section['text'])}</p>")
+        if section.get("items"):
+            parts.append("<ul>" + "".join(f"<li>{escape_text(item)}</li>" for item in section["items"]) + "</ul>")
+    faq = [row for row in topic.get("faq") or [] if row.get("q") and row.get("a")]
+    if faq:
+        parts.append(f'<h2 id="faq">{escape_text(topic.get("faq_title") or "FAQ")}</h2>')
+        parts.extend(f"<h3>{escape_text(row['q'])}</h3><p>{escape_text(row['a'])}</p>" for row in faq)
+    return f'<section class="article-body topic-extra">{"".join(parts)}</section>' if parts else ""
 
 
 @app.get("/guides/{topic_id}", response_class=HTMLResponse)
@@ -1814,6 +1857,8 @@ async def search_guide_topic(topic_id: str, request: Request):
         "CTA_URL": escape_text(cta_path),
         "CTA_LABEL": escape_text(copy["amazon"]),
         "JSON_LD": _topic_json_ld(request, config, topics, topic, canonical, copy["all_guides"]),
+        "UPDATED_LINE": _topic_updated_line(topic),
+        "EXTRA_SECTIONS": _topic_extra_sections(topic),
     })
     _record_search_view(request, topic["slug"], f"guide:{topic_id}", campaign if on_books_site else SEARCH_CAMPAIGN)
     return HTMLResponse(page)
@@ -1833,7 +1878,7 @@ async def search_sitemap(request: Request):
     }
     # A guide page changes when one of the articles it lists does.
     for topic in topics:
-        if (date := latest_modified_at(topic["articles"])):
+        if (date := topic_modified_at(topic)):
             modified[site_base + _public_path(f"/guides/{topic['topic']}")] = date
     if (date := latest_modified_at([a for topic in topics for a in topic["articles"]])):
         modified[site_base + _public_path("/guides/")] = date

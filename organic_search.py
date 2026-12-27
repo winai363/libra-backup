@@ -132,6 +132,12 @@ def latest_modified_at(articles: list[dict]) -> str | None:
     return max(dates).isoformat() if dates else None
 
 
+def topic_modified_at(topic: dict) -> str | None:
+    """Newest date of a guide page: its articles, or its own text (guide_updated_at)."""
+    own = [{"published_at": topic["guide_updated_at"]}] if topic.get("guide_updated_at") else []
+    return latest_modified_at(list(topic.get("articles") or []) + own)
+
+
 def public_search_urls(topics: list[dict], site_base: str, public_mount: str) -> list[str]:
     base = site_base.rstrip("/")
     mount = "/" + public_mount.strip("/")

@@ -23,6 +23,7 @@
   </header>
   <main id="main-content" class="topic-shell">
     <header class="topic-hero"><p class="language-pill">{{LANG}}</p><h1>{{TITLE}}</h1><p>{{DESCRIPTION}}</p></header>
+    {{EXTRA_SECTIONS}}
     <div class="topic-layout">
       <section aria-labelledby="notes-title"><h2 id="notes-title" lang="{{UI_LANG}}">{{NOTES_LABEL}}</h2><ul class="note-grid">{{ARTICLES}}</ul></section>
       <aside class="book-dock" aria-labelledby="book-title">
@@ -30,7 +31,7 @@
         <div><p class="dock-label" lang="{{UI_LANG}}">{{BOOK_LABEL}}</p><h2 id="book-title">{{BOOK_TITLE}}</h2><p lang="en">{{BOOK_FORMAT}}</p><a class="cta" lang="{{UI_LANG}}" href="{{CTA_URL}}" rel="nofollow sponsored">{{CTA_LABEL}}</a></div>
       </aside>
     </div>
-    <aside class="editorial-note" lang="{{UI_LANG}}" aria-labelledby="method-title"><h2 id="method-title">{{METHOD_TITLE}}</h2><p>{{METHOD_TEXT}}</p></aside>
+    <aside class="editorial-note" lang="{{UI_LANG}}" aria-labelledby="method-title"><h2 id="method-title">{{METHOD_TITLE}}</h2><p>{{METHOD_TEXT}}</p>{{UPDATED_LINE}}</aside>
   </main>
 </body>
 </html>

@@ -1,0 +1,149 @@
+{
+ "generated_at": "2026-12-27T10:17:36+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "fr",
+ "geos": [
+  "BE",
+  "CA",
+  "CH",
+  "FR"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": {
+  "ai-prompt-engineering-fr": [
+   "prompt engineering",
+   "livre prompt engineering",
+   "apprendre le prompt engineering",
+   "comment écrire un prompt",
+   "exemples de prompts chatgpt",
+   "livre intelligence artificielle générative",
+   "formation prompt engineering",
+   "guide chatgpt débutant",
+   "livre chatgpt",
+   "comment utiliser chatgpt"
+  ]
+ },
+ "ideas": [
+  {
+   "query": "prompt engineering",
+   "avg_monthly_searches": 8100,
+   "competition": "LOW"
+  },
+  {
+   "query": "comment utiliser chatgpt",
+   "avg_monthly_searches": 1900,
+   "competition": "LOW"
+  },
+  {
+   "query": "comment fonctionne chatgpt",
+   "avg_monthly_searches": 880,
+   "competition": "LOW"
+  },
+  {
+   "query": "comment utiliser chat gpt",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "utiliser chatgpt",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "formation prompt engineering",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "comment accéder à chatgpt",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "comment discuter avec chatgpt",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "chatgpt comment utiliser",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "livre chatgpt",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "comment acceder a chatgpt",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "comment écrire un prompt",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "livre chat gpt",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "exemples de prompts chatgpt",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "chat gpt livre",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "chatgpt comment l utiliser",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "comment bien utiliser chat gpt",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "comment utiliser chat gpt français",
+   "avg_monthly_searches": 10,
+   "competition": "UNSPECIFIED"
+  },
+  {
+   "query": "comment utiliser chatgpt pour gagner de l argent",
+   "avg_monthly_searches": 10,
+   "competition": "UNSPECIFIED"
+  },
+  {
+   "query": "livre prompt engineering",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "apprendre le prompt engineering",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ue4 cmd",
+   "avg_monthly_searches": 0,
+   "competition": "UNSPECIFIED"
+  },
+  {
+   "query": "livre intelligence artificielle générative",
+   "avg_monthly_searches": 0,
+   "competition": "UNSPECIFIED"
+  },
+  {
+   "query": "guide chatgpt débutant",
+   "avg_monthly_searches": 0,
+   "competition": "UNSPECIFIED"
+  }
+ ],
+ "ideas_total": 24
+}

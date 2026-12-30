@@ -167,7 +167,8 @@ def ledger_snapshot_from_kdp(
                 overview.get("currency", ""),
                 persist_log=persist_log,
             ),
-            "orders_all_types": int(overview.get("digitalOrders", 0) or 0),
+            "orders_all_types": int(overview.get("digitalOrders", 0) or 0)
+            + int(overview.get("printOrders", 0) or 0),
             "kenp": int(overview.get("kenpRead", 0) or 0),
         },
         "titles": [
@@ -329,6 +330,7 @@ def sync(dry_run: bool = False) -> None:
     data = asyncio.run(fetch_kdp())
     ov = data["overview"]
     emit(f"Overview THIS_MONTH: digitalOrders={ov.get('digitalOrders')} "
+         f"printOrders={ov.get('printOrders')} "
          f"kenpRead={ov.get('kenpRead')} royalties={ov.get('totalRoyalties')} {ov.get('currency')}")
 
     state = _load_json(STATE_FILE, {})

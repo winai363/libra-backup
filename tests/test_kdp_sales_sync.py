@@ -168,3 +168,18 @@ def test_dry_run_does_not_mutate_any_files_or_call_writers(tmp_path, monkeypatch
 
     assert writer_calls == []
     assert {path: (path.read_bytes(), path.stat().st_mtime_ns) for path in watched} == before
+
+
+def test_ledger_snapshot_counts_paperback_orders():
+    snap = ledger_snapshot_from_kdp(
+        {
+            "overview": {
+                "totalRoyalties": 4.26, "currency": "USD",
+                "digitalOrders": 2, "printOrders": 3, "kenpRead": 0,
+            },
+            "titles": [],
+        },
+        "2027-01-05T09:15:00+07:00",
+        persist_log=False,
+    )
+    assert snap["overview"]["orders_all_types"] == 5

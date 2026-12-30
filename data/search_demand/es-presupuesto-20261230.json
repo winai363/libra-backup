@@ -1,0 +1,43 @@
+{
+ "generated_at": "2026-12-30T17:12:11+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "cuaderno de presupuesto",
+  "planificador de presupuesto mensual",
+  "libro finanzas personales ejercicios"
+ ],
+ "ideas": [
+  {
+   "query": "cuaderno de presupuesto",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "planificador de presupuesto mensual",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "planificador presupuesto mensual",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro finanzas personales ejercicios",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 4
+}

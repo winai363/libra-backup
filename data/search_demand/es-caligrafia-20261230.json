@@ -1,0 +1,2933 @@
+{
+ "generated_at": "2026-12-30T17:12:07+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "caligrafia para adultos",
+  "libro de caligrafia",
+  "ejercicios de letra cursiva"
+ ],
+ "ideas": [
+  {
+   "query": "libro de caligrafia",
+   "avg_monthly_searches": 6600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia cuadricula",
+   "avg_monthly_searches": 6600,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia facil",
+   "avg_monthly_searches": 2900,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia cursiva para imprimir",
+   "avg_monthly_searches": 2400,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos",
+   "avg_monthly_searches": 1900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia",
+   "avg_monthly_searches": 1600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia en pdf",
+   "avg_monthly_searches": 1000,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de lettering",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros lettering",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de letra cursiva",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio en letra cursiva",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio para letra cursiva",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia pdf gratis",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para mejorar la letra",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno de caligrafia para imprimir cursiva",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno de caligrafía para imprimir cursiva",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para mejorar la letra pdf para adultos",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia para adultos",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de caligrafia para adultos",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "practicar letra cursiva para imprimir",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos imprimir pdf",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos pdf",
+   "avg_monthly_searches": 390,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía cursiva para imprimir",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia adultos",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia adultos pdf",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía para secundaria pdf",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía pdf para adultos",
+   "avg_monthly_searches": 390,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de caligrafia para mejorar la letra",
+   "avg_monthly_searches": 390,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernillo de cursiva para imprimir",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para adultos para imprimir gratis",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía para adultos",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía para adultos para imprimir gratis",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de cursiva para imprimir",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia para imprimir",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia adultos",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 1 basico",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 1",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuadernillo de cursiva para imprimir pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "cursiva ejercicios",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio de cursiva",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "larousse caligrafia",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "letra cursiva ejercicios para imprimir pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafía para adultos pdf gratis",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de caligrafía pdf gratis",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para caligrafia",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejorar la caligrafía adultos",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia larousse",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia libro pdf",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos pdf gratis",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo de caligrafia cursiva",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para mejorar la letra adultos",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia larousse",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pdf ejercicios de caligrafia cursiva para imprimir",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 1 primaria",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia 2",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia adultos pdf",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia de cuadricula",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos para mejorar la letra",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia primero de primaria",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafix 1 basico horizontal",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafix 1 basico vertical",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "coquito caligrafia",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de caligrafia cursiva",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para adultos",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para escribir en cursiva",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la letra cursiva",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia palmer",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro palmer caligrafia",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de caligrafia adultos",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros magicos de caligrafia",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 2 basico",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 2 primaria",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 3",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia 3 primaria",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia avanzada",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia coquito",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia cursiva ejercicios",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía clásica",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía para zurdos pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo letra cursiva pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno de caligrafía cursiva pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de escritura para adultos pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar cursiva",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia cursiva",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro metodo palmer",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para practicar caligrafia",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "practica cursiva para imprimir",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos para imprimir",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia santillana",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernillo de caligrafía cursiva pdf",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio caligrafia adultos",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de caligrafia larousse",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de caligrafia manuscrita",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía cursiva",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para aprender a escribir cursiva",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "larousse caligrafia 1",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia adultos",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para mejorar la escritura pdf",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "palmer libro de caligrafia",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia creativa rubio",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 4",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia para imprimir adultos",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para letra cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía segundo de primaria",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno caligrafia cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de caligrafia letra cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios en cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender letra cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para hacer letra cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para manuscrita",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafix 2 basico",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 3 basico",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia para secundaria",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ejercicios de caligrafia",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros rubio caligrafia",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "practicar caligrafia cursiva",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "rubio lettering",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 4 de primaria",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 5",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 5to de primaria",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos imprimir",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía copperplate pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía para secundaria pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo de caligrafia letra cursiva para imprimir gratis",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadricula caligrafia",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia cursiva para adultos",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía secundaria pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender cursiva",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para escribir manuscrita",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar letra cursiva",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "larousse caligrafia 4",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "letra a en cuadricula",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia 1 basico",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 4 basico",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro calitecno",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia cursiva pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia primaria",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia secundaria",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia tecnica",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para mejorar la letra pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "practicar letra cursiva adultos",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "textos de caligrafía para adultos",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia 4 primaria",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia coquito para imprimir",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia corefo",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia pdf para adultos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafix 1 basico primer semestre",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafía santillana pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo de cursiva pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "cursiva ejercicios de caligrafia",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de caligrafia para letra cursiva",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía cursiva para adultos pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía cursiva pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía para adultos para imprimir gratis pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía para adultos pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de letra cursiva para imprimir",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender a escribir en cursiva para imprimir",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender a escribir en letra cursiva",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "fichas de caligrafia para adultos pdf",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "larousse caligrafia 2",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "larousse caligrafia 6",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia preescolar",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro palmer 1",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para aprender caligrafia",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para mejorar caligrafia",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para mejorar la caligrafia",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de caligrafía para primaria",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "mejorar caligrafía adultos pdf",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pdf caligrafia adultos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf de caligrafia para adultos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica de cursiva para imprimir",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 5 primaria",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia con cuadricula",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafix primero basico primer semestre",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafía manuscrita ejercicios",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía para mejorar la letra cursiva",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo cursiva para imprimir",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo de caligrafía para adultos",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios en letra cursiva para imprimir",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para escribir cursiva",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para escribir en letra cursiva",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para letra cursiva pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar escritura adultos",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para mejorar la escritura en adultos",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para mejorar la letra para adultos",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar la cursiva",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "larousse caligrafia 3",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "larousse ejercicios de caligrafia 1",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia 1",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia 1",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia 1 basico",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia palmer",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia para preescolar",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia para secundaria pdf",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafía para adultos pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de metodo palmer",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para caligrafia pdf",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para mejorar la letra pdf gratis",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para caligrafia pdf",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "mi libro magico caligrafia",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pdf libro de caligrafia para imprimir",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "plantillas de caligrafia cursiva para imprimir",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 1 santillana",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 3ro primaria",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia cursiva para adultos pdf",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia letras cursivas para imprimir",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos para mejorar la letra pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para imprimir adultos pdf",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia rubio adultos",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia rubio para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia sm",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia tercero primaria",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios caligrafia adultos pdf",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios caligrafía adultos pdf",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de caligrafia para adultos mayores",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para mejorar la letra adultos pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía para mejorar la letra adultos",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de letra cursiva pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios letra manuscrita",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para aprender manuscrita",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para caligrafia adultos",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para caligrafia cursiva",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar letra cursiva",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar cursiva para imprimir",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar la letra cursiva",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para tener letra cursiva",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "fichas de caligrafia para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "hojas para practicar caligrafia cursiva",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "letra manuscrita ejercicios",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro caligrafia cursiva pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia primaria",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 6 basico",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix horizontal 1 basico",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro coquito caligrafia",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia 2",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia para mejorar la letra pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia y ortografia",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ejercicios para mejorar la letra",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro palmer pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de caligrafia para imprimir pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf libro de caligrafia",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "plantillas para mejorar la letra cursiva",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "practicar caligrafia adultos",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pre caligrafia coquito",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "9786072121102",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "9786072121218",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 1 de primaria",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 6 primaria",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 7",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia adultos para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia bruño",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia coquito pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia de letra cursiva ejercicios",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia edelvives",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia para adultos rubio",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia para mejorar la letra adultos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para mejorar la letra adultos pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para mejorar la letra en adultos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia paw patrol",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia pdf adultos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia quinto de primaria",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia sopena",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafix 1 basico 1 semestre",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafix caligrafia",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía coquito para imprimir pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía creativa rubio pdf gratis",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cheito caligrafia",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "coquito caligrafia pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernillo para aprender a escribir en cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuadernillo para escribir en cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuadernillo para mejorar la letra adultos pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios caligrafia para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de caligrafia avanzada",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia libro",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de caligrafia para adultos pdf",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de caligrafía cursiva para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía cursiva para imprimir pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía larousse",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de cursiva pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de escritura cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de letra cursiva para adultos pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de manuscrita para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios en cursiva para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios escritura cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios letra cursiva pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender a escribir manuscrita",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para escritura cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para hacer la letra cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para letra manuscrita",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar caligrafia adultos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para mejorar la caligrafia adultos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la letra cursiva pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la letra manuscrita",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "imprimir gratis fichas de caligrafia para adultos pdf",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "larousse ejercicios de caligrafia",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "lettering creativo y caligrafía moderna",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro caligrafia 2",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia 2 basico",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia palmer pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia preescolar",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia rubio",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafito",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 1 basico 2 semestre",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 1 basico horizontal",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix 2 basico horizontal",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix horizontal 2 basico",
+   "avg_monthly_searches": 20,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafix vertical 1 basico",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia 2 basico",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia 3 de primaria",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia corefo",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia gratis",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia plantec",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia santillana",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafía pdf para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de caligrafía",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ejercicios de caligrafía para secundaria",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro ejercicios de caligrafia",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro palmer caligrafía pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros caligrafia rubio",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de caligrafia gratis",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "mejorar caligrafia cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "mejorar escritura adultos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mi libro de caligrafia",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pdf caligrafia para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf letra cursiva ejercicios para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica caligrafia cursiva",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica de caligrafia cursiva para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica de escritura cursiva para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica letra cursiva para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "rubio caligrafia creativa",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "taller de caligrafía para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "8437015421247",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "9786079659752",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "9788403522749",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "9788417427122",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "9788494727597",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "alcuino caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "amazon caligrafia creativa",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "amazon caligrafia rubio",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "aprende lettering con fichas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "bego viñuela libro",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 1 sm",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia 1o primaria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 2 santillana",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia 3º primaria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia 4 sm",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia 8",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia adultos ejercicios",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia adultos rubio",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia avanzada pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia creativa 1",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia creativa 2",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia creativa 2 rubio",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia creativa rubio 1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia creativa rubio 3",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia creativa rubio pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia cursiva ejercicios para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia edelvives cuadricula",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia facil geu",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia facil william paterson",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia geu",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia horizontal sopena",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia inglesa rubio",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia letra cursiva ejercicios para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia letrilandia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia lettering rubio",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia moderna y lettering",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia p4",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia palmer libro",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia para adultos en pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia para adultos imprimir gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia para aprender a escribir corrido",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia para primaria santillana",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia pdf ejercicios de caligrafía para adultos para imprimir gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafia reutilizable",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia rubio amazon",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia rubio lettering",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia santillana 3",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia santillana tomo 1 y 2",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia sm 1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafia sopena 1 basico primer semestre",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia vertical sopena",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafia y superpoderes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafix 1 basico precio",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafix de primero basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía 1 santillana pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía 2 santillana pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía 3o primaria",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía 5o primaria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía copperplate pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía creativa 3",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "caligrafía edelvives pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía ejercicios adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía el gran libro de lettering y diseño",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafía el gran libro de lettering y diseño pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía inglesa rubio",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "caligrafía moderna y lettering a mano pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "caligrafía para imprimir para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "coquito caligrafia 2 pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "corefo caligrafia 1",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuadernillo para mejorar la letra adultos",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cursiva ejercicios para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cursiva ejercicios para mejorar la letra",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de caligrafía para adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "directorio de caligrafia david harris",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "edelvives caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicio de caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio de caligrafia para mejorar la letra en adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio de caligrafía para aprender a escribir en letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicio para mejorar la letra adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios caligrafia adultos para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios caligrafia cursiva para adultos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios caligrafia letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios caligrafia manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios caligrafia pdf adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios caligrafía copperplate pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios caligrafía cursiva pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios con cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios con letra cursiva para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios cursiva para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios cursiva pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de aprestamiento para letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios de caligrafia abecedario cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia cursiva pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia en letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia lettering",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de caligrafia manuscrita para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para lettering",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de caligrafia para mejorar la letra adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para mejorar la letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafia pdf adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de caligrafía larousse pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de cursiva para preescolar",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de escritura cursiva para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de escritura manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de letra cursiva abecedario",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de letra manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de letra manuscrita para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de letras cursivas para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de manuscrita para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios en manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios fichas de caligrafia para adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios lettering principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios manuscrita pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender a escribir en manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender a hacer lettering",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender hacer letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para aprender hacer lettering",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios para aprender la letra cursiva",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios para aprender letra cursiva pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios para escribir corrido",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para escribir en cursiva pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para escribir en manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para escritura manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios para hacer manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para letra cursiva para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios para manuscrita pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar el lettering",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la caligrafia en adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios para mejorar la escritura adultos",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para mejorar la letra adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la letra en adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar la manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para mejorar letra adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar caligrafia cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar la letra cursiva para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para practicar manuscrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el libro de caligrafía",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el mejor libro de caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "escritura letra cursiva ejercicios",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "escritura manuscrita ejercicios",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "fichas caligrafia adultos",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "fichas caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "fichas de caligrafía para adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "hacer caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "hojas para aprender a escribir cursiva",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "imprimir caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "imprimir ejercicios de caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "letra cursiva ejercicios para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "letra cursiva ejercicios para imprimir pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "letra cursiva ejercicios pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "letra cursiva mayuscula y minuscula ejercicios",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "lettering creativo y caligrafia moderna",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "lettering creativo y caligrafía moderna ejercicios para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "lettering y caligrafia moderna",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "lettering y caligrafia para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro alejandrita",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro alejandrita a",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia 1 basico torre",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafia 2 basico torre",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafia 3 basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia creativa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia creativa rubio",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia lettering",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia primero basico",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafia santillana",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafia santillana 1 basico",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafia sopena",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia torre",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafia torre primero basico",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro caligrafito 2",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafito 3",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafix 1 basico vertical",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafix 2 basico vertical",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafix horizontal",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro caligrafix vertical",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro caligrafía copperplate pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro caligrafía creativa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro coquito caligrafia pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia 1 basico pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de caligrafia la buena letra",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia larousse pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia lettering",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia metodo palmer",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia nacho",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia norma",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de caligrafia palmer 1 para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia palmer para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia palmer pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia para adultos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia para preescolar pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de caligrafia primaria pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de caligrafia primero basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafia santillana pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de caligrafia tecnica pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de caligrafia torre",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia y lettering",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de caligrafia y ortografia pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de caligrafía preescolar pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ejercicios de caligrafia para preescolar",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de caligrafia pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de caligrafía para secundaria pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de caligrafía pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de escritura para preescolar pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ejercicios para mejorar la letra pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ortografia y caligrafia pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro jugando a mejorar la letra",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro lettering adix",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro lettering rubio",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro lettering y caligrafia moderna",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro metodo palmer de caligrafia comercial",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro mi caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro mi caligrafia 1",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro nacho caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro palmer caligrafia 1",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro para aprender hacer lettering",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para practicar letra cursiva pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro pdf caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro rubio lettering",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de caligrafia con tinta magica",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de caligrafia para zurdos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de caligrafia rubio",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de caligrafía en pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de caligrafía y lettering pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros gratis de caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para mejorar la caligrafia adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para mejorar la caligrafia pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para mejorar la letra adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros sobre caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejorar la caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mi caligrafia 1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mi primer libro de caligrafia pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "método de caligrafía para adultos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "palmer libro de caligrafia pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf ejercicios de caligrafia para adultos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "practica de letra cursiva para imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "rubio libro caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopena caligrafia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "todo sobre la caligrafia parramon pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "todo sobre la caligrafía",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "caligrafia creativa rubio amazon",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "caligrafia letra a letra editorial bruño",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 582
+}

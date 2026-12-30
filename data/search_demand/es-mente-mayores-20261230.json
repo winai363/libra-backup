@@ -1,0 +1,683 @@
+{
+ "generated_at": "2026-12-30T17:12:04+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "ejercicios mentales para adultos mayores",
+  "libro de actividades para adultos mayores",
+  "sopa de letras para adultos mayores"
+ ],
+ "ideas": [
+  {
+   "query": "sopa de letras para adultos mayores",
+   "avg_monthly_searches": 1300,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios mentales para adultos",
+   "avg_monthly_searches": 880,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuadernillos de actividades para adultos mayores pdf",
+   "avg_monthly_searches": 880,
+   "competition": "LOW"
+  },
+  {
+   "query": "juegos mentales para adultos mayores gratis",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios mentales para adultos mayores",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopa de letras adulto mayor",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para adultos mayores para imprimir",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de actividades para adultos mayores",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "adultos mayores 300 sopas de letras pdf para imprimir",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno de estimulacion cognitiva para adultos mayores",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "gimnasia cerebral adultos",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopa de letras para adultos mayores pdf",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para mayores pdf",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios mentales para personas mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno de ejercicios cognitivos para adultos mayores",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicio mentales para personas mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "juegos mentales para adulto mayor",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de estimulacion cognitiva para adultos mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de estimulacion cognitiva para adultos mayores",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sopa de letras para adultos mayores gratis",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para mayores",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopa de letras para personas mayores",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopas de letras para imprimir para adultos mayores pdf gratis",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "crucigramas para adultos mayores para imprimir",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "crucigramas para adultos mayores pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de actividades para adultos mayores pdf",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopa de letras faciles para adultos mayores",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios para adultos mayores",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ejercicios para adultos mayores",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sopa de letras para adultos mayores pdf gratis",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para imprimir para adultos mayores",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios mentales para personas mayores pdf",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "crucigramas para imprimir para adultos mayores",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "juegos de gimnasia cerebral para adultos",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "juegos para trabajar la memoria adultos",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sopa de letras para imprimir adultos mayores",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "actividad mental para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "actividades mentales para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "crucigramas para personas mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernillos de actividades para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernillos para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernos estimulacion cognitiva adultos",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios mentales para adultos mayores pdf",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "juegos de agilidad mental para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "juegos mentales gratis para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ejercicios cognitivos para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manual de estimulacion cognitiva para adultos mayores",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuadernillos de estimulacion cognitiva para adultos",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno de estimulacion cognitiva adulto mayor",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "gimnasia cerebral ejercicios para adultos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro estimulacion cognitiva adulto mayor",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sopa de letras grandes para adultos mayores",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopa de letras para ancianos",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopas de letras para ancianos",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios mentales para adultos mayores para imprimir",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "gimnasia mental para adultos",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "gimnasia mental para adultos mayores",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "gimnasia mental para mayores pdf",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "juegos mentales para ancianos",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "juegos mentales para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de actividades para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ejercicios para personas mayores",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pupiletras para adulto mayor",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "pupiletras para adultos mayores para imprimir",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras gratis para adultos mayores",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para la memoria para personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno estimulacion cognitiva mayores",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernos memoria mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de agilidad mental para adultos mayores",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de gimnasia mental para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios mentales adultos mayores",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para ejercitar la memoria en personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios para la mente de personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "juegos para ejercitar la memoria adultos",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para ejercitar la memoria personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pupiletras para adultos mayores pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras personas mayores",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "actividades de salud mental para adultos mayores",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernos de memoria para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernos ejercicios para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios mentales para adultos mayores con alzheimer",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios mentales para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercitar la mente personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "estimulacion mental para adultos mayores",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "juegos mentales para mayores",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de ejercicios de memoria para personas mayores",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pupiletras para adultos mayores para imprimir pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras adultos mayores para imprimir",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para adultos mayores para imprimir pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para gente mayor",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopa de letras para imprimir adultos mayores pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "activacion mental para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "actividades de agilidad mental para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "actividades mentales para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "actividades para ejercitar la memoria en personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "actividades para la memoria para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "actividades para mejorar la salud mental en el adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "agilidad mental para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "crucigramas para adultos mayores para imprimir pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "crucigramas para imprimir adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno de actividades para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuaderno estimulacion cognitiva adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernos de ejercicios para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernos de estimulacion cognitiva adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernos de estimulacion cognitiva para mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuadernos ejercicios memoria adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuadernos estimulacion cognitiva para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios de gimnasia mental para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de salud mental para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios ejercitar memoria personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios fisicos y actividades de agilidad mental para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios mentales adultos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios mentales para ancianos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios mentales para gente mayor",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios mente mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para ejercitar la mente en personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios para ejercitar la mente personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para la mente para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "imprimir sopa de letras para adultos mayores pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "juego mentales para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "juegos ejercicios mentales para adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "juegos mentales adultos mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "juegos mentales para adultos mayores online",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "juegos para la mente para personas mayores",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de estimulacion cognitiva adulto mayor",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de sopa de letras para adultos mayores pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro ejercicios memoria adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sopa de letras para adultos mayores online",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para mayores imprimir",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopa de letras para viejitos",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "sopas de letras para imprimir para adultos mayores letra grande",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "sopas de letras para imprimir para adultos mayores pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  }
+ ],
+ "ideas_total": 132
+}

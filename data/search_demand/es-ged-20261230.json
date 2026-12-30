@@ -1,0 +1,773 @@
+{
+ "generated_at": "2026-12-30T17:12:01+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "ged en español",
+  "libro ged en español",
+  "examen ged en español practica"
+ ],
+ "ideas": [
+  {
+   "query": "ged en español",
+   "avg_monthly_searches": 2900,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged español",
+   "avg_monthly_searches": 2900,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en español gratis cerca de mi",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en español online",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged online español",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged practice test español",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged practice test en español",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged com en español",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged online en español gratis",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en español gratis",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged online espanol gratis",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged gratis en español",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged test online en espanol gratis",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en español",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en español cerca de mi",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged com español",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged online gratis en español",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen ged en español gratis",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "hiset en español",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de práctica de ged en español gratis pdf",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ged en español gratis pdf",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro ged en español",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ged clases en español",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged clases en español cerca de mi",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en español gratis",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "clase de ged en espanol gratis",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ged en español",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases gratis de ged en espanol",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged clases en espanol",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged para adultos en español",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ged en linea en español",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ged en espanol online gratis",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged practica en español",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged practice test en español free",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "hiset en español examenes de práctica",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ged en español",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ged en español",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "examen ged en español",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases ged en espanol",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ged en español practica gratis",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged test español",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "gd en español",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica del ged en español gratis",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged classes en español",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en español cerca de mi",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases para el ged en español",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases para ged en espanol",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases para ged en espanol online gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en espanol en linea gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "examenes de ged en espanol gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged examen en español",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "escuelas para sacar el ged en español",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica de ged en español",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de practica de ged en espanol gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged examen de practica en español gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged test en español",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en linea en español gratis",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases ged online gratis espanol",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged diploma en español",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ged en español en linea",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ciencias ged en espanol",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "diploma ged español",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de practica del ged en espanol",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de practica ged en espanol",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de practica para ged en español",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de práctica ged en español",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen del ged en español",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en espanol examen de practica",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de práctica ged en español gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en español online",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "estudiar ged en español por internet gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "examen de práctica de ged en español gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cursos de ged en espanol gratis online",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ged en español 2021",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ged en español gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "sacar el ged en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de ged en espanol online gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en espanol en linea gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "programa de ged en español gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged gratis en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged certificate en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged online en español",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "escuelas para ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged libro en español 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "clases de ged en español en línea gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged clases en espanol online",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ged español clases",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "diploma de ged en espanol online",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ged clases en español gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ged en español gratis online",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de preparacion para el ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases en español para el ged",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "clases para sacar el ged en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cursos para ged en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el ged en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "estudiar ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "estudiar para el ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "estudiar para ged espanol",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de ged en espanol practica",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de practica gratis de ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de practica para el ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen ged espanol online gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para el ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen para ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged 360 en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged book en español",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ged clases en espanol en linea",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged en espanol libro",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ged en español libro pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ged espanol clases gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ged español classes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged español examen gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged examen de practica en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged libros en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ged online free en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged practica examen en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ged preparacion para examen espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ged testing service en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia para ged espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "hiset español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ged en español 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros del ged en español",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para el ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para estudiar el ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para estudiar ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para ged en español",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "nuevo examen de ged en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "practica de examen de ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica del examen de ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica para ged espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preparacion para el examen de ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preparacion para el ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "prueba de ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "pruebas del ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "puedo hacer el ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "tasc test en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "test de ged en espanol",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "test de practica para ged en espanol gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de ged en español 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro de ged en español 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "clases de ged en español gratis en manhattan",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "clases ged espanol online gratis",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de escritura del ged en espanol",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de ged en español 2020",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "ged en español 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "ged libro en español 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "informacion sobre el ged en espanol",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen ged en español practica",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 150
+}

@@ -1,0 +1,643 @@
+{
+ "generated_at": "2026-12-30T17:11:54+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "ingles para el trabajo",
+  "frases en ingles para trabajar",
+  "libro ingles para trabajar"
+ ],
+ "ideas": [
+  {
+   "query": "camareros en ingles",
+   "avg_monthly_searches": 4400,
+   "competition": "LOW"
+  },
+  {
+   "query": "profesores de ingles particulares",
+   "avg_monthly_searches": 2400,
+   "competition": "HIGH"
+  },
+  {
+   "query": "profesores de ingles a domicilio",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles laboral",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "laboral en ingles",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para el trabajo",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para camioneros",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo de ingles para secundaria",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos de inglés para secundaria",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "interactivo ingles",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajo para profesores de inglés",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "bonificacion en ingles",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "se busca profesores de ingles",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "ofertas en inglés ejemplos",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para camareros",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "frases de trabajo en ingles",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles de trabajo",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "profesores de inglés particulares cerca de mi",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo para personas que hablan ingles",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos para personas que hablan ingles",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos para aprender ingles",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para recepcionistas de hotel",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "para el trabajo en inglés",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "para trabajar en inglés",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajo para en ingles",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajo para ingles",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para el trabajo",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "inglés para trabajar",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo para personas que saben ingles",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos para personas que saben inglés",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajar en el extranjero para aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo en estados unidos para españoles sin inglés",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles para trabajar",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para desempleados",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para recepcionistas",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo en el extranjero para aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo en linea en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos de ingles para principiantes",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "profesores particulares de ingles para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "necesito aprender ingles rapido para trabajar",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles para gente que trabaja",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "frases en ingles para camareros",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para entrevista de trabajo",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "gmail en ingles ejemplos",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "inglés para recepcionistas de hotel pdf",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "se necesita profesores de ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos de ingles basico",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos en ingles para secundaria",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para trabajar",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para empleados",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para enfermeras",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles para camareros",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender ingles para trabajar en restaurante",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "buscamos profesores de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "busco profe de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de ingles para trabajar en restaurante",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "enviar cv en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frases basicas en ingles para una entrevista de trabajo",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "frases comunes en ingles para el trabajo",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para dependientes de tiendas",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para entrevistas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frases en ingles para recepcionistas de oficina",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frases en ingles para reuniones de trabajo",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para trabajar en una tienda",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para una entrevista",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en ingles para una entrevista de trabajo",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases en inglés para felicitar por un trabajo bien hecho",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frases en inglés para trabajar cara al público",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frases entrevista en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases entrevista ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "frases ingles entrevista",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases para camareros",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases para camareros en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases para entrevista de trabajo en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "frases para entrevista en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "frases para una entrevista de trabajo en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "frases para una entrevista en ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles b1 para desempleados",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles basico para camareros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles basico para trabajar",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles basico para trabajar restaurante",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles para bartender",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para camareros frases",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para camareros pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para cocineros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles para dependientas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles para el lugar de trabajo",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles para el trabajo it",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles para ingenieros mecanicos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles para masajistas",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para mozos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para recepcionistas hotel",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles para terapeutas spa",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para trabajar en el aeropuerto",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para trabajar en restaurante",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para trabajar en tienda",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para trabajar en un restaurante",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para vendedores",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "inglés para bartender",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "inglés para camareros pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "inglés para recepcionistas de oficina",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "inglés para trabajar en aeropuertos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "inglés para trabajar en hoteles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mil anuncios profesores de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ofertas de trabajo para personas que hablan inglés",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "se buscan profesores de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "se trabaja en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajar en estados unidos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "trabajar en reino unido para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo para enseñar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajo para estudiantes de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajo para hablantes de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo para interpretes ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "trabajo para profesores de inglés en el extranjero",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajo practico de ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "trabajos de ingles para preparatoria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos para gente que habla ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajos para gente que sabe ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos para hablantes de inglés",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "trabajos para practicar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos practicos de ingles para secundaria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos prácticos de inglés para secundaria",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "inglés para el trabajo alcaldía",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro ingles para trabajar",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 124
+}

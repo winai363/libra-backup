@@ -1,0 +1,3433 @@
+{
+ "generated_at": "2026-12-30T17:11:51+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "libro para aprender ingles",
+  "ingles para adultos principiantes",
+  "ejercicios de ingles para principiantes"
+ ],
+ "ideas": [
+  {
+   "query": "libro para aprender ingles",
+   "avg_monthly_searches": 6600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro en ingles para aprender",
+   "avg_monthly_searches": 6600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para ninos",
+   "avg_monthly_searches": 3600,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para principiantes",
+   "avg_monthly_searches": 1900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para leer en inglés",
+   "avg_monthly_searches": 1900,
+   "competition": "HIGH"
+  },
+  {
+   "query": "lectura en ingles para principiantes",
+   "avg_monthly_searches": 1300,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "inglés basico pdf",
+   "avg_monthly_searches": 1300,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de ingles para principiantes",
+   "avg_monthly_searches": 1000,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para aprender inglés pdf",
+   "avg_monthly_searches": 880,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros faciles de leer en ingles",
+   "avg_monthly_searches": 880,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para aprender ingles",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles desde cero",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender inglés gratis pdf",
+   "avg_monthly_searches": 720,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender ingles pdf",
+   "avg_monthly_searches": 720,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para aprender ingles desde cero pdf",
+   "avg_monthly_searches": 720,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros gratis para aprender ingles pdf",
+   "avg_monthly_searches": 720,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender inglés desde cero pdf",
+   "avg_monthly_searches": 720,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "mejores libro para aprender ingles",
+   "avg_monthly_searches": 720,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audio libros para aprender ingles",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para aprender ingles",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender inglés gratis",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros aprender ingles",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles basico",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "audiolibros en ingles para aprender",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender inglés libros",
+   "avg_monthly_searches": 590,
+   "competition": "HIGH"
+  },
+  {
+   "query": "leer en ingles libros",
+   "avg_monthly_searches": 590,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros gratis en ingles para aprender",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros gratis para aprender inglés",
+   "avg_monthly_searches": 590,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles basico para adultos",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de inglés para adultos principiantes",
+   "avg_monthly_searches": 480,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de gramatica en ingles",
+   "avg_monthly_searches": 480,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cursos de ingles pdf",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles para aprender ingles",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor libro para aprender inglés pdf",
+   "avg_monthly_searches": 320,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de ingles gratis pdf",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros faciles en ingles",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el mejor libro para aprender ingles pdf",
+   "avg_monthly_searches": 320,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "gramatica ingles libro",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro en ingles para aprender ingles",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles facil",
+   "avg_monthly_searches": 320,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pdf para aprender inglés",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para adultos principiantes",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender inglés desde cero pdf",
+   "avg_monthly_searches": 260,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para estudiar ingles",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para empezar a leer en ingles",
+   "avg_monthly_searches": 260,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para aprender ingles pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro inglés básico pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles basico libro pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles basico pdf libro",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para principiantes pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de inglés básico pdf",
+   "avg_monthly_searches": 260,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de ingles para principiantes",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "15 audiolibros para aprender inglés gratis",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en inglés para principiantes pdf",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios en ingles para principiantes",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para practicar ingles",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles para aprender",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles basico a ghio d",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros faciles para leer en ingles",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios ingles para principiantes",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para principiantes ejercicios",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro basico de ingles pdf",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de ingles",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles basico en pdf",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles para aprender",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles para preescolar",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles para primaria",
+   "avg_monthly_searches": 210,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro en ingles para practicar",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro facil para leer en ingles",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles faciles para leer",
+   "avg_monthly_searches": 210,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en pdf en ingles para principiantes",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "el mejor libro para aprender ingles",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros para aprender ingles",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender a leer en ingles",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros gratis en ingles para principiantes",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para leer en ingles para principiantes",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro ingles basico",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender ingles 7 dias",
+   "avg_monthly_searches": 170,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles basico a ghio d pdf",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "inglés básico para principiantes pdf",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro basico ingles",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para principiantes gratis pdf",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros ingles gratis para principiantes",
+   "avg_monthly_searches": 170,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender a leer en inglés",
+   "avg_monthly_searches": 170,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros para aprender inglés gratis",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audio libros para aprender ingles gratis",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de inglés gratis para principiantes pdf",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "audiolibros gratis para aprender ingles",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia de ingles basico",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso ingles pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de ingles para adultos",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros en ingles",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros basicos para aprender ingles",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ejercicios para aprender ingles pdf",
+   "avg_monthly_searches": 140,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de inglés para adultos",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros vocabulario ingles",
+   "avg_monthly_searches": 140,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor libro para aprender ingles pdf",
+   "avg_monthly_searches": 140,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual para aprender ingles",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles con pronunciacion",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles basico libro",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprende ingles con audiolibros",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuentos en ingles para principiantes",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para adultos desde cero",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro aprende ingles pdf",
+   "avg_monthly_searches": 110,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles para principiantes pdf",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para aprender ingles adultos",
+   "avg_monthly_searches": 110,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles para descargar gratis pdf",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de ingles basico pdf",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "audio libro para aprender ingles",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles desde cero para adultos",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para leer y aprender ingles",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "leer para aprender ingles",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "novelas en ingles para principiantes",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "leer libros para aprender ingles",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "leer un libro en ingles para aprender",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles para leer",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro ingles preescolar",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para aprender idiomas",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de inglés para leer",
+   "avg_monthly_searches": 90,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros faciles de leer en ingles para adultos",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros fáciles de leer en inglés para adultos",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles con audio",
+   "avg_monthly_searches": 90,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para estudiar ingles",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "audio libros en ingles para principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de ingles basico para adultos",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para leer en ingles principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros recomendados para aprender ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "leer libros en ingles para aprender",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprende ingles libro",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprende ingles libro pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno para aprender ingles",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de ingles libro",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de ingles pdf basico",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de ingles para principiantes para imprimir",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios faciles de ingles para principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia de ingles basico pdf",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia para aprender ingles desde cero",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "inglés para leer",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "lectura de ingles para principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de aprender ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de curso de ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles para primaria pdf",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de lectura en ingles para principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro en ingles para leer principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para enseñar ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro sencillo en ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de aprender ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de inglés para preescolar pdf gratis",
+   "avg_monthly_searches": 70,
+   "competition": null
+  },
+  {
+   "query": "libros de lectura en ingles para principiantes",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros infantiles para aprender ingles",
+   "avg_monthly_searches": 70,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros sencillos para leer en ingles",
+   "avg_monthly_searches": 70,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de inglés gratis para adultos principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de lectura para aprender ingles",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manual para aprender inglés pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia de ingles para principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para aprender ingles con pronunciacion",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "actividades de ingles para principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender ingles gratis pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "clases de ingles gratis para adultos principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles gratis para adultos principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles gratis para principiantes adultos",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "leer libros en ingles ayuda a aprender el idioma",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles para adultos principiantes",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles para preescolar pdf",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de lectura para aprender ingles",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles americano",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de ingles para principiantes gratis",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles para aprender a leer",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para principiantes adultos",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles b1",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles con pronunciacion",
+   "avg_monthly_searches": 50,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para comenzar a leer en ingles",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "mejor libro de ingles",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pdf de ingles basico",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf para aprender ingles desde cero",
+   "avg_monthly_searches": 50,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "audiolibros en ingles para aprender ingles",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "buenos libros para aprender ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuál es el mejor libro para aprender inglés",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "el curso de ingles mas completo pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia ingles basico",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia ingles basico pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles basico guia",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles de preescolar",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles para aprender pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para aprender a hablar ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para aprender a leer ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para estudiar ingles pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros cortos en ingles para principiantes",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles por niveles",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles a1",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para estudiar ingles pdf",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para ingles",
+   "avg_monthly_searches": 40,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "los mejores libros en ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor libro de ingles para aprender",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para aprender ingles desde cero",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "novela para aprender ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "novelas para aprender ingles",
+   "avg_monthly_searches": 40,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender inglés desde cero para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprende inglés en 7 días pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "mejores audiolibros para aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros digitales para aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de ingles desde cero para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender inglés para adultos",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manual basico para aprender ingles pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprende ingles desde cero vaughan pdf",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprende ingles en 7 dias libro",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuentos en ingles para practicar",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso ingles basico pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios basicos de ingles para principiantes",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia para aprender ingles gratis",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "guia practica para aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles en 7 dias",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles para principiantes libro",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "lectura para aprender ingles gratis",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro curso ingles",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios en ingles pdf",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles basico intermedio y avanzado pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles basico para principiantes",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles basico pdf gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles desde cero",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles para estudiar",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles preescolar pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles principiantes pdf",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro ejercicios ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro ingles principiantes",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para hablar ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para leer en ingles facil",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros con ejercicios para aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles para estudiar",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ingles preescolar pdf",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles faciles de leer gratis",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles para aprender vocabulario",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para empezar a leer",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros infantiles en ingles para aprender",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles autodidacta",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles b2",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender vocabulario en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para mejorar el ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor libro aprender ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para empezar a leer en ingles",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "tareas de ingles para principiantes",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "trabajos de ingles para principiantes",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "audiolibros en inglés para principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles con audiolibros gratis",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "leer en inglés online",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "audio libros gratis para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "descargar libros para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros online para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender ingles pdf completo",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de ingles para adultos principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "tareas en ingles para principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "1000 palabras para aprender inglés",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "actividades en ingles para principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprende ingles desde cero vaughan",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprende ingles en 1000 palabras",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles desde cero gratis pdf",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "cuaderno de ingles basico pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuaderno de inglés básico",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de ingles basico para adultos gratis",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso ingles completo pdf",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso ingles gratis pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ebooks para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "el mejor libro de ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia basica para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia de ingles para primero basico",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia de ingles para principiantes pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia para aprender ingles basico",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para enseñar ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles de cero para adultos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro aprender ingles desde cero",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de aprender ingles pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de aprendizaje de ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ejercicios ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles basico 1",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles facil",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles por inmersion",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro estudiar ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro ingles para todos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro ingles preescolar pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro ingles principiantes pdf",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro inglés para todos",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro interactivo ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para aprender ingles facil",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para aprender ingles rapido",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros basicos para leer en ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros cambridge para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros cortos para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de aprendizaje de ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ingles por niveles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles basico para leer",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles faciles de leer para principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para adultos principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para aprender ingles pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles para mejorar vocabulario",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros faciles para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros ingles principiantes pdf",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender gramatica en ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles amazon",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles americano",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles basico pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender ingles online",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles rapido",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para enseñar ingles a adultos",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para estudiar ingles gratis",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para leer ingles principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros pronunciacion ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "literatura en ingles para principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manual de ingles basico",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual para aprender ingles basico pdf",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "mejor libro para estudiar ingles",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros en ingles para aprender",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pdf de libros para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "pdf libro para aprender ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf para estudiar ingles",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "practica de ingles para principiantes",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "un libro para aprender inglés",
+   "avg_monthly_searches": 20,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de inglés gratis completo pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "15 audiolibros para aprender inglés",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "aprender inglés desde cero para adultos gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles con audiolibros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audio libros en ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "curso de ingles para adultos desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "curso de inglés completo gratis pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia para aprender ingles por tu cuenta",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "inglés para adultos desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "los mejores audiolibros para aprender inglés gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro inglés fluido pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "inglés para principiantes adultos gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros en ingles principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases basicas de ingles para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de ingles basicas para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender ingles con libros de lectura",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audio libro aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audio libro ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "guia de estudio para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "6 claves para aprender inglés daniel welsch pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "6 claves para aprender inglés daniel welsch pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "6 claves para aprender inglés pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "7 libros para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "actividades para principiantes en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "amazon aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "amazon libros para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprende ingles con harry potter",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprende ingles con la biblia",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender a leer libros en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles avanzado pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender ingles con cuentos",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender ingles con kindle",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles ebook",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "aprender ingles guia",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "aprender ingles libros pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "aprender inglés británico pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "aprender las abecedarios en inglés",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "audiolibros en ingles a2",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "audiolibros en ingles faciles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros en ingles nivel basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "audiolibros faciles en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "audiolibros ingles a1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros ingles nivel a2",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "audiolibros para aprender inglés básico",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "audiolibros para practicar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de ingles basico para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de ingles basico para adultos gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "clases de ingles gratis por internet para adultos principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "clases de ingles para adultos desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "clases de ingles para adultos principiantes gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuadernos de ingles para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuenta en ingles americano",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuentos duolingo italiano",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "cuentos en ingles cortos para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuentos en ingles faciles de entender",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuentos en ingles para aprender a leer",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "cuentos en ingles para practicar pronunciacion",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cuentos para aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de ingles a1 gratis pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de ingles a1 pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "curso de ingles para adultos principiantes gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "daniel welsch libros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "descargar libro en ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "descargar libro en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "descargar libro para aprender ingles gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "descargar libros en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "descargar libros en ingles para principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "descargar libros gratis para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios basicos de ingles para principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejercicios de escucha en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ejercicios de ingles para adultos principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de inglés para principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de listening en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios de listening para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ejercicios para principiantes ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el mas completo curso de ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "el mejor libro de ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "empezar a leer en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "empezar a leer en ingles libros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "empezar a leer libros en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "enciclopedia para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "escuchar audiolibros para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "fichas de ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "gramatica facil vaughan",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia completa para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia de como aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia de estudio de ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia de estudio de ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia definitiva para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "guia para aprender ingles basico pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para enseñar ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para enseñar ingles desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para estudiar ingles autodidacta",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para estudiar ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "guia para hablar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia para ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "guia pdf para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guias para enseñar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guias para practicar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "harry potter para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "ingles basico a ghio d pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles basico para adultos gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles basico para principiantes ejercicios gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles facil para todos pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles gratis basico para adultos",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ingles libros para aprender pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para principiantes pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "ingles para principiantes vaughan",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "ingles rapido y practico book",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "inglesentve com libros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "inglés básico 2 daniel welsch pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "inglés básico daniel welsch pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "inglés gramática fácil ejercicios vaughan pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "kindle aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "kindle para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "la cuenta en ingles americano",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "la guia de los phrasal verbs daniel welsch pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "leer en ingles para mejorar",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "leer en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "leer libros en ingles ayuda a aprender",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro aprende ingles en 7 dias pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro aprende ingles sin maestro pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro aprende un idioma en 7 dias pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro aprender ingles adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro aprender ingles en 7 dias pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro autodidacta ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro completo para aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro curso de ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ejercicios de ingles basico pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de ejercicios de ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ejercicios de inglés básico",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de ejercicios de inglés pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ejercicios ingles basico pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles basico 1 pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de ingles basico gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles inicial",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles para aprender rapido",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles para inicial",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de ingles para inicial pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro de ingles para jardin de infantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro de ingles para primero basico pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de ingles para principiantes pdf descargar gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de vocabulario ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro ejercicios ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro ingles desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro ingles para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro inglés básico daniel welsch pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro interactivo de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para aprender gramatica ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libro para aprender ingles avanzado pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para aprender ingles con pronunciacion pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libro para aprender ingles pdf descargar",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros aprender ingles gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros aprendizaje ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros autodidactas para aprender inglés",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros basicos de ingles para leer",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros basicos en ingles para leer",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros basicos en ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros bilingües para aprender inglés",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros con cd para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros con ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros con traduccion para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de cuentos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de ejercicios de ingles para descargar gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de enseñanza de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de gramatica ingles americano",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de gramatica para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ingles basico gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ingles basico para universidad pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de ingles nivel basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de ingles para aprender a hablar",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de ingles para infantil",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ingles para leer nivel basico pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de ingles para maternal",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles para nivel medio superior",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de ingles para preparatoria pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de ingles para primero basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles para principiantes adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de ingles para universidad pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de ingles por niveles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de inglés básico con ejercicios",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros de inglés básico para adultos",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de inglés para primaria descargar gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de lectura de ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de literatura para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros de national geographic para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de national geographic para aprender inglés pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de oxford para aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros de pdf para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros de texto para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros didacticos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros divertidos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles con pronunciacion",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles cortos para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles faciles de entender",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles gratis para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles nivel basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para aprender el idioma",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para aprender ingles gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles para beginners",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles para escuchar",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles para infantil",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para kindergarten",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para leer y aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para mejorar el idioma",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros en ingles para practicar lectura pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles para preescolar",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para primaria",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros en ingles para principiantes con audio gratis",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles para principiantes descargar gratis",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles pdf para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros en ingles principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en ingles recomendados para nivel intermedio",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros en inglés para primaria",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros faciles en ingles gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros faciles en ingles para leer",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros faciles en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros faciles para empezar a leer en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros ingles aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros interactivos en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros interactivos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros juveniles para empezar a leer en inglés",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros lectura aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros lectura ingles principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros lectura para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender a escribir en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender a leer en ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender a leer ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender a leer y escribir en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender gramatica en ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender idiomas gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender idiomas pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender ingles a2",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles americano pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender ingles avanzado",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles b1 pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles basico pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles britanico pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender ingles c1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles cambridge pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender ingles con ejercicios pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles de forma autodidacta",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles descargar",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles desde cero gratis",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles en casa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles facil y rapido gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles gratis descargar",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles intermedio",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles intermedio pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender ingles kindle",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles mercadolibre",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles nivel a2",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles nivel b1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles nivel b2",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles oxford",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles para viajar",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles pdf descargar gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles pdf para descargar",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles por niveles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender ingles por tu cuenta",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles preescolar",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender ingles principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para aprender ingles solo",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender inglés a1 pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender inglés pdf con audio",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para aprender inglés por niveles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para aprender pronunciacion en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para aprender vocabulario",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para clases de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para cursos de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para dar clases de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para empezar a aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para empezar a leer ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para enseñar ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para enseñar ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para escuchar en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para estudiar ingles b1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para estudiar ingles en casa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para estudiar ingles por tu cuenta",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para ingles intermedio",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para iniciar a leer en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para leer aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para leer en ingles para principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para leer en ingles y aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros para leer para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para leer y aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para mejorar el vocabulario en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para mejorar la pronunciacion en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para mejorar tu ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libros para practicar ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros para practicar lectura en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros para repasar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros penguin para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros por niveles de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros practicar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libros practicos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros que te ayudan a aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros recomendados en ingles nivel b1",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros recomendados en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "libros recomendados para empezar a leer en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "libros sencillos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "literatura para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "los mejores audiolibros para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros de gramatica inglesa",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros de ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros de ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros en ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "los mejores libros para aprender ingles desde cero",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros para aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "los mejores libros para aprender ingles por tu cuenta",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "los mejores libros para empezar a leer en ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "los mejores libros para estudiar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manual básico para aprender inglés",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de ingles basico intermedio y avanzado pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de ingles para preescolar",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual de ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual de ingles para principiantes pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual para aprender ingles gratis pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "manual para aprender ingles pdf gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "manual para enseñar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "manuales para aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mejor libro gramatica ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejor libro para aprender ingles por tu cuenta",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros de ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros de lectura para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros en ingles para aprender el idioma",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros ingles b1",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mejores libros para aprender idiomas",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "mejores libros para aprender ingles americano",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para aprender ingles b2",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para aprender ingles por tu cuenta",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para aprender inglés principiantes",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "mejores libros para enseñar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mejores libros para practicar ingles",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "mejores novelas para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "metodo assimil ingles opiniones",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "metodo vaughan libros",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "mi mejor libro de ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "modulos para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "novelas aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "novelas en ingles para aprender",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "pdf libro de ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf libros de ingles basico",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "pdf libros en ingles para principiantes",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "revista vaughan aprende ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "top libros para aprender ingles",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "vocabulario para aprender ingles pdf",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "comprar el libro cómo aprender inglés inglés fluido",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro de ingles para primero de basica",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro para inglés básico",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "los mejores libros en pdf para aprender ingles",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "los mejores libros en pdf para aprender inglés",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 682
+}

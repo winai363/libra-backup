@@ -1,0 +1,1008 @@
+{
+ "generated_at": "2026-12-30T17:11:57+07:00",
+ "source": "Google Ads KeywordPlanIdeaService.GenerateKeywordIdeas",
+ "language": "es",
+ "geos": [
+  "AR",
+  "CL",
+  "CO",
+  "ES",
+  "MX",
+  "PE",
+  "US"
+ ],
+ "note": "avg monthly searches summed over the listed countries",
+ "seeds": [
+  "examen de manejo en español california",
+  "preguntas examen de manejo california",
+  "manual de manejo california"
+ ],
+ "ideas": [
+  {
+   "query": "examen de manejo en california en español",
+   "avg_monthly_searches": 880,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo california en español",
+   "avg_monthly_searches": 880,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo de california en espanol",
+   "avg_monthly_searches": 880,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv california examen escrito en espanol",
+   "avg_monthly_searches": 480,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv california examen escrito en español",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de manejo de california",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de manejo en california",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de examen de manejo de california",
+   "avg_monthly_searches": 390,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen dmv california espanol",
+   "avg_monthly_searches": 320,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de manejo en california",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para examen de manejo en california",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del conductor de california",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de conducir california",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de conducir de california",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de manejo de california",
+   "avg_monthly_searches": 210,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de manejo de california en español",
+   "avg_monthly_searches": 110,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la licencia de conducir en california",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de escrito en california",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de manejo california",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de manejo de california",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de manejo en california",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la licencia de conducir de california",
+   "avg_monthly_searches": 90,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de examen de manejo california",
+   "avg_monthly_searches": 70,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de manejo california",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de manejo de california",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del automovilista de california",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del dmv de california",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de automovilista de california",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas de dmv california",
+   "avg_monthly_searches": 50,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del examen de manejo de california",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo de california preguntas y respuestas",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo en california preguntas y respuestas",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de manejo california",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de manejo de california",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas examen dmv california",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas de examen de manejo en california",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del examen de manejo en california",
+   "avg_monthly_searches": 40,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para estudiar para la licencia de conducir en california",
+   "avg_monthly_searches": 30,
+   "competition": "HIGH"
+  },
+  {
+   "query": "guia de examen de manejo california",
+   "avg_monthly_searches": 30,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "preguntas de la licencia de conducir en california",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de manejo del dmv de california",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de manejo dmv california",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del dmv para la licencia en california",
+   "avg_monthly_searches": 30,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv california español examen de manejo",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "las preguntas del examen de manejo en california",
+   "avg_monthly_searches": 20,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro para licencia de conducir california",
+   "avg_monthly_searches": 20,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "examen de manejo en español california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas examen de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo dmv california 2022 preguntas y respuestas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2022 california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo california 2022 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas de examen de manejo en california 2022",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo de california 2022 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2023 california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo de california 2023 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo california 2023 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de manejo dmv california 2022 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv california 2021 preguntas y respuestas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo en california 2023 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen dmv california 2022 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro de manejo dmv california 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2021 california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo escrito en california preguntas con respuestas",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv examen escrito en español 2022 california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de manejo dmv 2022 california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas de licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de licencia dmv california en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "cdl examen en espanol california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "dmv examen de manejo en espanol california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv guia de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv libro de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "dmv manual de manejo en espanol california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "dmv manual del automovilista de california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "ejemplos de examen dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo cdl en espanol california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv california 2020 preguntas y respuestas",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv california en espanol",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo dmv de california ca en español gratis",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo en california 2021 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo en california español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo en espanol de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo en español dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen de manejo escrito en espanol de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen del dmv california en español",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "examen del dmv en español de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "guia para licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "libro de manejo de california 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro para licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro para sacar la licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "libro para sacar licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual de automovilista california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de licencia de conducir california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual de manejo de california 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo de california 2022 en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo del dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual de manejo dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual de transito de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del automovilista california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del automovilista en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del conductor california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del conductor comercial de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del conductor en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual dmv california 2021 español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "manual para conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual para conductores comerciales de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual para la licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual para licencia de conducir california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual para licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "MEDIUM"
+  },
+  {
+   "query": "manual para manejar en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual para sacar licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas de examen de manejo en california 2020",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas de examen de manejo en california 2021",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas de examen para licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de la licencia de conducir de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas de la licencia de manejo de california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas del dmv para la licencia de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de manejo del dmv de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen de manejo dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen del dmv de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del examen escrito de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas del test de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para el examen de manejo del dmv de california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para el examen del dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para examen de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para examen de manejo dmv california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas para la licencia de manejo de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para la licencia de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para licencia de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para sacar la licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas para sacar la licencia de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas de examen de manejo de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del dmv en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas del examen del dmv de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas dmv california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas dmv california 2022",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "preguntas y respuestas examen de manejo california",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas y respuestas para el examen de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas para examen de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "preguntas y respuestas para la licencia de conducir en california",
+   "avg_monthly_searches": 10,
+   "competition": "HIGH"
+  },
+  {
+   "query": "preguntas y respuestas para la licencia de manejo de california",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "prueba de manejo de california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "respuestas del dmv de california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "tes de manejo de california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "test de manejo de california en español",
+   "avg_monthly_searches": 10,
+   "competition": null
+  },
+  {
+   "query": "todas las preguntas del examen de manejo en california",
+   "avg_monthly_searches": 10,
+   "competition": "LOW"
+  },
+  {
+   "query": "manual del automovilista de california 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2022 california en español gratis",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo escrito de california 2022 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas de examen de manejo california 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "100 preguntas del examen teorico de manejo california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "cdl examen de practica en espanol california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dmv california examen escrito en espanol 2020",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dmv examen de manejo en espanol california senales",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dmv examen escrito en español 2020 california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dmv examen escrito en español 2021 california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dmv libro de manejo en español 2022 california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "dmv libro de manejo en español california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de licencia de conducir en espanol california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo de california 2020 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo de california 2021 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo de california 2021 preguntas y respuestas",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo de california en español 2020",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2019 california en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2020 california en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2021 california en español gratis",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv 2021 california en español señalamientos",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo dmv en california gratis en espanol",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo en california 2022 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo escrito de california 2021 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo escrito dmv california 2020 preguntas y respuestas",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo escrito dmv california 2021 preguntas y respuestas",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen de manejo escrito dmv california 2022 preguntas y respuestas",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen dmv california 2021 en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen escrito 2 licencia de manejo dmv california en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "examen para licencia de conducir en espanol en california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "las preguntas para la licencia de conducir en california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro de manejo dmv california 2020",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "libro de manejo dmv california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo 2021 california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo 2022 california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo california 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo de california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo dmv 2021 california en español",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual de manejo en espanol california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual del automovilista california 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual del automovilista de california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "manual del conductor de california 2022",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas de examen de manejo california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas del examen de manejo de california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas para el examen de manejo en california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas y respuestas del examen escrito de manejo en california",
+   "avg_monthly_searches": 0,
+   "competition": null
+  },
+  {
+   "query": "preguntas y respuestas dmv california 2021",
+   "avg_monthly_searches": 0,
+   "competition": null
+  }
+ ],
+ "ideas_total": 197
+}

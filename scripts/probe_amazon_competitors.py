@@ -2,6 +2,7 @@
 """Read-only competitor read of Amazon Kindle search results (logged out, public pages).
 
     python3 scripts/probe_amazon_competitors.py OUT.json "es|tdah mujeres adultas" "com.mx|tdah en mujeres" ...
+    A query ending in "|print" searches printed books instead of Kindle.
 Collects the first result page per query (title, ASIN, price, rating, rating count, sponsored flag) and, for the
 top organic ASINs, the Best Sellers Rank line and publication date from the product page. Never signs in.
 """
@@ -25,11 +26,14 @@ def main():
         browser = p.chromium.launch(headless=True)
         for spec in queries:
             tld, q = spec.split("|", 1)
+            index = "digital-text"
+            if q.endswith("|print"):
+                q, index = q[:-len("|print")], "stripbooks"
             lang = "es-ES" if tld == "es" else "es-MX" if tld == "com.mx" else "es-US"
             ctx = browser.new_context(user_agent=UA, locale=lang, viewport={"width": 1366, "height": 900})
             page = ctx.new_page()
-            url = f"https://www.amazon.{tld}/s?k={urllib.parse.quote_plus(q)}&i=digital-text"
-            row = {"marketplace": tld, "query": q, "url": url}
+            url = f"https://www.amazon.{tld}/s?k={urllib.parse.quote_plus(q)}&i={index}"
+            row = {"marketplace": tld, "query": q, "index": index, "url": url}
             try:
                 page.goto(url, wait_until="domcontentloaded", timeout=45000)
                 page.wait_for_timeout(2500)

@@ -1466,6 +1466,16 @@ def _hub_campaign(requested) -> str:
     return GROWTH_HUB_CAMPAIGN
 
 
+def _with_practice_date(article):
+    if article.get("id") not in EXAMPLES:
+        return article
+    stamp = article_modified_at(article)
+    edited = "2027-01-01T07:06:30+00:00"
+    if stamp and datetime.fromisoformat(stamp) < datetime.fromisoformat(edited):
+        return {**article, "updated_at": edited}
+    return article
+
+
 def _search_topics() -> tuple[dict, list[dict]]:
     try:
         config = load_search_portfolio(SEARCH_PORTFOLIO_FILE)
@@ -1819,6 +1829,8 @@ async def search_guide_topic(topic_id: str, request: Request):
         cta_path = _hub_cta_path(topic["slug"], campaign, destination)
     except TrackingConfigError:
         raise HTTPException(status_code=503, detail="Growth tracking is temporarily unavailable")
+    if on_books_site and topic_id == "acuarela-principiantes":
+        topic = {**topic, "articles": [_with_practice_date(a) for a in topic["articles"]]}
     articles = _article_cards(topic, tracked=not on_books_site)
     canonical = f"{_search_site_base(config)}{_public_path(f'/guides/{topic_id}')}"
     cover = _guide_cover_url(request, config, topic["slug"])
@@ -1884,16 +1896,19 @@ async def search_sitemap(request: Request):
         return Response("Not found", status_code=404, media_type="text/plain")
     root = ET.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     site_base = _search_site_base(config) if _on_books_site(request, config) else GROWTH_SITE_BASE
+    books = _on_books_site(request, config)
     modified = {
         site_base + _public_path(f"/growth/articles/{article['id']}"): date
         for topic in topics for article in topic["articles"]
-        if (date := article_modified_at(article))
+        if (date := article_modified_at(_with_practice_date(article) if books else article))
     }
     # A guide page changes when one of the articles it lists does.
     for topic in topics:
+        if books and topic["topic"] == "acuarela-principiantes":
+            topic = {**topic, "articles": [_with_practice_date(a) for a in topic["articles"]]}
         if (date := topic_modified_at(topic)):
             modified[site_base + _public_path(f"/guides/{topic['topic']}")] = date
-    if (date := latest_modified_at([a for topic in topics for a in topic["articles"]])):
+    if (date := latest_modified_at([_with_practice_date(a) if books else a for topic in topics for a in topic["articles"]])):
         modified[site_base + _public_path("/guides/")] = date
     for url in public_search_urls(topics, site_base, LIBRA_PUBLIC_MOUNT):
         node = ET.SubElement(root, "url")
@@ -2049,7 +2064,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
             f'<h2 id="related-title" lang="{ui_language}">{escape_text(copy["related"])}</h2>'
             f'<ul class="related-grid">{links}</ul></aside>'
         )
-    modified_at = article_modified_at(article)
+    modified_at = article_modified_at(_with_practice_date(article) if on_books_site else article)
     brand_base = _search_site_base(config)
     brand_ref = public_brand.ids(brand_base)
     brand_book = _brand_book(

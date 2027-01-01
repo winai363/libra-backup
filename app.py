@@ -35,6 +35,7 @@ from content_hub import (
     resolve_tracking_token,
 )
 import public_brand
+from guide_practice import EXAMPLES
 from organic_search import (
     SEARCH_CAMPAIGN,
     UNATTRIBUTED_CAMPAIGN,
@@ -1681,6 +1682,14 @@ async def search_guides_index(request: Request):
         return HTMLResponse("<h1>Guides not found</h1>", status_code=404)
     language = "es" if _guides_language(topics) == "es" else "en"
     copy = _index_copy(language)
+    shortcuts = ""
+    if language == "es" and _on_books_site(request, config):
+        links = "".join(
+            f'<li><a href="/libra/growth/articles/{escape_text(a["id"])}">{escape_text(a["title"])}</a></li>'
+            for topic in topics for a in topic["articles"] if a["id"] in EXAMPLES
+        )
+        if links:
+            shortcuts = f'<section class="editorial-note"><h2>Ejercicios y ejemplos para practicar hoy</h2><ul>{links}</ul></section>'
     html_path = Path(__file__).parent / "templates" / "guides_index.html"
     page = render_hub_page(html_path.read_text(), {
         "PAGE_LANG": escape_text(language),
@@ -1701,6 +1710,7 @@ async def search_guides_index(request: Request):
         "META_TITLE": escape_text(copy["meta_title"]),
         "META_DESCRIPTION": escape_text(copy["meta_description"]),
         "TOPIC_LABEL": escape_text(copy["topic_label" if len(topics) == 1 else "topics_label"]),
+        "SHORTCUTS": shortcuts,
         "TOPICS": _topic_cards(topics, _search_site_base(config) if _on_books_site(request, config) else None),
         "CANONICAL": escape_text(f"{_search_site_base(config)}{_public_path('/guides/')}"),
         "OG_IMAGE": escape_text(_guide_cover_url(request, config, topics[0]["slug"]) if topics else ""),
@@ -1858,7 +1868,10 @@ async def search_guide_topic(topic_id: str, request: Request):
         "CTA_LABEL": escape_text(copy["amazon"]),
         "JSON_LD": _topic_json_ld(request, config, topics, topic, canonical, copy["all_guides"]),
         "UPDATED_LINE": _topic_updated_line(topic),
-        "EXTRA_SECTIONS": _topic_extra_sections(topic),
+        "EXTRA_SECTIONS": _topic_extra_sections(topic) + (
+            '<p class="editorial-note">¿Quieres comparar dos pinceladas? <a href="/libra/growth/articles/tecnicas-acuarela-principiantes-es#practica">Prueba el mismo azul sobre papel seco y húmedo</a>.</p>'
+            if on_books_site and topic_id == "acuarela-principiantes" and any(a["id"] == "tecnicas-acuarela-principiantes-es" for a in topic["articles"]) else ""
+        ),
     })
     _record_search_view(request, topic["slug"], f"guide:{topic_id}", campaign if on_books_site else SEARCH_CAMPAIGN)
     return HTMLResponse(page)
@@ -2083,6 +2096,9 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "es": "Nota educativa práctica. No sustituye asesoramiento médico ni promete resultados.",
         "fr": "Note éducative pratique. Elle ne remplace pas un avis professionnel et ne promet aucun résultat.",
     }
+    practice = ""
+    if on_books_site and article_id in EXAMPLES:
+        practice = f'<h2 id="practica">Para practicar hoy</h2><p>{escape_text(EXAMPLES[article_id])}</p>'
     html_path = Path(__file__).parent / "templates" / "hub_article.html"
     page = render_hub_page(html_path.read_text(), {
         "LANG": escape_text(language),
@@ -2103,7 +2119,7 @@ async def growth_article_hub_page(article_id: str, request: Request, c: str | No
         "BOOK_LINE": escape_text(article.get("book_line", "")),
         "BOOK_FORMAT": escape_text(_book_offer(target_slug)["format_line"]),
         "TITLE": escape_text(article.get("title", article_id)),
-        "BODY": paragraphs_html(article.get("body", "")),
+        "BODY": paragraphs_html(article.get("body", "")) + practice,
         "DOWNLOAD": (
             f'<p class="article-download"><a href="{escape_text(_public_path(f"/growth/articles/{article_id}"))}'
             '?download=1">Descargar plantilla editable (.txt)</a></p>'
